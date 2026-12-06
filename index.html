@@ -946,6 +946,7 @@
     if (!next.length) return;
     grid.insertAdjacentHTML('beforeend', next.map(cardHTML).join(''));
     state.rendered += next.length;
+    state.limit = state.rendered;
     updateMore(list);
   });
 
