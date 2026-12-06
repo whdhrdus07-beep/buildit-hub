@@ -69,14 +69,28 @@ python3 crawler/crawl_zepeto.py
 
 ## 자동 갱신
 
-`.github/workflows/crawl.yml`
+지금은 Pickle 예약 작업이 매일 한 번 크롤러를 돌려 `data/worlds.json`을 `gh-pages` 브랜치에 푸시합니다.
+수집이 끝나면 화면 아래 안내줄의 갱신 시각이 바뀝니다.
 
-- 매일 UTC 21:00 (KST 06:00)에 실행하고, Actions 탭에서 `Run workflow`로 직접 돌릴 수 있습니다.
-- `data/worlds.json`이 바뀌면 `buildit-crawler-bot` 이름으로 자동 커밋·푸시하고, Pages 발행 브랜치(`gh-pages`)에도 같은 데이터를 올립니다.
-- 2026-12-06 배포 시점에는 이 파일이 저장소에 아직 없습니다. Pickle의 GitHub 연결에 workflow 쓰기 권한이 없어 푸시가 거부됐습니다(`refusing to allow a GitHub App to create or update workflow`). 저장소 웹에서 `.github/workflows/crawl.yml` 파일을 한 번 추가하면 그대로 동작합니다. 로컬 파일은 `work/buildit-hub/.github/workflows/crawl.yml`에 있습니다.
+```
+python3 crawler/crawl_zepeto.py      # 1) 월드 수집
+bash deploy-data.sh --crawl          # 2) 수집 + gh-pages 푸시를 한 번에 (--dry-run 으로 확인)
+```
+
+GitHub Actions는 지금 돌지 않습니다. `.github/workflows/crawl.yml` 파일이 Pickle의 GitHub 연결에
+workflow 쓰기 권한이 없어 원격에 올라가지 않았기 때문입니다(`refusing to allow a GitHub App to
+create or update workflow`). 나중에 Actions로 옮기고 싶으면 저장소 웹에서 Add file → Create new file 로
+`.github/workflows/crawl.yml` 을 만들어 아래 로컬 파일 내용을 붙여 넣으면 됩니다.
+파일 경로: `work/buildit-hub/.github/workflows/crawl.yml` (매일 UTC 21:00 = KST 06:00 실행, gh-pages 동시 갱신 포함).
 
 ## 배포
 
 - 저장소: https://github.com/whdhrdus07-beep/buildit-hub
-- 라이브: https://whdhrdus07-beep.github.io/buildit-hub/
-- Pages 발행 브랜치: `gh-pages` 루트. GitHub Pages API가 권한으로 막혀(`Resource not accessible by integration`) `gh-pages` 브랜치를 올려 자동 활성화했습니다. `main`에서 발행하려면 Settings → Pages에서 Source를 `main` / `(root)`로 바꾸면 됩니다.
+- 라이브: https://whdhrdus07-beep.github.io/buildit-hub/ (HTTP 200)
+- Pages 소스: `gh-pages` 브랜치의 `/` 루트입니다. `main`이 아닙니다.
+- GitHub Pages API가 권한으로 막혀(`Resource not accessible by integration`) `gh-pages` 브랜치를 올려
+  Pages를 자동 활성화했습니다. 그 뒤로는 `gh-pages`에 푸시할 때마다 사이트가 다시 빌드됩니다.
+- 앱 코드는 `main`에, 데이터 갱신은 `gh-pages`에 올라갑니다. 앱 코드를 고치면 화면에 반영되도록
+  `gh-pages`에도 함께 올려야 합니다(`deploy.sh` 는 main 푸시와 Pages 활성화를 담당, `deploy-data.sh` 는 데이터만 gh-pages에 푸시).
+- `main`의 `data/worlds.json` 은 배포 시점 스냅샷이고, 화면이 실제로 읽는 데이터는 `gh-pages` 의 것입니다.
+- 마지막 데이터 갱신: 2026-12-06 18:24 KST, 월드 121개
