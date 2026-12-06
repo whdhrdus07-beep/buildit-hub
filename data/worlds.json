@@ -1,0 +1,3183 @@
+{
+ "updatedAt": "2026-12-06T16:47:42+09:00",
+ "count": 121,
+ "source": "zepeto popular-maps + recently-published-maps (mapType=custom, region=KR, language=ko)",
+ "sections": [
+  "popular_custom",
+  "recently_published"
+ ],
+ "failedPages": [],
+ "worlds": [
+  {
+   "mapId": "6Rr9i3Wk870Vc4TJrZSea84",
+   "mapCode": "2C13567D",
+   "mapName": "Castle",
+   "creatorName": "-",
+   "summary": "왕국, 판타지, 포토스팟, 거인",
+   "description": "grand estate royal castle palace of classic elegant and charm, antique mansion or manor",
+   "like": 98,
+   "likePercent": 98,
+   "hate": 11,
+   "visitors": 14658,
+   "recentVisitors": 311,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1wNkN3Wk87IVc4U0Q71wRtc/1lg4t3Wk89BVc4U0Qf1uEu1/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6Rr9i3Wk870Vc4TJrZSea84",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2026-12-02T19:07:36+09:00",
+   "createdAt": "2024-10-23T20:30:08+09:00"
+  },
+  {
+   "mapId": "PXYhb3Wk87IVbwk7nY1wOFX",
+   "mapCode": "A29C2E81",
+   "mapName": "COACHELLA VALLEY - Holidayz",
+   "creatorName": "Dance Lover ﻿ ",
+   "summary": "파티, 포토스팟, 크리스마스, 이벤트",
+   "description": "COACHELLA 2026, FESTIVAL, EVENTS, Holidayz with DL",
+   "like": 98,
+   "likePercent": 98,
+   "hate": 8,
+   "visitors": 6183,
+   "recentVisitors": 50,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1nr033Wk875VbwoWG66Rmt4/6Rzld3Wk89BVbwoWGc1s76V/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/PXYhb3Wk87IVbwk7nY1wOFX",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "크리스마스",
+    "파티"
+   ],
+   "publishedAt": "2026-12-02T17:35:28+09:00",
+   "createdAt": "2025-02-12T05:52:17+09:00"
+  },
+  {
+   "mapId": "WYoWq3wK87XsD6N3IYDRzTb",
+   "mapCode": "9A3C75E7",
+   "mapName": "SMA 1 ZEPETO",
+   "creatorName": "Fin",
+   "summary": "라이딩, 건축물, 스타일, 방",
+   "description": "Selamat datang di SMA 1 ZEPETO, mari kita bermain dan belajar. Kalo kalian suka dengan map ini, jangan lupa tekan tombol like ya, Terima Kasih.",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 4381,
+   "visitors": 13165193,
+   "recentVisitors": 75897,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/utWkv3wK87MsEB243NmEF0j/2d8Ns3wK87iabafd2073191046cabcfbc552d7dd8bdsEB246BEKXbv/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/WYoWq3wK87XsD6N3IYDRzTb",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2021-07-30T07:52:07+09:00",
+   "createdAt": "2021-06-13T05:00:41+09:00"
+  },
+  {
+   "mapId": "8IqU43wK87cueNnjXx65rRU",
+   "mapCode": "BFFFDED5",
+   "mapName": "Tree House",
+   "creatorName": "o.hax",
+   "summary": "밤, 자연, 모임, 포토스팟",
+   "description": "Welcome and enjoy the high view from the tree house, the night will last long, like the memories created from visiting this map. you will also be greeted by the atmosphere of the snow.",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 276,
+   "visitors": 536825,
+   "recentVisitors": 6526,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/H2Pnn3wK87dueNnqxdFa9be/FK5Jb3wK87h39b9b66f4bd1f37e3358c7504cca9c40ueNnqxVXX20k/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/8IqU43wK87cueNnjXx65rRU",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "크리스마스",
+    "밤"
+   ],
+   "publishedAt": "2024-06-20T19:35:41+09:00",
+   "createdAt": "2024-01-04T18:23:00+09:00"
+  },
+  {
+   "mapId": "3GuDq3wK87qsGOYvUiy7p9z",
+   "mapCode": "CB0A2B71",
+   "mapName": "Bali Indonesia",
+   "creatorName": "Teh Poci",
+   "summary": "벚꽃, 포토스팟, 모임, 공원",
+   "description": "Map Bali, Indonesia New update 2.0",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 516,
+   "visitors": 786188,
+   "recentVisitors": 5826,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/pdwL33wK874sHJRPHqto6mb/DyE2i3wK8b1b60e432681d42c138de020b9dd21782esHJRPK825rN6/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/3GuDq3wK87qsGOYvUiy7p9z",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존",
+    "꽃"
+   ],
+   "publishedAt": "2021-09-01T15:34:34+09:00",
+   "createdAt": "2021-08-11T21:03:03+09:00"
+  },
+  {
+   "mapId": "jxt1g3wK87PsCH7dpbGeXmq",
+   "mapCode": "7C778977",
+   "mapName": "MALL INDONESIA",
+   "creatorName": "Fin",
+   "summary": "방, 건축물, 라이딩",
+   "description": "Selamat Datang di Mall Indonesia, Kalo kalian suka dengan room ini jangan lupa like ya, Terima Kasih.",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 906,
+   "visitors": 1640987,
+   "recentVisitors": 3683,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TZSyW3wK88gsDf4Z5hltKbq/ONneG3wK87i5c5f940e7ed67d973208e54a027a0e5asDf4Z81106Wy/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/jxt1g3wK87PsCH7dpbGeXmq",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2021-07-15T23:16:51+09:00",
+   "createdAt": "2021-07-02T23:10:56+09:00"
+  },
+  {
+   "mapId": "nilPN3wK87XtvDhI3IIutBj",
+   "mapCode": "A08FF98E",
+   "mapName": "Baby Jump",
+   "creatorName": "Hiyori",
+   "summary": "방, 점프, 달리기, 놀이",
+   "description": "パステルなおもちゃをイメージしたアスレチックです！ スタート地点には自分が人形になれるドールハウスの撮影スポットもあるのでぜひ写真に撮ってみて下さいね♪ 【EASY】",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 234,
+   "visitors": 426346,
+   "recentVisitors": 2856,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1LxZ33wK8aItvDhMarGyCmL/KeLfR3wK8aDf9481a6dc115b7061cec7695bc579deftvDhMb9ypPtl/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/nilPN3wK87XtvDhI3IIutBj",
+   "tags": [
+    "점프·오비",
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-02-14T14:30:55+09:00",
+   "createdAt": "2022-11-26T17:31:14+09:00"
+  },
+  {
+   "mapId": "f1DBb3wK876tR3pJD0S0UQb",
+   "mapCode": "121346D5",
+   "mapName": "おすしアスレチック",
+   "creatorName": "",
+   "summary": "점프, 음식점, 판타지",
+   "description": "おすしがたくさんのアスレチックです ❀ \" I love sushi !! \"",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 276,
+   "visitors": 648334,
+   "recentVisitors": 2145,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/uOB4Y3wK879tRwUBZqizWPM/zJ6wu3wK87c8a9b67af2fbb829e42faafea3152b695tRwUC01uS59u/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/f1DBb3wK876tR3pJD0S0UQb",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-10-06T16:08:22+09:00",
+   "createdAt": "2023-09-27T19:58:54+09:00"
+  },
+  {
+   "mapId": "Px81K3wK87cuFQnPrk2OkmR",
+   "mapCode": "24F34B3F",
+   "mapName": "SUITE ROOM AT NIGHT~of HOTEL~",
+   "creatorName": "Roo 企画最終日🍎",
+   "summary": "아지트, 모임, 포토스팟, 방",
+   "description": "I imaged a luxury hotel where you can see the night view. Complete with sauna and bedrock beth!Let's go! 夜景の見える高級ホテルをイメージしました。 サウナと岩盤浴完備！行ってみよう！",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 83,
+   "visitors": 161311,
+   "recentVisitors": 2139,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kFlJM3wK87duFThjmX7iwdf/pWbOk3wK87hd26b3f96a178793afafd681502e9eb45uFThjoj6OvFW/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/Px81K3wK87cuFQnPrk2OkmR",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "밤"
+   ],
+   "publishedAt": "2025-03-25T21:05:31+09:00",
+   "createdAt": "2023-02-10T21:42:37+09:00"
+  },
+  {
+   "mapId": "1qLkA3wK87cvjHfWd5z1Xv3",
+   "mapCode": "30D24BED",
+   "mapName": "Monet.",
+   "creatorName": "☏",
+   "summary": "드로잉, 판타지, 봄, 여름",
+   "description": "\"To see we must forget the name of the thing we are looking at.\" - Claude Monet @ALL RIGHT RESERVED",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 140,
+   "visitors": 414153,
+   "recentVisitors": 1376,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OfTD43wK870vjHg0knWsBt4/5M1eu3wK88a2393dbd7d623436344e00334e682ed50vjHg0l5E1xcP/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/1qLkA3wK87cvjHfWd5z1Xv3",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-05-19T16:08:26+09:00",
+   "createdAt": "2025-03-21T21:17:41+09:00"
+  },
+  {
+   "mapId": "cWpzm3wK87durNL8OjPMa79",
+   "mapCode": "162231F4",
+   "mapName": "K-pop Concert Stage",
+   "creatorName": "Luna Hannah",
+   "summary": "한국, 공연, 포토스팟, 아티스트",
+   "description": "Welcome to the K-pop Concert Stage! Have fun, catch a show, and stop by the merch table!",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 64,
+   "visitors": 124259,
+   "recentVisitors": 1196,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/P6tCp3wK87durXD3ucfIxM7/XLC853wK87h3f1bb7cebb82f545228d514d79bef094urXD3vjqV3Kw/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/cWpzm3wK87durNL8OjPMa79",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존",
+    "한옥",
+    "아이돌"
+   ],
+   "publishedAt": "2024-10-24T16:44:24+09:00",
+   "createdAt": "2024-10-21T11:32:09+09:00"
+  },
+  {
+   "mapId": "eqCI03wK87dukxpY0uvnGsT",
+   "mapCode": "F783ECD2",
+   "mapName": "UNIT : qiv's room",
+   "creatorName": "👽",
+   "summary": "방, 포토스팟, 일상, 집",
+   "description": "Welcome to UNIT : qiv's room ! A comfort work space home to show my recent works. This unit made with cozy design to hangout and play with your friends~ Invite your friends in here and have an intimate chit-chat!",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 42,
+   "visitors": 106442,
+   "recentVisitors": 1148,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/qHT6Z3wK87cukxq2ysRqQL8/5yElQ3wK87hab2a9436baf66cf9a8166f7f012bfb21ukxq2zkZhtNP/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/eqCI03wK87dukxpY0uvnGsT",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2024-08-13T17:18:34+09:00",
+   "createdAt": "2024-05-06T03:05:21+09:00"
+  },
+  {
+   "mapId": "com.hage.hageworld@054cad03ece39b66f29d3606e89afb84",
+   "mapCode": "com.hage.hageworld",
+   "mapName": "HAGE LIVE STUDIO",
+   "creatorName": "葉毛🌱(hage)",
+   "summary": "하모 라이브와 월드가 실시간으로 연동!",
+   "description": "HAGE LIVE STUDIO는 하게의 ZEPETO LIVE와 실시간으로 연동되는 월드입니다. LIVE에서 선물, 부스트, 팔로우, 입장 시 월드 내에 다양한 연출이 등장합니다. 선물을 보낸 사람의 아바타가 나타나는 등, LIVE에서의 응원이 스튜디오에도 전해집니다. 스튜디오의 특별석에는 주간 선물 랭킹 상위 6명의 아바타가 등장합니다. 라이브 중 랭킹 변동에 따라 좌석의 구성도 바뀝니다. 방송을 보면서 월드에서도 함께 신나게 즐겨보세요! 라이브 전후에는 카페에서 수다를 떨거나, 아케이드에서 랭킹에 도전하거나, 프린트 클럽에서 기념 촬영을 할 수 있습니다. 얼룩무늬 고양이 코테츠도 기다리고 있습니다. 카페에는 자신이 언제 ZEPETO를 시작했는지 확인할 수 있는 ‘MY ZEPETO HISTORY’가 있습니다.",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 3,
+   "visitors": 4005,
+   "recentVisitors": 300,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101569/COVER_IMAGE/0d98f131db5443ef87a026701b02a8c7/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.hage.hageworld@054cad03ece39b66f29d3606e89afb84",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "카페",
+    "파티"
+   ],
+   "publishedAt": "2026-12-04T16:00:44+09:00",
+   "createdAt": "2026-10-05T18:57:54+09:00"
+  },
+  {
+   "mapId": "com.Birthdaybooth.world@7dd8d9651f2bddea9c18e70ca3f2abd0",
+   "mapCode": "com.Birthdaybooth.world",
+   "mapName": "Birthday Photobooth",
+   "creatorName": "oçtōbèr qùêēñ ",
+   "summary": "Celebrate, pose & capture memories",
+   "description": "Welcome to Birthday Photobooth! 🎂 October 8 is my birthday, so I thought it would be fun to create this little world to celebrate! There are many different photobooths and cute photo spots to explore, each with its own theme and setup. Grab your friends, take some pictures, make some memories, and celebrate your special moments here! ♡",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 2,
+   "visitors": 2159,
+   "recentVisitors": 126,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101603/COVER_IMAGE/12c995acb4ea41208b4ae1bce612032f/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.Birthdaybooth.world@7dd8d9651f2bddea9c18e70ca3f2abd0",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2026-12-01T12:52:26+09:00",
+   "createdAt": "2026-10-08T13:09:54+09:00"
+  },
+  {
+   "mapId": "com.ren.chiikawatomo@235e05a083483545133165d98dadedff",
+   "mapCode": "com.ren.chiikawatomo",
+   "mapName": "ChiikawaTomo",
+   "creatorName": "Rena",
+   "summary": "치이카와 친구들과 보내는 작은 모험",
+   "description": "v1.1 업데이트 — 광장의 프레임률(FPS)을 높이고 튜토리얼 시스템을 개선했어요. 🌼 치이카와, 하치와레, 우사기가 기다리는 마을! 오늘은 누구와 무얼 해 볼까요? 🌱 느긋하게 풀을 뽑다가, 모험이 하고 싶어지면 숲으로 들어가 키치키치 토벌에 도전해요. 🎁 친구가 좋아할 선물을 골라 보세요. 조금 더 가까워지면, 마음에 드는 옷을 입고 나란히 산책을 떠나요!",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 10,
+   "visitors": 15996,
+   "recentVisitors": 15756,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101975/COVER_IMAGE/6fa7de8a563d47199a2ce4565dae3ef1/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.ren.chiikawatomo@235e05a083483545133165d98dadedff",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T18:27:19+09:00",
+   "createdAt": "2026-12-01T12:52:38+09:00"
+  },
+  {
+   "mapId": "hxAkD3wK88AsOW94nk8FLRg",
+   "mapCode": "2B0E6BF8",
+   "mapName": "OUR MODERN HOUSE by Riyu",
+   "creatorName": "riyu",
+   "summary": "방, 스타일, 집, 휴양",
+   "description": "Welcome To Our House! I hope everyone that visited have a great time in this map :) Feel free to explore around the map and chill with your friends,if u do like the map,u could press the like button i would really appreciate it :) Thats all and HAVE FUN!^.^",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 2537,
+   "visitors": 13232252,
+   "recentVisitors": 9952,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/qWbpo3wK877sPnFMIbpcyWv/blduf3wK87V528b36188763c9434279455e89f24a41sPnFMKZsKSNR/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/hxAkD3wK88AsOW94nk8FLRg",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2021-11-21T16:19:46+09:00",
+   "createdAt": "2021-10-05T06:19:44+09:00"
+  },
+  {
+   "mapId": "F32fP3wK887sVsJfaGzdJ3y",
+   "mapCode": "C02E395E",
+   "mapName": "Zepeto High School",
+   "creatorName": "Luna Hannah",
+   "summary": "포토스팟, 모임, 학교, 상황극",
+   "description": "Zepeto High School! Come hang out with friends in the library, cafeteria, and classrooms! Play basketball and football, or relax on the rooftop! Have fun and take pictures :)",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 824,
+   "visitors": 1239163,
+   "recentVisitors": 6749,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/QC5iQ3wK87nsVsJrN6UQSwS/etInz3wK88m1f98a52ad1da1bd0ff0ec5e0070cbd9esVsJrNQxSkS3/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/F32fP3wK887sVsJfaGzdJ3y",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존",
+    "학교"
+   ],
+   "publishedAt": "2022-01-30T14:38:23+09:00",
+   "createdAt": "2021-07-02T23:22:25+09:00"
+  },
+  {
+   "mapId": "XuuEY3wK87XuRQQZWhAK0RZ",
+   "mapCode": "2FF3A088",
+   "mapName": "Maid Cafe",
+   "creatorName": "Hiyori",
+   "summary": "샵, 상황극, 포토스팟, 카페",
+   "description": "【English】 I made a pink and cute maid cafe ! It can be even by a large number of people. 【日本語】 ピンクを基調としたメイド喫茶を作りました！ 大人数でも楽しめる座席数なのでごっこ遊びも出来ます♡ 【特殊コンセプトで遊ぶ場合の注意点】 ①分かってて入場した際のトラブルは自己責任でお願いします ②ルールやコンセプトを知らないユーザーが入ってきてしまうこともあります。優しく教えてあげてトラブルのないようにして下さい。 ③安全に全ユーザーが楽しめますように！ 特殊コンセプトは禁止しませんが、最低限のマナーは守るようにお願いします",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 400,
+   "visitors": 2442325,
+   "recentVisitors": 4221,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/L7E3U3wK87XuRQRAIj6ycMA/49B1I3wK88adf6871fa3215a37b7277704d1da3062duRQRAJ15UBCy/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/XuuEY3wK87XuRQQZWhAK0RZ",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "카페"
+   ],
+   "publishedAt": "2025-08-05T12:07:24+09:00",
+   "createdAt": "2023-04-20T16:31:47+09:00"
+  },
+  {
+   "mapId": "8316a3wK87msVQybvdtOldN",
+   "mapCode": "E7D52A76",
+   "mapName": "Modern House 2",
+   "creatorName": "F",
+   "summary": "모임, 일상, 방, 집",
+   "description": "Iconic Modern architecture",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 157,
+   "visitors": 413915,
+   "recentVisitors": 3204,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/MISOo3wK87qsVQBIZvtVbPa/WFdIA3wK876f0e8eb17717af589e23e7bf6378d2bd9sVQBJ033XkIX/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/8316a3wK87msVQybvdtOldN",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2022-02-04T11:50:45+09:00",
+   "createdAt": "2021-05-06T20:40:29+09:00"
+  },
+  {
+   "mapId": "3UkyI3wK87IsxJ0IrDpEkc4",
+   "mapCode": "C66F7EBD",
+   "mapName": "Sunset Dream Vacation Home",
+   "creatorName": "є Letha",
+   "summary": "바다, 집, 여름, 이벤트",
+   "description": "Enjoy your days off in this cozy, relaxing, private vacation home featuring plenty of indoor/outdoor living space, panoramic ocean views, and breathtaking sunset ♡",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 1583,
+   "visitors": 2655560,
+   "recentVisitors": 2950,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rIvK93wK87Jsyr5kRyhItHs/R6swS3wK87Cb68434de5ada97a6299c7b6c2569d677syr5kUmBtuiU/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/3UkyI3wK87IsxJ0IrDpEkc4",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "드림코어",
+    "바다"
+   ],
+   "publishedAt": "2021-05-26T00:09:07+09:00",
+   "createdAt": "2021-05-08T06:01:52+09:00"
+  },
+  {
+   "mapId": "com.codeler.starz@03b8ef9210a7ae0e8cbc0ca825ff756d",
+   "mapCode": "com.codeler.starz",
+   "mapName": "StarZ",
+   "creatorName": "Codeler",
+   "summary": "경쟁하고 빛나서 센터가 되어 보세요!",
+   "description": "멀티플레이 아이돌 버라이어티 쇼 StarZ에서 무대의 주인공이 되어 보세요! 다채롭고 빠른 미니게임에 도전하고 쇼 점수를 쌓아 다른 참가자들과 센터 자리를 두고 경쟁하세요. 에피소드를 완주하며 팬을 늘리고 StarZ 패스포트에서 커리어를 확인할 수 있어요. 쇼가 끝나면 피날레 무대에 올라 나만의 직캠도 남겨 보세요. 다음 StarZ는 바로 당신일지도 몰라요!",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 3,
+   "visitors": 4219,
+   "recentVisitors": 2902,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102160/COVER_IMAGE/b2195b57e3374195a24036fbc50dd3b4/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.codeler.starz@03b8ef9210a7ae0e8cbc0ca825ff756d",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "아이돌"
+   ],
+   "publishedAt": "2026-12-04T18:16:00+09:00",
+   "createdAt": "2026-11-27T15:48:25+09:00"
+  },
+  {
+   "mapId": "IBbKA3wK87Su8MC7bpfpPEJ",
+   "mapCode": "2E897824",
+   "mapName": "サブカルアスレチック",
+   "creatorName": "Hiyori",
+   "summary": "점프, 동물, 놀이, 게임",
+   "description": "水色と白のサブカルをイメージしたアスレチックです",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 100,
+   "visitors": 228001,
+   "recentVisitors": 2572,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/gF6dg3wK87Ru8MC9v7JkOVU/YHeyF3wK8aU3cc48adacfc3d3a98165caafbbf4a849u8MC9w3oD6ZY/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/IBbKA3wK87Su8MC7bpfpPEJ",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2024-04-03T20:31:33+09:00",
+   "createdAt": "2024-02-08T21:48:01+09:00"
+  },
+  {
+   "mapId": "Qrsc83wK870vcx16H825w5e",
+   "mapCode": "8122DF26",
+   "mapName": "ようちえん[Kindergarten]",
+   "creatorName": "蘭丸🐼。Ranmaru",
+   "summary": "학교, 일상, 모임, 방",
+   "description": "みんなで遊んでね 可愛い写真もたくさん撮ってね",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 370,
+   "visitors": 1044656,
+   "recentVisitors": 2496,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/u5xZa3wK87cvcx3sIniE4Qs/GpHB83wK88a3759c8c4e26e5c17648bd62efa6149f1vcx3sJaaicV2/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/Qrsc83wK870vcx16H825w5e",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2026-03-04T16:44:03+09:00",
+   "createdAt": "2022-08-21T19:09:42+09:00"
+  },
+  {
+   "mapId": "bsRCp3wK87Xv2fZUPyRXN09",
+   "mapCode": "4C3647B4",
+   "mapName": "Christmas Vintage House［ZCC class",
+   "creatorName": "rui♔ ",
+   "summary": "크리스마스, 포토스팟, 집, 히든",
+   "description": "update 2023/1 There is a hidden room entranse in the backyard! Find it and enjoy the sweets JUMP! ..... I made it with the image of an old mansion in England. I carefully produse handmade furniture and stairs. \u001b ＃hotel #couple ＃thletic ＃room ＃Valentine ＃Christmas ＃artist ＃house",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 111,
+   "visitors": 96643,
+   "recentVisitors": 1774,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/GfIqQ3wK886v2kOnMlIkWGn/KLPSg3wK885556ec83b5f1e668b78485afe811c570fv2kOnN48ecOH/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/bsRCp3wK87Xv2fZUPyRXN09",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토",
+    "점프·오비"
+   ],
+   "keywords": [
+    "포토존",
+    "학교",
+    "크리스마스"
+   ],
+   "publishedAt": "2025-11-18T17:43:39+09:00",
+   "createdAt": "2022-12-07T22:43:50+09:00"
+  },
+  {
+   "mapId": "Ja1i43wK87cufrt1qNKeO90",
+   "mapCode": "5D7E54C0",
+   "mapName": "おもちゃ アスレチック",
+   "creatorName": "shigu",
+   "summary": "점프, 놀이, 판타지",
+   "description": "カラフルなアスレチックにしてみました 🌈 \" I created a colorful toy athletic. \"",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 243,
+   "visitors": 556824,
+   "recentVisitors": 1383,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kkmv23wK87cug1BEKCJm8MO/wbud73wK87had13ded2958da22dbbb58ca1cc63b6f4ug1BELf2MYOl/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/Ja1i43wK87cufrt1qNKeO90",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2024-06-21T19:40:21+09:00",
+   "createdAt": "2024-06-12T10:15:37+09:00"
+  },
+  {
+   "mapId": "jAvHP3wK88NsYQpUBqLM8L1",
+   "mapCode": "A980C59F",
+   "mapName": "Vacation Home",
+   "creatorName": "Luna Hannah",
+   "summary": "바다, 집, 자연, 여름",
+   "description": "Welcome to the Vacation Home! Have fun, relax, and take pictures :)",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 112,
+   "visitors": 165042,
+   "recentVisitors": 1130,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/VSitx3wK873sZpHxSMydT4X/Jx7Fp3wK88ca2d03a5b6fa87b71d631405a0b38fb4bsZpHxTvryqxF/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/jAvHP3wK88NsYQpUBqLM8L1",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "바다"
+   ],
+   "publishedAt": "2022-03-14T22:42:29+09:00",
+   "createdAt": "2022-03-02T00:38:31+09:00"
+  },
+  {
+   "mapId": "IRcgH3wK87HtYf0P6AEi3Gl",
+   "mapCode": "30575F6B",
+   "mapName": "Dance Studios",
+   "creatorName": "Luna Hannah",
+   "summary": "공연, 스타일, 포토스팟, 일상",
+   "description": "Welcome to Lunar Entertainment's Dance Studios! Have fun and take pictures :)",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 1234,
+   "visitors": 5492095,
+   "recentVisitors": 1036,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/fY6A33wK87cukjOcff7WML1/YZkEd3wK87h8c10e62d20817b0a925c5497af823be0ukjOciJrFZUD/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/IRcgH3wK87HtYf0P6AEi3Gl",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2024-08-09T18:19:32+09:00",
+   "createdAt": "2022-03-21T23:15:23+09:00"
+  },
+  {
+   "mapId": "qUXLn3wK87KtXKH8uPOX5kj",
+   "mapCode": "23031BE4",
+   "mapName": "にゃんコロアスレチック",
+   "creatorName": "",
+   "summary": "점프, 동물, 판타지",
+   "description": "にゃんコロちゃん達のお部屋です！ \" Let's enjoy a soothing time with the lovely cats \"",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 606,
+   "visitors": 1488477,
+   "recentVisitors": 1032,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/nNA0B3wK87KtXKKMl0Ir0e4/qpCAM3wK87D50610c72b6d0f0128142435d3250ce14tXKKMlO6ZEJB/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/qUXLn3wK87KtXKH8uPOX5kj",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-12-10T22:56:53+09:00",
+   "createdAt": "2023-11-27T20:57:31+09:00"
+  },
+  {
+   "mapId": "FdVsE3wK87htxLuzoZSGXQM",
+   "mapCode": "E4B5F0BD",
+   "mapName": "Chill Vibes Room",
+   "creatorName": "Luna Hannah",
+   "summary": "2023콜라보, 아지트, 집, 모임",
+   "description": "Welcome to the Chill Vibes Room! Hang out, relax, and have fun!",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 235,
+   "visitors": 494320,
+   "recentVisitors": 1028,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jnIP53wK87htxLvgk4UaO56/yle2A3wK8947666c873f715d84db434b74517bf5620txLvgkGx2O1A/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/FdVsE3wK87htxLuzoZSGXQM",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-03-07T16:44:30+09:00",
+   "createdAt": "2022-11-15T05:09:31+09:00"
+  },
+  {
+   "mapId": "com.iraem.world040@52ead53be233505f7cb6a47fa90a0769",
+   "mapCode": "com.iraem.world040",
+   "mapName": "Attack On Type - 영단어 타자대전",
+   "creatorName": "IraEm",
+   "summary": "타이핑 실력에 자신 있나요? ⌨️",
+   "description": "떨어지는 영어 단어를 타이핑해서 단어를 모으고 보스를 무찔러 보세요! 📒 플레이할수록 영어 단어장에 단어가 기록돼요. 🏅 영단어를 모으고 멋진 뱃지를 자랑해 보세요. ⭐ 많이 플레이할수록 레벨도 업! 영단어 암기도 업! 어택 온 타이프에서 실력을 쑥쑥 키워 보세요!",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 1,
+   "visitors": 363,
+   "recentVisitors": 363,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102319/COVER_IMAGE/636a9fe9e43547d891b29282f3e617c7/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.iraem.world040@52ead53be233505f7cb6a47fa90a0769",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-05T12:32:13+09:00",
+   "createdAt": "2026-12-01T10:00:24+09:00"
+  },
+  {
+   "mapId": "E6w3f3wK87dunyYNzsRc6pN",
+   "mapCode": "9E0DB74B",
+   "mapName": "swimming center",
+   "creatorName": "JAY.T",
+   "summary": "포토스팟, 건축물, 스타일, 올림픽",
+   "description": "retro swimming pool vibes designed by JAY.T©studio2024",
+   "like": 96,
+   "likePercent": 96,
+   "hate": 57,
+   "visitors": 105513,
+   "recentVisitors": 160,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/v9v9F3wK87cunyZ9AwrDxHZ/EUihj3wK87F7060f84f0e368d7eebbeb8f0a904c435unyZ9BDDK3CK/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/E6w3f3wK87dunyYNzsRc6pN",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2024-09-12T05:22:58+09:00",
+   "createdAt": "2024-05-23T14:36:23+09:00"
+  },
+  {
+   "mapId": "6oEKZ3Wk87EVbJDwSr6Rzl7",
+   "mapCode": "5AE221DC",
+   "mapName": "Hangout",
+   "creatorName": "R",
+   "summary": "파티, 모임, 포토스팟, 카페",
+   "description": "Nongkrong Bareng.",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 1385,
+   "visitors": 8674147,
+   "recentVisitors": 22039,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RvSP3Wk8B2VbJE1BL1hOvi/1uJZB3Wk87nVbJE1Br1hOvi/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6oEKZ3Wk87EVbJDwSr6Rzl7",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "카페",
+    "파티"
+   ],
+   "publishedAt": "2026-11-25T17:15:21+09:00",
+   "createdAt": "2023-05-26T10:52:42+09:00"
+  },
+  {
+   "mapId": "5mb7x3wK876tUJt1kxl3pCB",
+   "mapCode": "97B4E3D8",
+   "mapName": "わんちゃんアスレチック",
+   "creatorName": "",
+   "summary": "점프, 동물, 판타지",
+   "description": "可愛いわんちゃん達のアスレチックです 🐕",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 464,
+   "visitors": 1042726,
+   "recentVisitors": 10284,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/SfEbM3wK876tUJt71GEPHp7/mjOyz3wK87u8924984f70af26b3f90f19b3fd9d7852tUJt73Lh1OfL/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/5mb7x3wK876tUJt1kxl3pCB",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-11-08T17:50:51+09:00",
+   "createdAt": "2023-08-23T21:23:46+09:00"
+  },
+  {
+   "mapId": "bW6NU3wK87cubXkXMuhhS5Y",
+   "mapCode": "5B7B5452",
+   "mapName": "Idol Dorms",
+   "creatorName": "Luna Hannah",
+   "summary": "공연, 포토스팟, 일상, 집",
+   "description": "Welcome to the Idol Dorms! Have fun and take pictures :)",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 407,
+   "visitors": 1240911,
+   "recentVisitors": 7067,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZlUUX3wK87dujtyYgrtsmPe/6D40P3wK87ha696e49ab15a7d0990ea4ab726ad1ab1ujtyYhmDynH2/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/bW6NU3wK87cubXkXMuhhS5Y",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존",
+    "아이돌"
+   ],
+   "publishedAt": "2024-07-31T20:38:05+09:00",
+   "createdAt": "2022-03-14T23:05:39+09:00"
+  },
+  {
+   "mapId": "hrrHq3wK889tBnfnnm6rKfH",
+   "mapCode": "EBC113E2",
+   "mapName": "THE NEXT VILLA",
+   "creatorName": "JAY.T",
+   "summary": "집, 건축물, 부스, 스타일",
+   "description": "Taste of modernism style Inspired raw materials-The internal space blens to outdoor surrounding with the landscape design , I have bridging the gap between architecture and nature to create a timeless house. I hope you're at ease in my place. coryright®2021 design by JAY.T studio",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 276,
+   "visitors": 378813,
+   "recentVisitors": 5581,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/k8GCY3wK88dtBnhPlXEADBe/zU0rc3wK888724d4a11349442e48b520113738a3edftBnhPmJvTDJg/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/hrrHq3wK889tBnfnnm6rKfH",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2023-04-17T16:12:24+09:00",
+   "createdAt": "2021-05-23T13:16:56+09:00"
+  },
+  {
+   "mapId": "LEV5r3wK88ssLTXZvdvuu3U",
+   "mapCode": "828EEFAA",
+   "mapName": "brillit's modern beach villa (sunset)",
+   "creatorName": "🔆🇧​🇷​🇮​🇱​🇱​🇮​🇹🔆",
+   "summary": "바다, 라이딩, 모험, 이벤트",
+   "description": "Welcome to Brillit's modern beach villa! Enjoy multiple views to take selfies. party, play, swim, drive, explore and just relax at diferent places! HAVE FUN!!!",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 597,
+   "visitors": 663399,
+   "recentVisitors": 3805,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/L5VRm3wK88qsMgnsjKf9WEl/JxOmc3wK88i8e8c4dc485f4104bc9261f72ccd2e290sMgnsmqsawMj/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/LEV5r3wK88ssLTXZvdvuu3U",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "파티",
+    "바다"
+   ],
+   "publishedAt": "2021-10-19T14:56:25+09:00",
+   "createdAt": "2021-04-28T04:18:07+09:00"
+  },
+  {
+   "mapId": "KBoHx3wK873t0wa8GYieMOX",
+   "mapCode": "C07149A7",
+   "mapName": "สงกรานต์",
+   "creatorName": "REGENT",
+   "summary": "강릉, 벚꽃, 한국, 설날",
+   "description": "สงกรานต์ ประเพณีวันสงกรานต์ของชาวไทย",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 280,
+   "visitors": 781459,
+   "recentVisitors": 3460,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/WPZ8g3wK872t0HzzIlIceQB/LqE7I3wK88f74809d259a73d40f74a4c3b531b1e6b4t0HzzJavLxAb/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/KBoHx3wK873t0wa8GYieMOX",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "한옥",
+    "꽃"
+   ],
+   "publishedAt": "2022-03-23T20:16:53+09:00",
+   "createdAt": "2022-03-19T18:27:57+09:00"
+  },
+  {
+   "mapId": "J4b6h3wK87rtrzS3V9zGX5e",
+   "mapCode": "A578D263",
+   "mapName": "初心者対決アスレチック",
+   "creatorName": "iro",
+   "summary": "점프, 달리기, 놀이, 게임",
+   "description": "2人で対決出来るアスレチックです！是非友達と一緒にチャレンジしてください！ 今すぐチャレンジ！",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 1115,
+   "visitors": 3159619,
+   "recentVisitors": 3335,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/7mffI3wK87strX8raLMIA0K/1hcW03wK88L49088162584d6bcd1c1f82ba04e7b601trX8rbzsnYpY/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/J4b6h3wK87rtrzS3V9zGX5e",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-01-05T16:08:35+09:00",
+   "createdAt": "2022-12-31T16:41:14+09:00"
+  },
+  {
+   "mapId": "X0nty3wK879tEv894B5urWk",
+   "mapCode": "01A70F14",
+   "mapName": "BETTER TOGETHER | HOME - Khippu and Cinn",
+   "creatorName": "ᥴіᥒᥒძrᥱᥲ ",
+   "summary": "방, 스타일, 일상, 집",
+   "description": "Welcome to our cozy haven, where warmth meets comfort and every corner whispers stories of home. This map was created by Nie, but my partner and I decided to enhance it further, as this is our one-time map house. My partner, being a beginner, ventured into working on the map, and I supported him in constructing a better house by providing guidance, ideas, and design input. We deliberated on every aspect, making numerous decisions, and making several adjustments along the way. In the end, we successfully built our dream house. khippu_ miylk.milk ni3zpt0",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 187,
+   "visitors": 423359,
+   "recentVisitors": 2404,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/W6g4e3wK8aVu0N2t4sxbAug/P18KQ3wK8aU8611043fce685a309fe79b66b6d0f45bu0N2t5b46Wfv/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/X0nty3wK879tEv894B5urWk",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "드림코어"
+   ],
+   "publishedAt": "2024-01-12T04:52:10+09:00",
+   "createdAt": "2023-05-17T17:29:10+09:00"
+  },
+  {
+   "mapId": "VIgil3wK88xsUyXQNGClZNt",
+   "mapCode": "AD1EF450",
+   "mapName": "STAGE ARENA",
+   "creatorName": "ryota",
+   "summary": "공연, 아티스트, 파티, 이벤트",
+   "description": "concert hall",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 21,
+   "visitors": 59536,
+   "recentVisitors": 2134,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/FMyRC3wK88xsUz2XcnH5Ya5/ATDvA3wK8854b45c59d5328811cbf96eb70838bfe66sUz2XcYSw6cc/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/VIgil3wK88xsUyXQNGClZNt",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "파티"
+   ],
+   "publishedAt": "2022-01-20T02:20:45+09:00",
+   "createdAt": "2022-01-10T13:43:25+09:00"
+  },
+  {
+   "mapId": "6xU7V3wK87KtWgj7cDlxW1e",
+   "mapCode": "FE345E5E",
+   "mapName": "Goodnight",
+   "creatorName": "。.:*:・'°☆",
+   "summary": "모임, 집, 사랑, 밤",
+   "description": "For you, Before u go to bed, i want u to know how much i love and cherish u. I truly hope that someday i will be able to tell u this in person everyday before sleep. Goodnight :3",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 100,
+   "visitors": 203067,
+   "recentVisitors": 1509,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/NurP93wK87KtWgkdeIhFrwo/LiDfj3wK87Aaffdb142fb6e111dc4e13d5a5cb0cb02tWgkdfxiTJPU/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6xU7V3wK87KtWgj7cDlxW1e",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2023-11-24T13:47:47+09:00",
+   "createdAt": "2022-09-05T17:41:26+09:00"
+  },
+  {
+   "mapId": "6Rms23Wk884VQcfgeR1lji5",
+   "mapCode": "A19D8813",
+   "mapName": "마음산책",
+   "creatorName": "온에어곰",
+   "summary": "히든, 자연, 공원, 모험",
+   "description": "지칠때 마음산책에서 잠깐 쉬었다 가자곰. 마음키우곰즈와 함께 고민과 이야기를 나눠보자곰. 멘토링 약속은 키우곰에게 dm달라곰! 세 가지 산책로 코스를 걸으며 마음힐링 해봐도 좋다곰~! 1. 나른나른 편하게 둘러볼 수 있는 호수공원 2. 바닷속 생태계가 한눈에! 아쿠아리움 3. 다이나믹한 도전을 즐길 수 있는 둥둥섬 코스 중간중간에 있는 게시판도 찾아서 질문에 답해보자곰! #마음키우곰즈 #힐링톡톡",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 78,
+   "visitors": 373001,
+   "recentVisitors": 1455,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jXG23Wk886VQcgFY61jatE/6S41E3Wk87mVQcgFYf6Rmtb/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6Rms23Wk884VQcfgeR1lji5",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-07-30T19:12:19+09:00",
+   "createdAt": "2022-12-05T03:57:38+09:00"
+  },
+  {
+   "mapId": "AOrU63wK88dt58EqjJlNwru",
+   "mapCode": "F5386901",
+   "mapName": "가평 설악고등학교 Seorak High School",
+   "creatorName": "얄라리얄라",
+   "summary": "아지트, 상황극, 학교, 건축물",
+   "description": "경기도 가평군 설악면에 있는 설악고등학교는 농촌의 작은 학교입니다. 푸른 산과 맑은 호수가 있어 공기가 맑고 사람들의 마음씨도 아름다운 곳이지요. 관광객들이 많이 찾는 남이섬과 가까운 곳이고 근처에 스위스 테마마을, 쁘띠프랑스, 이탈리아 테마마을이 있어 늘 많은 사람들로 붐비는 곳입니다. 1968년에 개교하여 53년 동안 지역의 인재를 기르고 있는 공립학교로 다문화 가정 친구와 외국인 친구가 많아 작은 지구촌처럼 느껴지는 곳입니다. 전교생이 160여명 뿐이라 선후배 간에도 친하고 세계시민으로 성장하기 위해 열심히 공부하는 학교랍니다. Seorak High School, located in Seorak-myeon, Gapyeong-gun, Gyeonggi-do, is a small school in rural areas. Seorak has green mountains and clear lakes with fresh air and people's minds are also beautiful. It is also close to Nami Island, where many tourists visit, and there are Swiss theme villages, Petit France, Italian theme villages nearby, which are always crowded with many people. Seorak High School opened in 1968 and has been striving to cultivate local talent for 53 years. Since there are only 160 students in the whole school, they get along well between seniors and juniors.",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 396,
+   "visitors": 2327421,
+   "recentVisitors": 1455,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ok0sj3wK87rt6Ix7iE5giCu/LH1Ie3wK888881ea2d80bb26a768731f7dbbe6bfdc0t6Ix7joBnPoy/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/AOrU63wK88dt58EqjJlNwru",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2022-05-26T06:49:11+09:00",
+   "createdAt": "2022-01-08T03:44:33+09:00"
+  },
+  {
+   "mapId": "ofYNg3wK87Xt3s0OdpuKfWD",
+   "mapCode": "A708D393",
+   "mapName": "อยุธยา THAILAND",
+   "creatorName": "REGENT",
+   "summary": "목포, 안동",
+   "description": "ยินดีต้อนรับสู่เเมพ อยุธยา THAILAND ของเรา ทุกท่านสามารถเข้าชมหรือเล่นได้อย่างอิสระ เเมพนี้สร้างขึ้นมาเพื่อ จำลองเมืองอยุธยาเมืองโบราณของชาวไทยในอดีต มีเเม่น้ำลำธารเเละหมู่บ้านที่อุดมสมบูรณ์ พร้อมกับเรือนไทยหลังใหญ่ที่เป็นบ้านของขุนนางในวังสมัยก่อน ขอให้สนุกกับเเมพของเรา เเล้วเจอกันในอยุธยา",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 129,
+   "visitors": 220224,
+   "recentVisitors": 1336,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OUeGP3wK88kt3s0VHrbRU8g/uLlBm3wK878c3080288ca8bf55c899fb30ae8cbe5ddt3s0VIfPibIC/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/ofYNg3wK87Xt3s0OdpuKfWD",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2022-04-21T17:56:33+09:00",
+   "createdAt": "2022-04-12T22:10:55+09:00"
+  },
+  {
+   "mapId": "QfR6U3wK879tIjsVorowGnc",
+   "mapCode": "6B28BE03",
+   "mapName": "High School",
+   "creatorName": "Strawberry 딸기",
+   "summary": "학교, 자연",
+   "description": "A big high school, cherry blossoms, romance, mystery, and a missing student. What's next? It's your choice!",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 103,
+   "visitors": 130721,
+   "recentVisitors": 1164,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9I0s53wK876tIju8vyNnosj/1qrCl3wK87c104cd86a9f85d9864b8df29053f09591tIju8wiRR3dl/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/QfR6U3wK879tIjsVorowGnc",
+   "tags": [
+    "일상·롤플레이",
+    "공포·미스터리"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2023-06-29T16:33:32+09:00",
+   "createdAt": "2023-06-27T03:32:00+09:00"
+  },
+  {
+   "mapId": "ecFNF3wK892tbUtnjTyYxxt",
+   "mapCode": "A3103A14",
+   "mapName": "Cozy Modern House",
+   "creatorName": "SHAZ ",
+   "summary": "방, 포토스팟, 모임, 집",
+   "description": "A wonderful sensation of coziness.",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 2935,
+   "visitors": 4791199,
+   "recentVisitors": 1112,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kW3AS3wK892tbUtsxtXmxtG/O44mi3wK88Zb15888f44ad4ce33189daa31c9831a8atbUtsyo6O7CR/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/ecFNF3wK892tbUtnjTyYxxt",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2022-07-19T15:11:49+09:00",
+   "createdAt": "2022-01-07T23:13:04+09:00"
+  },
+  {
+   "mapId": "com.b4bu.winter@addac88b6ae42b5fcfc6899b11a7fb1f",
+   "mapCode": "com.b4bu.winter",
+   "mapName": "Noël",
+   "creatorName": "B4bu",
+   "summary": "The Sweetest Winter Night",
+   "description": "“Wrapped in a little magic and love, beneath the stillness of Christmas night.♥ Seating Area14 BGM/Blush Pink Christmas Tree",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 1,
+   "visitors": 327,
+   "recentVisitors": 327,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102109/COVER_IMAGE/8fcf2592accf422fb860c3cf1c2204f6/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.b4bu.winter@addac88b6ae42b5fcfc6899b11a7fb1f",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "크리스마스",
+    "밤"
+   ],
+   "publishedAt": "2026-12-04T15:15:00+09:00",
+   "createdAt": "2026-12-04T15:15:00+09:00"
+  },
+  {
+   "mapId": "com.iraem.world029@69280927125abecf7cdcf8af422243d4",
+   "mapCode": "com.iraem.world029",
+   "mapName": "마법 호박 학교",
+   "creatorName": "IraEm",
+   "summary": "마법 호박 키우기! 🧙‍♀️🎃",
+   "description": "Update: Dress shop bug fixed, new pumpkins added. ✨ 마법 학교 연금술 실습실에 오신 것을 환영합니다! 🧙‍♀️🎃 나만의 귀여운 마법 호박을 키우고 수확하는 힐링 방치형 게임 <매직펌킨스쿨>! 🧪 다양한 마법 물약으로 호박을 빠르게 성장시키고 레어 호박을 수확해보세요! 📸 수확한 성적표(Rank)와 함께 귀여운 마법사 아바타 인증샷도 찰칵! 지금 바로 마법 실습실로 들어오세요! ✨🔮 🎵BGM: Created with Google Flow #매직펌킨스쿨 #MagicPumpkinSchool #제페토월드 #방치형게임 #힐링게임 #Zepeto #방치형게임 #idle",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 3,
+   "visitors": 3263,
+   "recentVisitors": 156,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101676/COVER_IMAGE/d1cd00eb0b6d4776a2278b793fc74a72/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.iraem.world029@69280927125abecf7cdcf8af422243d4",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2026-12-06T10:02:47+09:00",
+   "createdAt": "2026-10-08T19:35:11+09:00"
+  },
+  {
+   "mapId": "6RtK53Wk878Vc4ewAv1lgbQ",
+   "mapCode": "35FC52E6",
+   "mapName": "Night City Drive",
+   "creatorName": "Mermai ",
+   "summary": "도시, 모임, 놀이, 라이딩",
+   "description": "Let's invite your friend and loved one to go on longdrive with you. Welcome to Night City Drive. Come and experience the unique view of futuristic city and long drive. Visit finish point to enjoy the whole view of world through city light tower.",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 146,
+   "visitors": 204039,
+   "recentVisitors": 40,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrEN3Wk87LVc4eye56RtLe/1uFQg3Wk89CVc4eyed1wOFQ/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6RtK53Wk878Vc4ewAv1lgbQ",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이",
+    "점프·오비"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2026-12-02T18:37:42+09:00",
+   "createdAt": "2021-04-10T22:44:36+09:00"
+  },
+  {
+   "mapId": "PjFYT3wK88vt4iLj9H6z39V",
+   "mapCode": "67AB9589",
+   "mapName": "AFTER SCHOOL",
+   "creatorName": "flo",
+   "summary": "학교, 모임, 놀이, 방",
+   "description": "This map is about things to do after school",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 7655,
+   "visitors": 19926662,
+   "recentVisitors": 146638,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/LyA1M3wK88vt4iPS228bQff/jOIsZ3wK89F82934c3f8fe4ab87a1de13684c7c554bt4iPS2DFmfPb/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/PjFYT3wK88vt4iLj9H6z39V",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2022-05-02T10:50:27+09:00",
+   "createdAt": "2020-09-15T13:33:44+09:00"
+  },
+  {
+   "mapId": "7zCtM3wK88AsXcL8wetIpz0",
+   "mapCode": "AC701121",
+   "mapName": "Modern Family Farmhouse",
+   "creatorName": "bεbε♡",
+   "summary": "집, 상황극",
+   "description": "- Open concept living room and kitchen - Formal dining room - 5 Bedrooms en suite (1 Master) - Breakfast nook - Mud room - Media/Family room - Laundry room - Home office - Nursery - 2 Cars parking garage Thank you for visiting~ Have fun roleplaying at this house ^^ any suggestions/improvements you may dm me!",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 1448,
+   "visitors": 3173447,
+   "recentVisitors": 28681,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/VWrz53wK88xsXcXgHRif1Lr/Z8W6g3wK87t08f5c40ff95c35b081e7b6a3cfce1e7fsXcXgItmPZLn/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/7zCtM3wK88AsXcL8wetIpz0",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2022-02-17T17:58:28+09:00",
+   "createdAt": "2022-01-27T03:02:37+09:00"
+  },
+  {
+   "mapId": "VAdEG3wK874sIjZKgHUCs3p",
+   "mapCode": "C80AA977",
+   "mapName": "레이싱시티 Racing City レーシングシティ (ver 1.3)",
+   "creatorName": "NX",
+   "summary": "바다, 라이딩, 게임, 휴양",
+   "description": "버전 1.3 업데이트! ( 해저터널, 현수교 코스 추가 ) 낭만적인 바닷가 모래사장을 출발하여 가파른 절벽의 해안가와 박쥐가 출몰하는 으쓱한 동굴 속을 달리세요. 위험한 협곡과 초록 초록 힐링할 수 있는 숲속, 시끌벅적한 도심 속 드라이빙도 즐길 수 있어요. 박진감 넘치는 짜릿한 레이싱을 즐겨보세요. Version 1.3 Update! ( Undersea Tunnel, suspension bridge ) Start from the romantic beach sand and drive through the steep cliff coast and the shrug of a bat-infested cave. You can also enjoy dangerous canyons, healing green forests, and noisy driving in the city center. Enjoy thrilling racing with excitement.",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 910,
+   "visitors": 1918242,
+   "recentVisitors": 12745,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/G6llK3wK88zsOVWapS33sHt/Zokfn3wK87V02a553947ddea73ed42ba8208dfdf786sOVWasHntCOk/thumbnailResize/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/VAdEG3wK874sIjZKgHUCs3p",
+   "tags": [
+    "감성·포토",
+    "점프·오비",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "바다"
+   ],
+   "publishedAt": "2021-11-16T22:29:13+09:00",
+   "createdAt": "2021-08-10T00:27:33+09:00"
+  },
+  {
+   "mapId": "3H86w3wK87Ru37qVu1cBslR",
+   "mapCode": "0DCC4EA5",
+   "mapName": "N&X Mansion II",
+   "creatorName": "N",
+   "summary": "휴양, 낮, 집, 놀이",
+   "description": "enjoy your holiday :)",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 420,
+   "visitors": 810263,
+   "recentVisitors": 10462,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/c2RDQ3wK87Ru37r490moOQM/PsCO33wK8aU5e0ffa1ced3b215b2d4afc8134ad845bu37r49MHtQ8B/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/3H86w3wK87Ru37qVu1cBslR",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2024-02-22T19:14:10+09:00",
+   "createdAt": "2022-01-28T01:38:17+09:00"
+  },
+  {
+   "mapId": "X96ht3wK88dt4Mj94rDHuPH",
+   "mapCode": "339C7F89",
+   "mapName": "Modern Office Design",
+   "creatorName": "Luna Hannah",
+   "summary": "포토스팟, 일상, 도시, 랜드마크",
+   "description": "Welcome to Lunacorp HQ! Have fun and take pictures!",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 144,
+   "visitors": 338701,
+   "recentVisitors": 4736,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/2Qm973wK88dt5nct7uHzPy2/sie2D3wK88nfa72b4653bde12f300b9e005bea3fef6t5nct8e49US8/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/X96ht3wK88dt4Mj94rDHuPH",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2022-05-12T22:13:28+09:00",
+   "createdAt": "2022-05-03T22:39:50+09:00"
+  },
+  {
+   "mapId": "ClbI73wK88dt4px7w2Yfs8Z",
+   "mapCode": "D52201AE",
+   "mapName": "-기숙사 고등학교-dormitory high school",
+   "creatorName": "young",
+   "summary": "놀이, 일상, 학교, 상황극",
+   "description": "기숙사가 있는 고등학교 입니다! 친구들과의 학창시절을 떠올려보면서 같이 구경 해보는건 어떨까요? 1층 : 보건실, 교장실, 급식실 2층 : 컴퓨터실, 도서실, 기숙사 2개의 방 3층 : 우리반, 교무실, 기숙사 2개의 방 이렇게 구성되어 있답니다! 운동장도 있으니 공부에 지쳤을 때 같이 나가서 놀아보아요! -funny dormitory school- 이 학교는 다른학교를 모티브로 해서 만들지 않았습니다! 오직 저의 가상 학교입니다",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 269,
+   "visitors": 1676995,
+   "recentVisitors": 4687,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ct6cN3wK88at4Wqnu6jY0IO/ZbXQ93wK88ne3eebaf3d434713ddb5778439565beect4WqnuQkOXMi/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/ClbI73wK88dt4px7w2Yfs8Z",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2022-05-09T18:00:04+09:00",
+   "createdAt": "2022-04-30T01:11:00+09:00"
+  },
+  {
+   "mapId": "vYT1V3wK879tNh8ByYVfvxw",
+   "mapCode": "2BBFD326",
+   "mapName": "MONOCHROME JUMP",
+   "creatorName": "Hiyori",
+   "summary": "점프, 레트로, 놀이, 모임",
+   "description": "【English】 I created a monochrome athletic! I plan to hold a black and white photo contest for the photo contest for it on the wall when the number of visitors increases,,, 【日本語】 モノクロのアスレチックを作りました！ リクエストありがとうございました♪",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 359,
+   "visitors": 709540,
+   "recentVisitors": 3982,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/mFYFl3wK879tPK1Fo27hhpF/gorEx3wK87cb23cdb2338c2a88b643106c5dc21ec81tPK1FoIAGiLm/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/vYT1V3wK879tNh8ByYVfvxw",
+   "tags": [
+    "점프·오비",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2023-09-16T15:05:22+09:00",
+   "createdAt": "2023-08-18T18:23:09+09:00"
+  },
+  {
+   "mapId": "EZpk93wK899tmvvjSICz7YQ",
+   "mapCode": "4B704A27",
+   "mapName": "my APARTMENT",
+   "creatorName": "__𝚏𝚞𝚛𝚐",
+   "summary": "사랑, 집, 바다, 방",
+   "description": "this map is an exact replica of my actual apartment (except the island). come check it out!",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 741,
+   "visitors": 2278449,
+   "recentVisitors": 3806,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/vi3bj3wK89atmvAjAA9tOyx/8F9fV3wK88z740e441b1bbc1938b8ba47ed1f854f08tmvAjBu1OPK3/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/EZpk93wK899tmvvjSICz7YQ",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "바다"
+   ],
+   "publishedAt": "2022-11-09T15:18:16+09:00",
+   "createdAt": "2022-04-10T02:21:37+09:00"
+  },
+  {
+   "mapId": "com.catvibe.adoptone@d254dfda17a654443eede8d449b96e29",
+   "mapCode": "com.catvibe.adoptone",
+   "mapName": "입양할래?",
+   "creatorName": "CatVibe.Lab",
+   "summary": "알 뽑고 펫 키워서 타고 날자! 친구랑 거래까지🐾",
+   "description": "🐾 입양 센터에서 알을 뽑으면 그 자리에서 펫이 태어나요! 시바견, 고양이부터 유니콘 · 불사조 · 용 · 구미호 같은 신화 펫까지 100종이 넘어요. 배고프면 밥 주고, 졸리면 재우고, 산책하고 놀아 주며 키워 주세요. 신생아부터 성체까지 6단계로 자라요. 다 자란 펫은 등에 타고 달리고, 다 자란 네온 · 메가 펫과는 하늘을 날아요. 같은 펫 성체 4마리를 합치면 빛나는 네온, 네온 4마리를 합치면 메가! ✨ 이런 것도 할 수 있어요 - 친구와 펫 · 꾸밈 · 물고기를 맞바꾸는 거래 - 가구로 내 집 꾸미기, 친구 집 놀러 가기 - 부두에서 낚시하고 물고기 도감 채우기 - 마을 주민들의 부탁을 들어주는 이야기 - 모자 · 안경 · 망토 꾸미기, 미용실에서 털 색 칠하기 - 주간 돌봄 랭킹 1위는 광장 전광판에! 오늘은 어떤 펫을 입양할래?",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 2,
+   "visitors": 2925,
+   "recentVisitors": 2881,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101974/COVER_IMAGE/47559a6fc0fe409dab6c1322e0958e42/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.catvibe.adoptone@d254dfda17a654443eede8d449b96e29",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-05T10:35:24+09:00",
+   "createdAt": "2026-12-04T13:23:47+09:00"
+  },
+  {
+   "mapId": "LllBS3wK87NthpDuJBHYzUY",
+   "mapCode": "A31ECC01",
+   "mapName": "DARK RED ROOM 2,NZK.",
+   "creatorName": "Nᴏᴢᴀᴋɪ",
+   "summary": "포토스팟, 집, 사랑, 아티스트",
+   "description": "The same vibe like the first map but this one the upgrade one ;). A place to hangout with friends and chilling together:). I hope everyone enyoy it and tysm for thr visit , love you guys :)-NZK",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 193,
+   "visitors": 387550,
+   "recentVisitors": 2149,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/NuCct3wK87KthpEg2xZFZmF/kcVFV3wK87C6ee8bd319a83d0f7070c0af06cd1249athpEg3iVDw8J/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/LllBS3wK87NthpDuJBHYzUY",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2022-09-16T19:13:45+09:00",
+   "createdAt": "2022-09-07T22:16:48+09:00"
+  },
+  {
+   "mapId": "xdYDj3wK87duzFChqHgFcff",
+   "mapCode": "881748D0",
+   "mapName": "M.I.X modern house",
+   "creatorName": "xyloukie",
+   "summary": "방, 집, 밤, 파티",
+   "description": "welcome to MD modern house! i hope you guys enjoy playing on this map if you like this map , please press the like button thank you and have fun!",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 75,
+   "visitors": 252423,
+   "recentVisitors": 1920,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Arg9k3wK87cuzFJoArIEdFo/rTIhe3wK87F1c623f55d74a862baeb4711ea38c4d02uzFJoB5jhJI2/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/xdYDj3wK87duzFChqHgFcff",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "파티",
+    "밤"
+   ],
+   "publishedAt": "2025-01-15T19:45:50+09:00",
+   "createdAt": "2023-03-17T20:33:23+09:00"
+  },
+  {
+   "mapId": "fqX0E3wK876tTyef5LSvv62",
+   "mapCode": "B1917E93",
+   "mapName": "ピンクと黒のアスレ y2k PINK&BLACK obby",
+   "creatorName": "な か の🪩🩶",
+   "summary": "점프, 달리기, 게임, 놀이",
+   "description": "ピンクと黒で形成されたアスレチックです:) y2kっぽくしました PINK×BLACK jump map (obby) 핑크×검정 jump map",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 68,
+   "visitors": 69735,
+   "recentVisitors": 1745,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jF0io3wK876tTyeoJH4PQp8/6MdsH3wK8748a0c88df63cd883fe94d6c0db1e54ab4tTyeoKh3LsSX/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/fqX0E3wK876tTyef5LSvv62",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [
+    "오비"
+   ],
+   "publishedAt": "2023-10-29T01:01:59+09:00",
+   "createdAt": "2023-09-20T20:16:17+09:00"
+  },
+  {
+   "mapId": "6j4Z53wK88xt9Sb2SJVOYLk",
+   "mapCode": "A3A2EBC6",
+   "mapName": "Kidz Playground",
+   "creatorName": "Hildur",
+   "summary": "어린이날, 놀이, 일상, 공원",
+   "description": "Ah it's a perfect day... a perfect day to go to the playground! Come on let's go and play in the playground together! It's located in a nice park. It's so colourful! Hey let's see who can make the best sandcastle! Enjoy! // Hildur",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 32,
+   "visitors": 38690,
+   "recentVisitors": 1435,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/odWKl3wK892tbBE8O6Ly0Vn/heCoZ3wK88O4a9bb3993e78220bcc7e69aa690dc935tbBE8PwREEVm/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6j4Z53wK88xt9Sb2SJVOYLk",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2022-07-18T13:32:22+09:00",
+   "createdAt": "2022-06-26T23:09:42+09:00"
+  },
+  {
+   "mapId": "1ljCP3Wk875Vc4f58A6Rms2",
+   "mapCode": "A774E76D",
+   "mapName": "Snow Village",
+   "creatorName": "Mermai ",
+   "summary": "겨울, 모임, 판타지, 포토스팟",
+   "description": "Welcome to your ultimate Wintertainment Experience...Enjoy a winter wonderland experience at Snow Village.",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 89,
+   "visitors": 63239,
+   "recentVisitors": 59,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1Yqds3Wk876Vc4f8DdTAcvg/1Yp5F3Wk89NVc4f8EA6Rmud/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1ljCP3Wk875Vc4f58A6Rms2",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-02T18:33:35+09:00",
+   "createdAt": "2021-04-07T14:28:28+09:00"
+  },
+  {
+   "mapId": "6RtL83Wk878Vc4fEgZ1q0La",
+   "mapCode": "BFB31373",
+   "mapName": "Moon Cafe",
+   "creatorName": "Mermai ",
+   "summary": "카페, 모임, 판타지, 겨울",
+   "description": "Moon Cafe is more like a fantasy world cafe. Welcome to Moon Cafe and enjoy hot coffees, cold coffees, snacks, and more with your friends and loved ones. Enjoy the nature experience inside the cafe. Go to the rooftop and get a nice view of the crescent while enjoying your coffee. Take a photo with Ice Mountain and ice bridge. Find the end spot of heart cloud and take a photo.",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 60,
+   "visitors": 46465,
+   "recentVisitors": 16,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1ligU3Wk876Vc4fIUV1YtDz/1nsYh3Wk89BVc4fIV51ligF/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6RtL83Wk878Vc4fEgZ1q0La",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "카페",
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-02T18:41:36+09:00",
+   "createdAt": "2021-07-12T15:08:20+09:00"
+  },
+  {
+   "mapId": "3WN3R3wK879tSnUkuOrmn89",
+   "mapCode": "DF10034D",
+   "mapName": "STARBOY night appt.",
+   "creatorName": "",
+   "summary": "방, 도시, 사랑, 밤",
+   "description": "i creat a map with of my friend ACE vibe. its a moderne appt in city",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 3994,
+   "visitors": 18070427,
+   "recentVisitors": 73431,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/f1ZlT3wK876tT3xWGk4PpQM/boCQA3wK87c3b9aa339541ee26b82351575da81d2a5tT3xWH3Cfjnx/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/3WN3R3wK879tSnUkuOrmn89",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2023-10-23T16:37:19+09:00",
+   "createdAt": "2023-10-11T22:34:38+09:00"
+  },
+  {
+   "mapId": "com.potato.sabotage@eea962c04628087591881793017d6fa4",
+   "mapCode": "com.potato.sabotage",
+   "mapName": "Among Us",
+   "creatorName": "감자도링스",
+   "summary": "우리 중 숨은 임포스터를 찾아라!",
+   "description": "[Among Us] 우리 중에 임포스터가 있다! 🚀 크루원은 미션을 끝내고 임포스터를 찾아내세요. 임포스터는 정체를 숨기고 사보타주로 크루원을 혼란에 빠뜨리세요. 🆕 새 업데이트 - 새 맵 '마법사의 집' 오픈! 마법 미니게임 미션을 풀고 마력 폭풍 같은 새 사보타주를 막아 보세요. - 자동 번역! 다른 나라 친구의 채팅이 내 언어로 번역돼요. 이제 전 세계 친구와 함께 추리하세요! - 새 마법 보급 상자에서 마법 모자, 가고일 모양과 새 이름표, 투표 카드를 얻어 보세요. 1. 🛸 우주선, 저택, 마법사의 집 - 세 맵에서 미니게임 미션을 해결하고 정전, 문 잠금 같은 사보타주를 막아 보세요. 임포스터는 몰래 숨어다닐 수도 있어요! 2. 🎨 내 얼굴로 꾸미는 크루 - 내 캐릭터의 얼굴이 크루에 그대로! 코인을 모아 보급 상자를 열고 모양, 색, 이름표, 투표 카드로 나만의 크루를 꾸며 보세요. 3. 🗳️ 회의와 투표로 범인 찾기 - 쓰러진 크루원을 신고하면 회의가 열려요. 빠른 채팅과 보이스챗으로 이야기하고 수상한 사람에게 투표하세요. 4. ⛲ 최대 32명 광장 - 게임에 지치면 최대 32명이 접속 가능한 광장에서 친구들과 쉬다 가세요! ✨ 지금 우주선에 올라 누가 임포스터인지 밝혀내세요!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 195,
+   "visitors": 637143,
+   "recentVisitors": 72871,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101776/COVER_IMAGE/fafcae0e180342879b0f38b83c371c33/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.potato.sabotage@eea962c04628087591881793017d6fa4",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-05T15:41:47+09:00",
+   "createdAt": "2026-11-03T16:11:16+09:00"
+  },
+  {
+   "mapId": "com.uniplaystudio.zww@541a2f6712421e816323116d7f2a633f",
+   "mapCode": "com.uniplaystudio.zww",
+   "mapName": "ZWW: 제페토 월드 레슬링 로얄 배틀",
+   "creatorName": "UniPlayStudio",
+   "summary": "링 밖은 즉시 탈락! 6인 로얄 배틀 레슬링",
+   "description": "ZWW(Zepeto World Wrestling) 로얄 배틀에 오신 걸 환영합니다! 6명이 한 링에 올라 마지막까지 살아남는 단 한 명만이 ZWW 챔피언 벨트를 차지합니다. ▶ 화려한 레슬링 기술 보스턴 크랩, 스쿱 슬램, DDT, 사이드 슬램 등 다양한 기술로 상대를 제압하세요. ▶ 장외 = 즉시 탈락 링 밖으로 떨어지면 심판이 바로 탈락을 선언합니다. 로프 근처를 조심하세요! ▶ 개성 넘치는 파이터 의사, 간호사, 소방관, 야구선수, 판교 개발자, 저승사자까지! 독특한 파이터들과 맞붙어 보세요. ▶ 나만의 파이터 마음에 드는 캐릭터를 골라 링에 올라 보세요. 지금 바로 링에 올라 ZWW 챔피언 벨트를 차지하세요!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 36,
+   "visitors": 104315,
+   "recentVisitors": 56037,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102052/COVER_IMAGE/67decdb1ffb34b67b79a9803a1f3db70/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.zww@541a2f6712421e816323116d7f2a633f",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T16:24:51+09:00",
+   "createdAt": "2026-11-10T11:42:11+09:00"
+  },
+  {
+   "mapId": "mITlK3wK87ttCPaneqAFLkb",
+   "mapCode": "B957310A",
+   "mapName": "RESORT CO.",
+   "creatorName": "F",
+   "summary": "모험, 휴양, 포토스팟, 파티",
+   "description": "Welcome to My Private Resort!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 1066,
+   "visitors": 2512761,
+   "recentVisitors": 41424,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1tR3Wk87fVQmAs9k1s9hj/1nsY43Wk87kVQmAsAI1uGSP/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/mITlK3wK87ttCPaneqAFLkb",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "파티"
+   ],
+   "publishedAt": "2026-08-03T16:12:08+09:00",
+   "createdAt": "2021-02-03T19:51:25+09:00"
+  },
+  {
+   "mapId": "com.teamfx.hideandseek@8faa053d5a1301fc27d82949225c2ce8",
+   "mapCode": "com.teamfx.hideandseek",
+   "mapName": "기둥 뒤에 사람 있어요!",
+   "creatorName": "Coco",
+   "summary": "인형으로 변신! 색칠하고 꼭꼭 숨어라!",
+   "description": "인형으로 변신해서 숨바꼭질을 해요!🎨 인형으로 변신하고, 옆에 있는 벽이나 바닥, 장난감이랑 똑같은 색으로 내 몸을 칠해 봐요. 가만히 멈춰서… 쉿! 술래가 찾으러 와요! 👀 술래가 나를 찾을까요, 그냥 지나칠까요? 용기가 있다면 술래 바로 앞에서 휘파람을 불어 봐요! 😝 잡혀도 괜찮아요. 술래 편이 되어 남은 친구들을 같이 찾아요! 📸 NEW! 사진 찍고 꾸미기 광장에서 셀카를 찍어 내 사진으로 걸어 둘 수 있어요. 한 사람당 한 장이에요! 스티커, 필터, 프레임으로 꾸미고, 사진 속 배경도 마음에 드는 그림으로 바꿀 수 있어요! 가차에서 새 스티커를 모으고, 친구 사진에는 하트와 스티커를 남겨 줘요. 💌 감쪽같이 숨고, 꼼꼼히 찾아서 이번 주 랭킹 1등에 도전해요! 🏆 1~3등은 광장 랭킹판에 내 사진이 걸려요!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 111,
+   "visitors": 310583,
+   "recentVisitors": 39396,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102034/COVER_IMAGE/f9f915b933364e94b0ea0c0188ca14f6/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.teamfx.hideandseek@8faa053d5a1301fc27d82949225c2ce8",
+   "tags": [
+    "공포·미스터리"
+   ],
+   "keywords": [
+    "숨바꼭질"
+   ],
+   "publishedAt": "2026-12-01T10:53:52+09:00",
+   "createdAt": "2026-10-30T12:58:14+09:00"
+  },
+  {
+   "mapId": "RXEPP3wK879tS6G5z8O9X3Q",
+   "mapCode": "E99A37B7",
+   "mapName": "うすピンクと白のアスレ pink&white obby",
+   "creatorName": "な か の🪩🩶",
+   "summary": "게임, 점프, 달리기, 놀이",
+   "description": "薄ピンクと白のアスレチックです セーブポイントあります pink,white obby. 핑크×흰색 jump map",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 681,
+   "visitors": 1237185,
+   "recentVisitors": 16580,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/MWasc3wK876tS6M4YTA3ko3/2Defx3wK87c3ba272d1d149e425afbcd704e9c8b50etS6M4ZAPd0Rp/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/RXEPP3wK879tS6G5z8O9X3Q",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [
+    "오비"
+   ],
+   "publishedAt": "2023-10-12T06:28:21+09:00",
+   "createdAt": "2023-07-29T10:26:37+09:00"
+  },
+  {
+   "mapId": "me.zepeto.occult@ee57bb32633a84e53c0f0f4e5bfad54d",
+   "mapCode": "me.zepeto.occult",
+   "mapName": "오컬트 동아리 「괴담 연구부」",
+   "creatorName": "CREATOR ZEA🌐",
+   "summary": "학교가 지워 버린 이름을 찾아라 👻",
+   "description": "밤의 학교에 떠도는 괴담, 그 끝에 지워진 이름이 있다 👻 제페토고등학교 오컬트 동아리 「괴담 연구부」의 신입 부원이 된 나. 괴담을 조사할수록, 오래전 동아리에서 사라진 한 부원의 흔적이 드러나기 시작한다. 1. 🔦 8곳의 괴담 장소를 직접 걸으며 조사 - 과학실, 음악실부터 옥상, 굳게 막힌 계단까지. 숨은 단서를 찾아 조사 노트에 모으세요. 2. 🧩 방식이 모두 다른 7가지 미니게임 - 하나를 풀 때마다 진실에 한 걸음 가까워집니다. 3. 💬 함께 조사하는 부원 3명 - 밝은 부장 하린, 꼼꼼한 기록 담당 지아, 말수 적은 촬영 담당 현우. 함께 쌓은 신뢰가 결말을 바꿔요. 4. 🗝️ 단서와 선택으로 갈리는 4가지 엔딩 - 무엇을 찾고 마지막에 무엇을 고르느냐에 따라 결말이 달라져요. 그중 하나는 숨겨진 엔딩! ✨ 지금 괴담 연구부에 입부해, 사라진 이름의 진실을 밝혀 보세요!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 13,
+   "visitors": 14036,
+   "recentVisitors": 12215,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102457/COVER_IMAGE/1e55a333f4094be2b7faf2a6980af093/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/me.zepeto.occult@ee57bb32633a84e53c0f0f4e5bfad54d",
+   "tags": [
+    "일상·롤플레이",
+    "공포·미스터리",
+    "감성·포토"
+   ],
+   "keywords": [
+    "학교",
+    "밤"
+   ],
+   "publishedAt": "2026-12-01T18:42:44+09:00",
+   "createdAt": "2026-11-27T12:02:54+09:00"
+  },
+  {
+   "mapId": "jl7Nl3wK87KtWwqCZcQKP31",
+   "mapCode": "3DC2277F",
+   "mapName": "Nate & Athena's Sanctuary",
+   "creatorName": "ɴᴀᴛᴇ",
+   "summary": "밤, 사랑, 집, 일상",
+   "description": "We welcome you into our home! Let love abide and bless all those who step inside. Please enter with a happy heart To my love: I found your arms,and I realized that home is where you are.And if I had to search the entire world over and over again, there is no other place I'd rather be. We have a beautiful home because the foundation is love. You are my best friend, my partner in life, and my home. I love you with all my heart and soul. MAP COMMISSION by ni3zpt0",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 451,
+   "visitors": 803677,
+   "recentVisitors": 11687,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/PUw4J3wK87KtWwZr6MVowyW/7uUAx3wK87D487d855fe7c4647a528462772be0ad49tWwZr7xHMsz8/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/jl7Nl3wK87KtWwqCZcQKP31",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2023-11-27T13:06:54+09:00",
+   "createdAt": "2023-10-18T16:49:44+09:00"
+  },
+  {
+   "mapId": "I5oJi3wK87utsksR7kfR0a2",
+   "mapCode": "C9C7FFA4",
+   "mapName": "LOVE ROOM",
+   "creatorName": "☪TURKᴹᴱᴺ",
+   "summary": "한국, 새해, 방, 사랑",
+   "description": "welcome",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 682,
+   "visitors": 1728089,
+   "recentVisitors": 3755,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/S5UAf3wK8aDtC3K2JkRp3WY/NKhyE3wK8aN5d5c28a0a402c119c5d21baaa3448d81tC3K2KdiybAN/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/I5oJi3wK87utsksR7kfR0a2",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "한옥"
+   ],
+   "publishedAt": "2023-04-24T20:51:38+09:00",
+   "createdAt": "2023-01-04T20:40:03+09:00"
+  },
+  {
+   "mapId": "GOev43wK886v09h5qBUeE1e",
+   "mapCode": "912B82E1",
+   "mapName": "[BIG UPDATE] Gunung Indohmie",
+   "creatorName": "ɪɴᴅᴏᴍɪᴇ👑",
+   "summary": "점프, 탈출, 모임, 판타지",
+   "description": "Halo, ayo mendaki ke gunung Indohmie! BIG UPDATE : - Perjalanan menuju puncak diperpanjang - Update Foto terbaik - Perubahan Warna Jembatan Ayo bermain dan jangan lupa ajak teman-temanmu kesini!!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 191,
+   "visitors": 406022,
+   "recentVisitors": 3435,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/PuZnw3wK87Xv09i1L7gKXu7/XVUAQ3wK88ab1d4831b79243a3b6a18164b3f8c4148v09i1LPNf0ck/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/GOev43wK886v09h5qBUeE1e",
+   "tags": [
+    "공포·미스터리",
+    "점프·오비"
+   ],
+   "keywords": [
+    "탈출"
+   ],
+   "publishedAt": "2025-10-22T14:09:22+09:00",
+   "createdAt": "2025-09-30T17:42:45+09:00"
+  },
+  {
+   "mapId": "F0GIM3wK889tBtJxkdcfyA1",
+   "mapCode": "11440EEB",
+   "mapName": "obby athletic",
+   "creatorName": "Rish",
+   "summary": "가을, 게임, 놀이, 점프",
+   "description": "lets enjoy your day in this jump map. lets play!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 1272,
+   "visitors": 1348044,
+   "recentVisitors": 1845,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/FmpdM3wK88dtBtKfVtuxhsw/tEJ8g3wK8883fb1de36034f920a61a694704b7c69aftBtKfWfIr4l0/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/F0GIM3wK889tBtJxkdcfyA1",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [
+    "오비"
+   ],
+   "publishedAt": "2023-04-17T17:57:36+09:00",
+   "createdAt": "2022-08-10T00:11:04+09:00"
+  },
+  {
+   "mapId": "6Rmv83Wk88dVXR296t1YsC1",
+   "mapCode": "D0A40197",
+   "mapName": "BIKINI BOTTOM",
+   "creatorName": "N G",
+   "summary": "만우절, 바다, 놀이, 여름",
+   "description": "Hi ! welcome thanks for visit :> (star & sponge) Created 2023",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 228,
+   "visitors": 237513,
+   "recentVisitors": 1671,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1s7783Wk87ZVXR2HvR6S1tx/6Rzl83Wk875VXR2Hvy6S1rs/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6Rmv83Wk88dVXR296t1YsC1",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "바다"
+   ],
+   "publishedAt": "2026-10-14T18:47:40+09:00",
+   "createdAt": "2024-03-30T18:16:40+09:00"
+  },
+  {
+   "mapId": "6RvRt3Wk876VSHdqj51wNjN",
+   "mapCode": "B4035909",
+   "mapName": "Black Forest",
+   "creatorName": "m_.hyeon",
+   "summary": "포토스팟, 모임, 사랑, 아지트",
+   "description": "The Black Forest - Secret hideout with a great view of the peaceful forest, perfect for private hangouts",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 387,
+   "visitors": 1383033,
+   "recentVisitors": 1203,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RxcH3Wk871VSHesE61YpbA/1hRWK3Wk87kVSHesEe6RmvA/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6RvRt3Wk876VSHdqj51wNjN",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2026-08-17T19:45:58+09:00",
+   "createdAt": "2022-04-02T21:50:00+09:00"
+  },
+  {
+   "mapId": "VZ6YN3wK873t38WdkcQCkfS",
+   "mapCode": "FA227790",
+   "mapName": "ミルクティー アスレチック Мilk tea Athletic",
+   "creatorName": "",
+   "summary": "달리기, 포토스팟, 놀이, 점프",
+   "description": "ミルクティー色のアスレチックです！ 所々にフォトスポットがあるので、ぜひ写真を撮ってみてください！ ほっとひと息、楽しんでいってね～❣",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 2792,
+   "visitors": 4054870,
+   "recentVisitors": 1177,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rRLmQ3wK88kt5PmJ1MJ00sW/T21KR3wK88ndc955d49390fd01b4182f6d60bafe4det5PmJ2kRmdli/playMapThumbnailRegular/s240",
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/VZ6YN3wK873t38WdkcQCkfS",
+   "tags": [
+    "점프·오비",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2022-05-17T10:25:49+09:00",
+   "createdAt": "2022-04-16T14:35:12+09:00"
+  },
+  {
+   "mapId": "com.jo.midnight@a910e85b484931791e09b5505189f391",
+   "mapCode": "com.jo.midnight",
+   "mapName": "MIDNIGHT: Life After 12AM",
+   "creatorName": "Jo",
+   "summary": "When the city sleeps we come alive",
+   "description": "MIDNIGHT: Life After 12AM sebuah ZEPETO World yang merepresentasikan kehidupan setelah tengah malam. Sebuah tempat bagi orang-orang yang belum ingin tidur, ingin mencari teman, menghabiskan waktu bersama pasangan, atau sekadar menikmati kesendirian. Bukan nightclub, bukan café biasa, melainkan sebuah surreal midnight sanctuary.",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 1,
+   "visitors": 333,
+   "recentVisitors": 331,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102463/COVER_IMAGE/3ff1d319503d4ad996bb7790a471e580/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.jo.midnight@a910e85b484931791e09b5505189f391",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2026-11-30T19:30:35+09:00",
+   "createdAt": "2026-11-30T19:30:35+09:00"
+  },
+  {
+   "mapId": "com.zen.santavillage@19b9f0f149a90efb1fa3bd196b64962f",
+   "mapCode": "com.zen.santavillage",
+   "mapName": "Santa's Village - Finland",
+   "creatorName": "➳",
+   "summary": "You're invited to Santa's Village",
+   "description": "🎅✨ Santa’s Village – A Finland-Inspired Christmas World ✨❄️ This ZEPETO World is inspired by Santa’s Village in Finland, created as a special Christmas gift. Designed with a highly realistic style, the world makes you feel as if you’re truly visiting the real place in person. Once you enter the world, you’ll experience the magical atmosphere of an authentic winter village: ❄️ Beautiful falling snow 🌫️ Soft, dreamy winter fog 🎄 Charming Christmas decorations 🏠 Cozy wooden cabins ✨ Warm lights and a peaceful holiday mood Everything is crafted to make you feel like you’ve stepped into a real-life winter wonderland—quiet, beautiful, and full of Christmas spirit.",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 18,
+   "visitors": 8686,
+   "recentVisitors": 43,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-97423/COVER_IMAGE/cac802cb55ce4f7b83ee01110d815a46/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.zen.santavillage@19b9f0f149a90efb1fa3bd196b64962f",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "드림코어",
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-03T13:19:04+09:00",
+   "createdAt": "2025-12-08T13:18:25+09:00"
+  },
+  {
+   "mapId": "com.momigihachimangu.momijihachimangu@0f53b2521edd0a82404ac5d82782c036",
+   "mapCode": "com.momigihachimangu.momijihachimangu",
+   "mapName": "Japan Jinja Momiji Hachimangu",
+   "creatorName": "紅葉八幡宮【公式】",
+   "summary": "Japanese shrine playground",
+   "description": "This is a virtual space (metaverse) that accurately reproduces the real Momiji Hachiman Shrine in Sawara Ward, Fukuoka City. You can learn about the origins and history of the shrine by collecting trivia cards while strolling through the beautiful shrine building. In addition, you can use a dipper to cleanse your hands, worship, and pray. Realistic photo spots are also available. Enjoy various activities with the atmosphere of the shrine! Furthermore, if you defeat the demons and reach the top of the mountain, you will be able to fly through the sky riding on the Great Momiji Leave and get a panoramic view of Momiji Hachiman Shrine. We will continue to add features on a regular basis! Music:OtoLogic",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 90,
+   "visitors": 44472,
+   "recentVisitors": 39,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-76858/COVER_IMAGE/e1cad5a7318147148c231e483b50b00b/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.momigihachimangu.momijihachimangu@0f53b2521edd0a82404ac5d82782c036",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존"
+   ],
+   "publishedAt": "2026-12-05T19:02:32+09:00",
+   "createdAt": "2024-03-21T09:26:05+09:00"
+  },
+  {
+   "mapId": "com.davanlabs.world1@f1ceb64c7a6afac16f041c6e51e1d192",
+   "mapCode": "com.davanlabs.world1",
+   "mapName": "Steal an Egg",
+   "creatorName": "ZEPETO875",
+   "summary": "Steal eggs, hatch pets, escape!",
+   "description": "Sneak up to a sleeping guardian, grab an egg and run for the safe zone. Hatch it in your pen to meet your new pet. Your pets earn cash for pen upgrades, and a few runs on the treadmill can give you the speed to escape the next guardian. Explore the biomes with friends and see who brings home the rarest hatch. Music includes Spring from The Four Seasons by Antonio Vivaldi. Performed by John Harrison and the Wichita State University Chamber Players, conducted by Robert Turizziani. Recording from Wikimedia Commons, converted to mono. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+   "like": 92,
+   "likePercent": 92,
+   "hate": 158,
+   "visitors": 378866,
+   "recentVisitors": 292534,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102227/COVER_IMAGE/c5b20115394f40948d635d3496862520/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.davanlabs.world1@f1ceb64c7a6afac16f041c6e51e1d192",
+   "tags": [
+    "공포·미스터리",
+    "점프·오비",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "탈출"
+   ],
+   "publishedAt": "2026-12-05T10:41:25+09:00",
+   "createdAt": "2026-11-25T16:40:12+09:00"
+  },
+  {
+   "mapId": "com.catvibe.scproom@0e93f0c5d8d313c60600c1f9e66999bf",
+   "mapCode": "com.catvibe.scproom",
+   "mapName": "SCP 호텔",
+   "creatorName": "CatVibe.Lab",
+   "summary": "😱괴물 피해 열쇠 찾고 엘베로 튀어! 친구랑 탈출각🏃",
+   "description": "🚨 요원 호출! SCP 재단이 봉쇄한 폐호텔에 투입됐다!🚨 괴물한테 들키면 끝이야!! 서랍 털어서 열쇠 모으고🔑 보일러실 발전기 켜는 순간 진짜 시작이야! 엘리베이터까지 전력 질주하자!💨 최대 6명! 친구랑 하면 비명 2배 👻괴물 5종 키다리 / 광대 / 스마일러 / 3008 직원 / 곰인형 🏨맵 2곳 폐호텔 + 백룸 매번 길이 바뀌어! 🤦‍♂️잡혀도 포기 금지 구급 키트로 친구 살리기 🔥탈출할수록 연속 생존 점수 쌓고 이번 주 생존 랭킹 도전 D등급 요원 ➔ O5 📸괴물한테 들킨 순간 피드에 인증하기 오늘 밤, 살아서 나갈 수 있을까?",
+   "like": 92,
+   "likePercent": 92,
+   "hate": 567,
+   "visitors": 2062108,
+   "recentVisitors": 226035,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101717/COVER_IMAGE/f77a2a14dab14fc5b567383e294eb8f8/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.catvibe.scproom@0e93f0c5d8d313c60600c1f9e66999bf",
+   "tags": [
+    "공포·미스터리",
+    "감성·포토",
+    "점프·오비"
+   ],
+   "keywords": [
+    "리미널",
+    "탈출",
+    "밤"
+   ],
+   "publishedAt": "2026-12-04T17:04:32+09:00",
+   "createdAt": "2026-10-13T15:41:38+09:00"
+  },
+  {
+   "mapId": "com.iraem.world022@a20abfcfc90990d2fef224fa72a3de11",
+   "mapCode": "com.iraem.world022",
+   "mapName": "키보드: ASMR 점프월드!",
+   "creatorName": "IraEm",
+   "summary": "Hello, World! 컴퓨터 속 세상으로 점프!💻",
+   "description": "업데이트: 특별한 이벤트 기간에 보물상자가 나타납니다. KEYBOARD: ASMR Jump! Enter the Computer! 💻✨ 키보드를 밟을 때마다 들리는 경쾌한 ASMR 소리를 즐기며 점프해보세요. 컴퓨터 안에서 펼쳐지는 신비롭고 멋진 세상을 감상하세요. ⌨️ 아슬아슬 즐거운 키보드 ASMR 점프! 🎨 자유롭게 그림을 그리며 즐기는 느긋한 휴식 📸 멋진 포토스팟에서 남기는 소중한 추억 사진 지금 컴퓨터 속 세상을 탐험해보세요. 🚀 🎵BGM: Created with Google Flow Keywords: #ASMR #점프맵 #키보드 #컴퓨터 #힐링 #파쿠르 #포토존 #그림 #개발자 #파스텔 #감성 #쉼터 #JumpMap #Keyboard #Computer #Parkour #Chill #Relax #Healing #Photozone #ジャンプマップ #キーボード #パソコン #癒し #パルクール #フォトスポット #PapanKetik #Lompat #Komputer #Relaksasi #แผนที่กระโดด #คีย์บอร์ด #คอมพิวเตอร์ #ผ่อนคลาย",
+   "like": 92,
+   "likePercent": 92,
+   "hate": 144,
+   "visitors": 292822,
+   "recentVisitors": 6570,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100730/COVER_IMAGE/a32485a8310c4fa19cffc7470dfeb00d/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.iraem.world022@a20abfcfc90990d2fef224fa72a3de11",
+   "tags": [
+    "점프·오비",
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존",
+    "오비"
+   ],
+   "publishedAt": "2026-12-06T10:02:48+09:00",
+   "createdAt": "2026-07-21T12:22:10+09:00"
+  },
+  {
+   "mapId": "com.zen.santaworkshop@fe107567cbc9d3f8f5dcb3f6860a0ede",
+   "mapCode": "com.zen.santaworkshop",
+   "mapName": "SANTA's Workshop",
+   "creatorName": "➳",
+   "summary": "Welcome to Santa’s Workshop 🎁",
+   "description": "🎄 Santa’s Workshop – World Description Step into Santa’s magical workshop, where Christmas dreams come alive! 🎁 Explore a snowy wonderland filled with colorful presents, festive decorations, sparkling lights, cozy holiday corners, and the magic of Christmas. Discover the gift-filled workshop, enjoy the winter scenery, and immerse yourself in a warm and enchanting Christmas atmosphere. ✨ Welcome to Santa’s Workshop — where every gift holds a little magic! ❤️",
+   "like": 92,
+   "likePercent": 92,
+   "hate": 1,
+   "visitors": 372,
+   "recentVisitors": 369,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102408/COVER_IMAGE/a878df7b81784a7b9270bf3b5e5976da/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.zen.santaworkshop@fe107567cbc9d3f8f5dcb3f6860a0ede",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-03T18:27:41+09:00",
+   "createdAt": "2026-12-03T18:27:41+09:00"
+  },
+  {
+   "mapId": "com.yung.mouseyxmas@a3d0f5b34753f629e4565e1c5d24bb04",
+   "mapCode": "com.yung.mouseyxmas",
+   "mapName": "Mr. Mousey's Christmas Dinner",
+   "creatorName": "Y",
+   "summary": "Merry Christmas 🤶",
+   "description": "Step inside a cozy, miniature winter wonderland where Mr. Mousey and his family are hosting the ultimate Christmas dinner! 🎄🐭✨ Hidden beneath the floorboards of a grand holiday home, the Mousey burrow glows with fairy lights, cinnamon candles, and festive cheer. From a towering feast of thimble-sized puddings and carved cheddar wheels to a roaring walnut-shell fireplace, every corner is crafted for holiday magic. Shrink down to mouse size, explore the bustling kitchen, snap festive photos at the grand dining table, and celebrate the warmth of the season with friends! Pull up a spool-of-thread chair, warm your paws by the fire, and join the Mousey family for a tiny celebration with a giant heart. Merry Christmas! 🧀🎁❄️",
+   "like": 92,
+   "likePercent": 92,
+   "hate": 1,
+   "visitors": 195,
+   "recentVisitors": 192,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102479/COVER_IMAGE/ce17ae6ca3a14be19a6efe768c649778/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.yung.mouseyxmas@a3d0f5b34753f629e4565e1c5d24bb04",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-03T18:00:17+09:00",
+   "createdAt": "2026-12-03T18:00:17+09:00"
+  },
+  {
+   "mapId": "com.catvibe.hideandseek2@1be3a95681cf43dbb1a0db53afd63dd5",
+   "mapCode": "com.catvibe.hideandseek2",
+   "mapName": "Hide & Seek II",
+   "creatorName": "CatVibe.Lab",
+   "summary": "🎄 크리스마스 마켓에 숨어라! 🔦",
+   "description": "🎄 새 맵 '크리스마스 마켓'! 선물 상자·호두까기 인형으로 변신해서 숨어요 🎅 🎯 첫날 미션: 4판 하면 별 50개 + 이름표 테두리 🎁 방금 저 치이카와 인형… 움직이지 않았어? 👀 🏪 치이카와 팝업스토어 치이카와·하치와레·우사기와 친구들 인형부터 쿠션, 머그까지! 굿즈로 변신해서 진열대 사이에 숨어요 인형이 되면 뒤뚱뒤뚱 폴짝 🐾 낮에도, 한밤의 팝업스토어에서도 인형들이 돌아다녀요 ☀️🌙 🗺️ 교실·눈 내린 산장까지! 5개 맵 중 투표로 골라요 📦 사물팀 벽에 딱 붙어서 숨 참기 🤫 은신 👻 연막 💨 사물 바꾸기 🔄 로 술래 따돌리기! 잡혀도 부활하거나 유령이 돼서 친구 돕기 🔦 술래팀 손전등으로 비춰서 HP 깎기! 스캔 🔍 위치 힌트 💡로 사물 찾기 ⏰ 마지막 1분 술래는 레이더 ON, 사물은 HP +100! 끝까지 버티면 승리 🏆 ⭐ 별 모아서 이름표·손전등·유령 꾸미기 ✨ 👑 지난주 TOP 3는 로비 시상대에, TOP 10은 특별 이름표까지 😎 혼자 와도 봇이랑 같이 한 판! 최대 12명 🎉",
+   "like": 91,
+   "likePercent": 91,
+   "hate": 30,
+   "visitors": 34526,
+   "recentVisitors": 3598,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101851/COVER_IMAGE/39479998b76b45cfaa3dcf2981d64422/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.catvibe.hideandseek2@1be3a95681cf43dbb1a0db53afd63dd5",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이",
+    "공포·미스터리"
+   ],
+   "keywords": [
+    "학교",
+    "크리스마스",
+    "숨바꼭질",
+    "밤"
+   ],
+   "publishedAt": "2026-12-03T16:45:13+09:00",
+   "createdAt": "2026-11-05T16:10:42+09:00"
+  },
+  {
+   "mapId": "com.uniplaystudio.posewall@23cd615f2ea73a08d55279c3746b6515",
+   "mapCode": "com.uniplaystudio.posewall",
+   "mapName": "Pose Wall",
+   "creatorName": "UniPlayStudio",
+   "summary": "내 모양 구멍 뚫린 벽이 달려와요. 맞는 포즈로 통과!",
+   "description": "벽이 달려와요! 벽에 뚫린 구멍은 포즈를 취한 바로 내 아바타 모양이에요. 부딪히기 전에 맞는 포즈 카드를 누르세요. 맞히면 쏙 통과, 틀리면 저 멀리 날아가요! 이번 업데이트 NEW • 오늘의 미션: 매일 새 미션 3개. 셋 다 끝내고 연속 기록을 이어 가세요! • 고스트와 대결: 같이 하기에 아무도 없으면 잠시 뒤 다른 플레이어의 고스트가 함께해요 • 편한 몸풀기: 처음 벽 5장은 천천히 와요 • 탭 한 번으로 플레이: 포즈 카드 3장, 하트 3개 • 벽은 점점 빨라져요. 어디까지 갈 수 있을까요? • 연속으로 통과하면 COMBO, PERFECT! • 벽 10장마다 바닥과 벽 무늬가 바뀌어요 • 매일 새 포즈: 48개 중 오늘의 포즈 12개. 포즈 도감에 48개를 모두 모아 보세요 • 내 벽: 내 실루엣이 다른 사람들이 통과해야 할 벽이 돼요 • 같이 하기: 2~3명이 한 벽 앞에 나란히. 끝까지 살아남으면 승리! • 이번 주 순위 10위에 도전하세요 • 포즈 인증샷과 실패 영상을 피드에 올려 보세요 음악: \"Investigations\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+   "like": 91,
+   "likePercent": 91,
+   "hate": 7,
+   "visitors": 9385,
+   "recentVisitors": 3066,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102107/COVER_IMAGE/d5e78d609c5d4c2fa2021a8afeeff7bf/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.posewall@23cd615f2ea73a08d55279c3746b6515",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T15:24:05+09:00",
+   "createdAt": "2026-11-18T11:07:56+09:00"
+  },
+  {
+   "mapId": "com.zeo.christmastown@379826b761dc43c2d6bc70041d5ecd14",
+   "mapCode": "com.zeo.christmastown",
+   "mapName": "Mistletoe Market",
+   "creatorName": " ᴢᴇᴏ ♛",
+   "summary": "Step into magical Xmas wonderland!",
+   "description": "🎄Welcome to Mistletoe Market!✨ Step into a magical Christmas wonderland filled with adorable shops, sparkling lights, festive decorations, and cozy winter vibes! Explore our cute cafés, gift shops, and charming Christmas stores. Discover lovely details, take aesthetic photos, and enjoy the warmth and magic of the holiday season. 🤍 **A little support means a lot!** To enter the aesthetic shops, you need to watch an ad first. By watching the ad, you’ll be supporting the world creator. Thank you for your support! 🤍 Enjoy your Christmas adventure at Mistletoe Market! 🎁 🎄 귀여운 상점과 반짝이는 조명, 따뜻한 크리스마스 분위기가 가득한 미슬토 마켓에 오신 것을 환영합니다! 예쁜 상점들을 구경하고 겨울의 마법을 즐겨보세요. 🎁 🤍 감성 상점에 입장하려면 광고를 시청해야 합니다. 광고 시청은 월드 크리에이터에게 큰 힘이 됩니다. 응원해 주셔서 감사합니다! 🎄 かわいいお店やキラキラしたイルミネーションがいっぱいのミスルトーマーケットへようこそ！素敵なお店を巡って、冬とクリスマスの魔法を楽しんでね！🎁 🤍 おしゃれなお店に入るには、広告の視聴が必要です。広告を見ることでワールドクリエイターを応援できます。応援ありがとうございます！",
+   "like": 91,
+   "likePercent": 91,
+   "hate": 2,
+   "visitors": 577,
+   "recentVisitors": 575,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102521/COVER_IMAGE/7ca74eb8d20644e3b7f27d334eea4e49/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.zeo.christmastown@379826b761dc43c2d6bc70041d5ecd14",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-04T18:44:55+09:00",
+   "createdAt": "2026-12-04T18:44:55+09:00"
+  },
+  {
+   "mapId": "com.360starworks.treasureIsland@ca286eb43a9c9f2e00c375cda13f897e",
+   "mapCode": "com.360starworks.treasureIsland",
+   "mapName": "충남의 보물섬 - 오섬아일랜즈 in ZEPETO",
+   "creatorName": "둥근별",
+   "summary": "충남의 아름다운 다섯 섬을 그대로 담아낸 탐험·관광형 메타버스",
+   "description": "원산도 · 삽시도 · 고대도 · 장고도 · 효자도, 충남의 실제 5개 섬을 기반으로 만든 탐험·관광형 메타버스 월드, <충남의 보물섬>에 여러분을 초대합니다. 현실의 섬 지형과 지역 명소를 메타버스로 구현해, 해변 마을, 바다 전망대, 숲길 트래킹 코스, 숨겨진 포토존 등 충남 섬 여행의 매력을 그대로 즐겨보세요. 플레이어는 케이블카를 타고 섬과 섬을 이동하거나, 제트스키·스쿠터 등 다양한 이동수단을 이용해 섬 곳곳을 빠르게 탐험할 수 있습니다. 각 섬에는 해변 마을, 바다 전망대, 숲길 트래킹 코스, 숨겨진 포토존 등 충남 섬 특유의 자연과 매력을 담은 여러 체험 요소가 배치되어 있습니다. 또한 섬 여행의 즐거움을 극대화할 다양한 콘텐츠를 지속적으로 업데이트할 예정이며, 2027년 한국 최초의 ‘섬비엔날레’ 개최에 맞춰 아트 전시와 특별 이벤트를 월드 내에서 미리 경험할 수 있도록 선보일 계획입니다. 이와 함께 지역 축제, 캐릭터 굿즈 등 오프라인 자원을 제페토 아이템으로 개발해 온·오프라인이 연결되는 새로운 관광 경험도 제공합니다. 바다 위 섬들을 친구들과 함께 모험하며, 나만의 특별한 보물섬 여행 코스를 만들어 보세요.",
+   "like": 91,
+   "likePercent": 91,
+   "hate": 41,
+   "visitors": 31081,
+   "recentVisitors": 11,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-96963/COVER_IMAGE/3f8dd9734a9f4d70816c5453ccef9866/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.360starworks.treasureIsland@ca286eb43a9c9f2e00c375cda13f897e",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "한옥",
+    "바다"
+   ],
+   "publishedAt": "2026-12-02T17:27:19+09:00",
+   "createdAt": "2025-11-25T16:29:09+09:00"
+  },
+  {
+   "mapId": "com.zzang.dontSplash@aa4689679631b78dabdcac8fe6fa0b06",
+   "mapCode": "com.zzang.dontSplash",
+   "mapName": "앗! 물 밟았다!",
+   "creatorName": "ଘ(੭ˊᵕˋ)੭* ੈ✩‧₊˚",
+   "summary": "절대 물을 밟지 마세요! 3종류의 괴물이 끝까지 추격합니다!",
+   "description": "3개의 공간, 3종류의 괴물! 절대 물을 밟지 마세요🚫 축축한 미지의 공간, '첨벙'하는 소리가 들리는 순간💧 끔찍한 괴물의 추격이 시작됩니다. 물웅덩이를 뛰어넘어 끝까지 도망치세요!🏃‍♂️💨",
+   "like": 90,
+   "likePercent": 90,
+   "hate": 39,
+   "visitors": 57114,
+   "recentVisitors": 56088,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102419/COVER_IMAGE/64c9fb337a104d7eb4de1d3eae03aa31/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.zzang.dontSplash@aa4689679631b78dabdcac8fe6fa0b06",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T18:12:34+09:00",
+   "createdAt": "2026-11-30T19:31:58+09:00"
+  },
+  {
+   "mapId": "com.company.thequizclassroom@d08d933f87b30eeb1b375b7437727e71",
+   "mapCode": "com.company.thequizclassroom",
+   "mapName": "The Quiz Classroom",
+   "creatorName": "ᴴᵃˢʰᵘᵘ",
+   "summary": "Trivia, Maths, Flags!",
+   "description": "Give a like if you love the game ♥ Welcome to The Quiz Classroom! 🎓 Join a table, vote for Trivia, Maths, or Flags, and quiz with other players. Earn points, challenge your knowledge, and see who tops the leaderboard. 🏆 Want to practise solo? Try Practice Quiz. It will not affect the leaderboard. Class is in session! 📚 クイズ教室へようこそ！ 🎓 テーブルに参加して、雑学・数学・国旗の中から投票し、ほかのプレイヤーとクイズを楽しもう。 ポイントを獲得し、知識を競い合って、リーダーボードの頂点を目指そう！ 🏆 ひとりで練習したい？ 練習クイズに挑戦しよう。練習の結果はリーダーボードに反映されません。 授業開始！ 📚 퀴즈 교실에 오신 것을 환영합니다! 🎓 테이블에 참여하고, 상식 퀴즈, 수학, 국기 중 하나에 투표해 다른 플레이어들과 퀴즈를 즐겨 보세요. 점수를 얻고 지식을 겨루며 리더보드 1위에 도전하세요. 🏆 혼자 연습하고 싶나요? 연습 퀴즈를 이용해 보세요. 리더보드 점수에는 반영되지 않습니다. 수업을 시작합니다! 📚",
+   "like": 90,
+   "likePercent": 90,
+   "hate": 7,
+   "visitors": 5527,
+   "recentVisitors": 1118,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102030/COVER_IMAGE/868cdf0e39dc4d7183846c238d900a83/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.company.thequizclassroom@d08d933f87b30eeb1b375b7437727e71",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "학교"
+   ],
+   "publishedAt": "2026-12-03T19:01:35+09:00",
+   "createdAt": "2026-10-30T16:31:05+09:00"
+  },
+  {
+   "mapId": "com.company.thebasement@17d2834b20610b955e4bbcdcde111425",
+   "mapCode": "com.company.thebasement",
+   "mapName": "The Basement",
+   "creatorName": "ᴴᵃˢʰᵘᵘ",
+   "summary": "Will you enter the basement now?",
+   "description": "Give a like if you love the game ♥ 💬 Dialogues automatically match your device language. 😨 Wake up late at night in a silent house with a mysterious basement. 🕯️ Clean the room, eat canned food, and slowly realize something is not right. 🚪 Go down to the basement and face the strange creature. 😱 The truth changes everything in the end. 💬 ダイアログはデバイスの言語に自動で合わせられます。 😨 真夜中に目を覚ますと、静まり返った家の中に、謎めいた地下室がある。 🕯️ 部屋を片づけ、缶詰を食べながら、少しずつ何かがおかしいと気づいていく。 🚪 地下室へ降りて、奇妙な生き物に立ち向かう。 😱 最後に真実がすべてを変えてしまう。 💬 대화는 기기 언어에 자동으로 맞춰집니다. 😨 한밤중에 조용한 집에서 깨어나니, 수상한 지하실이 있다. 🕯️ 방을 정리하고 통조림을 먹으며, 조금씩 뭔가 이상하다는 걸 깨닫는다. 🚪 지하실로 내려가 이상한 생명체와 마주한다. 😱 마지막에는 진실이 모든 것을 바꿔 놓는다.",
+   "like": 89,
+   "likePercent": 89,
+   "hate": 148,
+   "visitors": 155286,
+   "recentVisitors": 2609,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100757/COVER_IMAGE/37cac0af3cb948d9aa8758aeb50adb62/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.company.thebasement@17d2834b20610b955e4bbcdcde111425",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토",
+    "공포·미스터리"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2026-12-04T19:02:09+09:00",
+   "createdAt": "2026-07-28T12:14:21+09:00"
+  },
+  {
+   "mapId": "com.company.exitinfinity@fd6089cf6eedfc10679aef3fabe18749",
+   "mapCode": "com.company.exitinfinity",
+   "mapName": "EXIT ∞",
+   "creatorName": "ᴴᵃˢʰᵘᵘ",
+   "summary": "Will you ever find the exit?",
+   "description": "Give a like if you love the game ♥ 🚪 WELCOME TO EXIT ∞ Trapped in an infinite corridor, your memory is your only weapon. Watch for anomalies! 👁️ ↩️ Spot an anomaly? Turn back. 🚶‍♂️ Looks normal? Move forward. ⚠️ One wrong choice resets you to zero! ⚠️ The loop never ends. Trust your eyes, doubt your mind. How deep can you survive? ⏱️ 🚪 WELCOME TO EXIT ∞ 無限の通路に囚われたあなたの武器は記憶力のみ。異変に注意せよ！👁️ ↩️ 異変を見つけたら？引き返せ。 🚶‍♂️ 完全に正常なら？突き進め Char。 ⚠️ 一度のミスで0へ強制逆戻り！⚠️ ループは決して終わらない。目を信じ、脳を疑え。君は無限の深淵をどこまで生き延びられるか？⏱️ 🚪 WELCOME TO EXIT ∞ 무한한 복도에 갇힌 당신, 오직 기억력만이 무기입니다. 이상 현상을 주시하세요! 👁️ ↩️ 이상 현상을 발견했다면? 돌아가라. 🚶‍♂️ 완벽히 정상으로 보인다면? 나아가라. ⚠️ 단 한 번의 실수가 당신을 0으로 리셋합니다! ⚠️ 루프는 절대 끝나지 않는다. 눈을 믿고, 의심하라. 당신은 이 무한 속에서 얼마나 살아남을 수 있을까? ⏱️",
+   "like": 87,
+   "likePercent": 87,
+   "hate": 35,
+   "visitors": 21946,
+   "recentVisitors": 109,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100562/COVER_IMAGE/880b4197cf7e4683b83b56fe1fab97ff/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.company.exitinfinity@fd6089cf6eedfc10679aef3fabe18749",
+   "tags": [
+    "공포·미스터리"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-05T19:02:30+09:00",
+   "createdAt": "2026-07-14T18:54:55+09:00"
+  },
+  {
+   "mapId": "1pzpP3Wk88KVbZo1Qb6Rxdp",
+   "mapCode": "D1285937",
+   "mapName": "keroro music room",
+   "creatorName": "katchi かっち",
+   "summary": "파티, 왕국, 판타지, 이벤트",
+   "description": "keroro神社！keroroの音部屋",
+   "like": 87,
+   "likePercent": 87,
+   "hate": 6,
+   "visitors": 4718,
+   "recentVisitors": 89,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rmwi3Wk87LVc7wqqE6Rp3T/RbzUA3Wk89CVc7wqqm6Rp2R/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1pzpP3Wk88KVbZo1Qb6Rxdp",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "파티"
+   ],
+   "publishedAt": "2026-12-04T20:10:32+09:00",
+   "createdAt": "2025-11-22T17:02:27+09:00"
+  },
+  {
+   "mapId": "com.GrannyGems.SupermarketRush@6239c2abbdbfbbc7635c25072f58a376",
+   "mapCode": "com.GrannyGems.SupermarketRush",
+   "mapName": "Supermarket Rush",
+   "creatorName": "Granny Gems",
+   "summary": "Scan, stock and grow your market!",
+   "description": "Run a busy supermarket with friends! Serve shoppers across eight checkout lanes, scan their baskets, unload delivery trucks and keep the shelves stocked. Earn crew XP, unlock new departments and grow your market through 10 levels. Watch out for the sneaky bandit! Need a helping hand? Visit Market Helpers for Auto Receive, Auto Order, Auto Restock and Supermarket Autopilot. Buy with ZEMs or complete rewarded ads, then open Inventory and tap Use for 60 seconds of help for everyone in your room. Orders spend your store's shared coins. Created by Granny Gems. Make every shift count!",
+   "like": 86,
+   "likePercent": 86,
+   "hate": 3,
+   "visitors": 1575,
+   "recentVisitors": 1562,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102508/COVER_IMAGE/c32cae3ccfe0408a9d8716ae8eb85992/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.SupermarketRush@6239c2abbdbfbbc7635c25072f58a376",
+   "tags": [
+    "일상·롤플레이",
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-02T16:45:25+09:00",
+   "createdAt": "2026-12-02T16:45:25+09:00"
+  },
+  {
+   "mapId": "com.rolledegg.christmascafe@e8040f10299dc745ae223f14804696f3",
+   "mapCode": "com.rolledegg.christmascafe",
+   "mapName": "Christmas Café Love 크리스마스 데이트",
+   "creatorName": "New World",
+   "summary": "눈 오는 카페, 세 사람과 두근두근 연애 이야기",
+   "description": "눈 오는 크리스마스 밤, 작은 카페에서 시작되는 연애 이야기. 카페·거리·도서관에서 기다리는 특별한 세 사람에게 말을 걸어 마음을 전할 수 있을까..! 지나가듯 흘린 숨은 취향을 기억해보세요! 상대의 취향을 맞히고, 좋아하는 선물을 건네면 사이가 가까워져요. 두근두근!! 손님 → 단골 → 친구 → 특별한 사이까지! 포토카드와 앨범을 모으고, 크리스마스 이브에 해피 엔딩을 볼 수 있을까요? ♪ Music & SFX: Pixabay (tunetank, jonasblakewood, tatamusic, atlasaudio, bfcmusic, starostin, leberch and others)",
+   "like": 86,
+   "likePercent": 86,
+   "hate": 3,
+   "visitors": 1122,
+   "recentVisitors": 1114,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102045/COVER_IMAGE/8fed50cb4738442e94a406dbe9138504/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.rolledegg.christmascafe@e8040f10299dc745ae223f14804696f3",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "포토존",
+    "카페",
+    "크리스마스",
+    "밤"
+   ],
+   "publishedAt": "2026-12-01T18:00:29+09:00",
+   "createdAt": "2026-12-01T18:00:29+09:00"
+  },
+  {
+   "mapId": "1uIXT3Wk88TVbmnLK26RrAE",
+   "mapCode": "24602759",
+   "mapName": "SUPER FAN CAFE​",
+   "creatorName": "A K i 0",
+   "summary": "드로잉, 방, 카페, 공연",
+   "description": "fun world",
+   "like": 86,
+   "likePercent": 86,
+   "hate": 3,
+   "visitors": 604,
+   "recentVisitors": 596,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1YpbX3Wk87LVc9aBoN6RrAE/1uHUz3Wk89MVc9aBow6RtK6/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1uIXT3Wk88TVbmnLK26RrAE",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "카페"
+   ],
+   "publishedAt": "2026-12-04T19:29:26+09:00",
+   "createdAt": "2026-12-04T19:29:26+09:00"
+  },
+  {
+   "mapId": "com.GrannyGems.BasketballPark@16879eccfeaaebed04823c660574ae4c",
+   "mapCode": "com.GrannyGems.BasketballPark",
+   "mapName": "Basketball Park",
+   "creatorName": "Granny Gems",
+   "summary": "Brooklyn courts. Big-city energy.",
+   "description": "Welcome to Basketball Park, a Brooklyn-inspired neighborhood built around the love of basketball. Explore outdoor courts surrounded by brick buildings, city lights, and courtside seating. Check out the scoreboard, visit the Basketball Park shop, and take in the streetball atmosphere with an original upbeat hip-hop soundtrack. Bring your friends, find your favorite courtside spot, and make the park your hangout. Follow Granny Gems on YouTube for world updates and gameplay.",
+   "like": 86,
+   "likePercent": 86,
+   "hate": 1,
+   "visitors": 294,
+   "recentVisitors": 293,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102477/COVER_IMAGE/afd9580d792e4881a352b6db703f3b55/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.BasketballPark@16879eccfeaaebed04823c660574ae4c",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-02T17:03:17+09:00",
+   "createdAt": "2026-12-02T17:03:17+09:00"
+  },
+  {
+   "mapId": "com.oz.unity8@d434b4166e08800266c9d4089cc0914e",
+   "mapCode": "com.oz.unity8",
+   "mapName": "와르르 크리스마스 Christmas Gift Crash",
+   "creatorName": "OZ의파랑새𓅫",
+   "summary": "대포를 쏴서 선물 트리를 다 같이 와르르!",
+   "description": "꽁꽁 언 호수 위 거대한 선물 트리를 친구들과 대포로 와르르 무너뜨려요! [탑승] 버튼을 누르고 드래그로 조준, 조준을 잠깐 멈추면 [발사]! 아래쪽 상자를 맞히면 위에 쌓인 상자들이 한꺼번에 쏟아져요. 한 번에 20개 넘게 무너뜨리면 반짝이는 왕관이 머리 위에 내려앉고, 트리가 다 무너지면 꼭대기 별이 콤보왕에게 날아가요! 눈 내리는 마을, 관람차, 기차와 산타 썰매, 눈밭 발자국까지 구경해 보세요. 대포 8대, 다 같이 쏠수록 더 시원하게 무너져요! Topple a giant gift tree on a frozen lake with your friends using cannons! Tap [Board], drag to aim, and hold for a moment to [Fire]! Hit the bottom boxes and everything above comes crashing down. Knock down 20 or more at once and a sparkling crown lands on your head, and when the tree falls, the star flies to the Combo King! Explore the snowy village, the Ferris wheel, the train and Santa's sleigh, and your footprints in the snow. 8 cannons, one huge tree. The more players, the bigger the crash!",
+   "like": 86,
+   "likePercent": 86,
+   "hate": 1,
+   "visitors": 395,
+   "recentVisitors": 237,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101856/COVER_IMAGE/f8468b4927b84f41b428b110b7e6977c/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.oz.unity8@d434b4166e08800266c9d4089cc0914e",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-12-02T13:44:54+09:00",
+   "createdAt": "2026-11-25T16:32:10+09:00"
+  },
+  {
+   "mapId": "com.bloom.com@e64fc96e99a122716c085292d7014ef2",
+   "mapCode": "com.bloom.com",
+   "mapName": "SILENT BLOOM",
+   "creatorName": "LOID",
+   "summary": "SILENT BLOOM",
+   "description": "SILENT BLOOM 🌙🌿 A peaceful fantasy forest beneath the moonlight. Follow the glowing river, wander through quiet paths, and discover butterflies, birds, hidden corners and little lights along the way. 🦋✨",
+   "like": 85,
+   "likePercent": 85,
+   "hate": 2,
+   "visitors": 193,
+   "recentVisitors": 193,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100787/COVER_IMAGE/ca7e9fe12dce46daad358234653252bc/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.bloom.com@e64fc96e99a122716c085292d7014ef2",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T17:12:43+09:00",
+   "createdAt": "2026-12-01T17:12:43+09:00"
+  },
+  {
+   "mapId": "com.rolledegg.cutinhalf@23bf7aac26a2a447985bf0dd9c32152b",
+   "mapCode": "com.rolledegg.cutinhalf",
+   "mapName": "Cut in Half! 반으로 잘라!",
+   "creatorName": "New World",
+   "summary": "그림을 딱 반으로 잘라보자! 크리스마스 파티게임",
+   "description": "✂️ 반으로 잘라! 바닥의 크리스마스 그림을 걸어서 가로질러, 딱 반으로 잘라 보세요! 50 : 50에 가장 가까운 사람이 승리. 친구 3명이 동시에 겨루는 10초 × 3라운드 파티 게임. 마지막엔 금·은·동 시상대에서 사진 한 장! 🎄 경기 전엔 쿠키 마을 광장에서! 벤치에 앉고, 장난감 기차를 타고, 포즈를 취하고 사진을 찍어 피드에 올려요. 경기 중엔 \"이정도는 껌이네!\" 한마디로 친구를 도발! ♪ Music & SFX: Pixabay (tunetank, jonasblakewood, tatamusic, atlasaudio, bfcmusic, starostin, leberch and others)",
+   "like": 83,
+   "likePercent": 83,
+   "hate": 1,
+   "visitors": 363,
+   "recentVisitors": 361,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102007/COVER_IMAGE/7a37f020de31499b8a2e378b70ea4207/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.rolledegg.cutinhalf@23bf7aac26a2a447985bf0dd9c32152b",
+   "tags": [
+    "일상·롤플레이",
+    "감성·포토"
+   ],
+   "keywords": [
+    "크리스마스",
+    "파티"
+   ],
+   "publishedAt": "2026-12-01T18:00:28+09:00",
+   "createdAt": "2026-12-01T18:00:28+09:00"
+  },
+  {
+   "mapId": "com.GrannyGems.RomanticRiver@a69db1df98e964c9354a01493642cbe0",
+   "mapCode": "com.GrannyGems.RomanticRiver",
+   "mapName": "Romantic River",
+   "creatorName": "Granny Gems",
+   "summary": "Beautiful boats. Romantic escapes.",
+   "description": "Welcome to Romantic River, a scenic escape by Granny Gems. Select your boat and enjoy the experience. Glide along the river, step ashore in eight distinctive coves, and find your favorite place to unwind. From lush gardens and elegant waterside lounges to snowy retreats and starlit scenery, every stop offers a new setting for your next memory. Take a refreshing swim, explore beneath the surface, and watch for fish and wildlife along the way. Relax, take beautiful photos, and enjoy a little romance at your own pace. Your river escape is waiting.",
+   "like": 83,
+   "likePercent": 83,
+   "hate": 3,
+   "visitors": 269,
+   "recentVisitors": 265,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102364/COVER_IMAGE/ae473ce0163f4ef4aa4ce7a57d7f6c75/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.RomanticRiver@a69db1df98e964c9354a01493642cbe0",
+   "tags": [
+    "공포·미스터리"
+   ],
+   "keywords": [
+    "탈출"
+   ],
+   "publishedAt": "2026-11-30T12:14:18+09:00",
+   "createdAt": "2026-11-30T12:14:18+09:00"
+  },
+  {
+   "mapId": "1lkEN3Wk875Vc4jKli6Rmu7",
+   "mapCode": "43F8D3B0",
+   "mapName": "MY HOME | MODERN HOUSE",
+   "creatorName": "N G",
+   "summary": "공연, 집, 사랑, 콘테스트",
+   "description": "MODERN HOUSE - MY HOME - MINIMALIST THANKS FOR VISIT! ENJOY YOUR DAY.",
+   "like": 80,
+   "likePercent": 80,
+   "hate": 8,
+   "visitors": 7092,
+   "recentVisitors": 5369,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rzl73Wk87LVc4jxKi6Rzk5/6Rmvg3Wk89CVc4jxLL6Rp0s/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1lkEN3Wk875Vc4jKli6Rmu7",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-02T19:09:30+09:00",
+   "createdAt": "2026-11-26T16:47:12+09:00"
+  },
+  {
+   "mapId": "com.loom.willowmeremanor@7864401adc3bbffe65ea75950f7a3b06",
+   "mapCode": "com.loom.willowmeremanor",
+   "mapName": "Willowmere Manor",
+   "creatorName": "Loom",
+   "summary": "A calm house with a spooky twist",
+   "description": "You're House shopping and your realtor sends you to a Questionable house, but the price is to good to ignore.",
+   "like": 76,
+   "likePercent": 76,
+   "hate": 8,
+   "visitors": 1784,
+   "recentVisitors": 900,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102455/COVER_IMAGE/d6e93320940a4dc2ba4f615f654289cf/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.loom.willowmeremanor@7864401adc3bbffe65ea75950f7a3b06",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T18:37:07+09:00",
+   "createdAt": "2026-11-28T15:51:32+09:00"
+  },
+  {
+   "mapId": "com.hapia.zrunner@dcffc9f441bb53c1cf909486ba6a04d2",
+   "mapCode": "com.hapia.zrunner",
+   "mapName": "Z-RUNNER",
+   "creatorName": "Coco",
+   "summary": "Win the week. Own the billboard!",
+   "description": "Z-RUNNER | Become This Week’s Champion! Finish #1 on this week’s leaderboard and your avatar will appear on the main lobby billboard for the entire following week! Show off your style to visiting runners and you might gain a few new followers. Your avatar runs automatically across snowy city rooftops. Jump over gaps, slide under barriers, and leap from the edge of a jump pad to earn a GREAT rating. Watch your energy! Running drains it, and hitting obstacles costs you extra. Your run ends if you fall or run out of energy. Collect coins to upgrade your energy and defense, beat your personal best, and climb the weekly leaderboard. Collect costume pieces from random rewards to unlock new outfits, then hit the rooftops in your favorite look. After your run, tap Run Post on the results screen to share today’s run on your ZEPETO Feed!",
+   "like": 75,
+   "likePercent": 75,
+   "hate": 4,
+   "visitors": 403,
+   "recentVisitors": 397,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102363/COVER_IMAGE/bc20e82871ff4b429f38ebb684f7e59e/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.hapia.zrunner@dcffc9f441bb53c1cf909486ba6a04d2",
+   "tags": [
+    "점프·오비",
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T12:21:43+09:00",
+   "createdAt": "2026-12-04T12:21:43+09:00"
+  },
+  {
+   "mapId": "com.uniplaystudio.jellyme@139eb324757393e021f6dbef0d776a81",
+   "mapCode": "com.uniplaystudio.jellyme",
+   "mapName": "Jelly Me",
+   "creatorName": "UniPlayStudio",
+   "summary": "내 얼굴이 젤리 블록으로! 이어서 팡팡 터뜨려요",
+   "description": "Jelly Me는 블록 하나하나가 내 아바타 얼굴인 60초 퍼즐이에요. 다섯 가지 표정의 말랑한 젤리가 돼요. • 같은 얼굴을 손가락으로 이어 그은 뒤 떼면 터져요. 길게 이을수록 점수가 커져요! • 게이지를 채우면 피버! 블록이 모두 금색이 돼요. • 아이템을 써 보세요: +5초, 폭탄, 같은 얼굴. • 혼자 하거나, 최대 4명이 함께 멀티로! 모두의 점수로 방 목표를 채우고, 피버 게이지도 함께 채우고, 감정표현으로 응원해요. • 아무도 없을 땐 주간 보드 유저의 고스트와 대결해요. • 젤리를 모아 레벨을 올리고, 오늘의 과제를 끝내고, 주간 보드에 올라 보세요. • 꾸미기로 팝·체인·피버 효과를 바꿔요. • 내 젤리 카드를 피드에 올려 자랑해요!",
+   "like": 75,
+   "likePercent": 75,
+   "hate": 1,
+   "visitors": 124,
+   "recentVisitors": 121,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102129/COVER_IMAGE/1bdf7b2bdca34e11b49a0fcd65a47bf1/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.jellyme@139eb324757393e021f6dbef0d776a81",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T18:13:56+09:00",
+   "createdAt": "2026-12-04T18:13:56+09:00"
+  },
+  {
+   "mapId": "com.plugai.world@746649acdf8a528331271f2cd7066345",
+   "mapCode": "com.plugai.world",
+   "mapName": "주식회사 플러그에이아이",
+   "creatorName": "강민균",
+   "summary": "플러그에이아이가 꿈꾸는 세상",
+   "description": "플러그에이아이가 꿈꾸는 세상",
+   "like": 73,
+   "likePercent": 73,
+   "hate": 3,
+   "visitors": 262,
+   "recentVisitors": 10,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101628/COVER_IMAGE/712380e55c854cef89f4dc1d16c2d795/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.plugai.world@746649acdf8a528331271f2cd7066345",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T19:04:09+09:00",
+   "createdAt": "2026-09-23T12:36:57+09:00"
+  },
+  {
+   "mapId": "6RrBm3Wk878Vc4lvv31Yrfb",
+   "mapCode": "7A5445C1",
+   "mapName": "VI World 7",
+   "creatorName": "ᴅv̶",
+   "summary": "방, 일상, 집, 낮",
+   "description": "TUNGGU UPDATE SELANJUTNYA",
+   "like": 71,
+   "likePercent": 71,
+   "hate": 2,
+   "visitors": 123,
+   "recentVisitors": 14,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rxbm3Wk87IVc5WIyf1hSZH/1s9hM3Wk89NVc5WIzE6S1sO/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6RrBm3Wk878Vc4lvv31Yrfb",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T19:35:31+09:00",
+   "createdAt": "2026-10-27T19:18:13+09:00"
+  },
+  {
+   "mapId": "1Ypau3Wk875Vc9dGjQ6S1w1",
+   "mapCode": "3A16C4DE",
+   "mapName": "THE END OF THE MOON",
+   "creatorName": "A K i 0",
+   "summary": "파티, 판타지, 카페, 벚꽃",
+   "description": "YOU CAN CHILL AND RELAX",
+   "like": 70,
+   "likePercent": 70,
+   "hate": 26,
+   "visitors": 1090,
+   "recentVisitors": 5,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hOQQ3Wk87LVc9ee1Y6S1tR/6RrDr3Wk89MVc9ee261hPyo/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1Ypau3Wk875Vc9dGjQ6S1w1",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "카페",
+    "파티",
+    "꽃"
+   ],
+   "publishedAt": "2026-12-04T19:38:47+09:00",
+   "createdAt": "2024-07-24T03:21:53+09:00"
+  },
+  {
+   "mapId": "hello.com.aram@dbf85e5279a5be1ac4d6997c10c3642a",
+   "mapCode": "hello.com.aram",
+   "mapName": "meta=//",
+   "creatorName": "aram",
+   "summary": "대충 한국",
+   "description": "대학 과제 때문에 만들어진 월드",
+   "like": 67,
+   "likePercent": 67,
+   "hate": 2,
+   "visitors": 189,
+   "recentVisitors": 184,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102511/COVER_IMAGE/19258b713e1245d484d61da669de7eb0/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/hello.com.aram@dbf85e5279a5be1ac4d6997c10c3642a",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [
+    "한옥"
+   ],
+   "publishedAt": "2026-12-04T13:38:02+09:00",
+   "createdAt": "2026-12-04T13:38:02+09:00"
+  },
+  {
+   "mapId": "6Rmvf3Wk883VZUfxRV6RvW3",
+   "mapCode": "40449B9D",
+   "mapName": "성내초 0.0001만 깰수있는 오비​",
+   "creatorName": "오유교육",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요",
+   "like": 67,
+   "likePercent": 67,
+   "hate": 2,
+   "visitors": 114,
+   "recentVisitors": 114,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1liAZ3Wk87FVbtUi2G1YsCG/1hQUT3Wk89BVbtUi2m6Rp0r/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6Rmvf3Wk883VZUfxRV6RvW3",
+   "tags": [
+    "점프·오비",
+    "감성·포토"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T19:41:16+09:00",
+   "createdAt": "2026-12-01T19:41:16+09:00"
+  },
+  {
+   "mapId": "com.minattoni.omoklounge@12e2250b625da0d2af519fc7ab4b277a",
+   "mapCode": "com.minattoni.omoklounge",
+   "mapName": "Omok Lounge",
+   "creatorName": "minattoni",
+   "summary": "Five in a row in a sunset hanok",
+   "description": "Omok Lounge is a quiet hanok room at sunset where you play omok, the five-in-a-row board game. Sit down at one of three tables to play another visitor, or watch a game in progress. Play the cat master on the veranda at three levels, and solve a new problem every day at the scholar's desk. Games follow renju rules: the server checks every move, the 30-second clock and the points that are forbidden for Black. Theme sets change your stones, your board, the sound of each move and the way a win is shown, for everyone at your table. Some props and images in this world were made with generative AI tools.",
+   "like": 60,
+   "likePercent": 60,
+   "hate": 2,
+   "visitors": 189,
+   "recentVisitors": 182,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102544/COVER_IMAGE/a22f90c43ca146cc8c31a3990f74b075/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.minattoni.omoklounge@12e2250b625da0d2af519fc7ab4b277a",
+   "tags": [
+    "감성·포토",
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "한옥"
+   ],
+   "publishedAt": "2026-12-04T20:33:36+09:00",
+   "createdAt": "2026-12-04T20:33:36+09:00"
+  },
+  {
+   "mapId": "6RxcH3Wk87IVZUfsSv1s89T",
+   "mapCode": "041D2E2B",
+   "mapName": "성내초 잘만든것같은도시맵​",
+   "creatorName": "오유교육",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요",
+   "like": 57,
+   "likePercent": 57,
+   "hate": 3,
+   "visitors": 317,
+   "recentVisitors": 317,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RtJ33Wk87IVbtVGEa1q1NY/1jXFu3Wk89MVbtVGF41noOR/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6RxcH3Wk87IVZUfsSv1s89T",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T19:43:01+09:00",
+   "createdAt": "2026-12-01T19:43:01+09:00"
+  },
+  {
+   "mapId": "1nrVL3Wk87IVZUfqeC6Rxaj",
+   "mapCode": "B1A63CA7",
+   "mapName": "성내초 꿈속의 나라​",
+   "creatorName": "오유교육",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요",
+   "like": 50,
+   "likePercent": 50,
+   "hate": 2,
+   "visitors": 146,
+   "recentVisitors": 145,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1v03Wk87IVbtV1Vd1hPxo/6Rmvg3Wk89NVbtV1WC6RvV0/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1nrVL3Wk87IVZUfqeC6Rxaj",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T19:39:38+09:00",
+   "createdAt": "2026-12-01T19:39:38+09:00"
+  },
+  {
+   "mapId": "6RtLe3Wk883VZOOdrQ1YpbA",
+   "mapCode": "FF850899",
+   "mapName": "성내초반전이스터애그월드​",
+   "creatorName": "ZEPETO894",
+   "summary": "놀이, 게임",
+   "description": "재미있게 즐겨주세요~",
+   "like": 50,
+   "likePercent": 50,
+   "hate": 2,
+   "visitors": 68,
+   "recentVisitors": 68,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1li9h3Wk878VbtQe9k1q0LS/6RrCI3Wk89NVbtQeAG1Yr93/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6RtLe3Wk883VZOOdrQ1YpbA",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T18:47:57+09:00",
+   "createdAt": "2026-12-01T18:47:57+09:00"
+  },
+  {
+   "mapId": "1YtDz3Wk884VZOOfOZ6RrEN",
+   "mapCode": "8B1EAA78",
+   "mapName": "성내초 들어오면 축구의 상이란 상은 싹다 받아가는 맵​",
+   "creatorName": "ZEPETO894",
+   "summary": "놀이, 게임",
+   "description": "재미있게 즐겨주세요~",
+   "like": 50,
+   "likePercent": 50,
+   "hate": 2,
+   "visitors": 21,
+   "recentVisitors": 21,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrAD3Wk876VbtR3Gw1li9R/1uHUs3Wk89MVbtR3HS1nsYC/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1YtDz3Wk884VZOOfOZ6RrEN",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T19:08:06+09:00",
+   "createdAt": "2026-12-01T19:08:06+09:00"
+  },
+  {
+   "mapId": "6RmsY3Wk87OVZ6qQQiTfnFX",
+   "mapCode": "CF183C94",
+   "mapName": "(성내초)산타가 사는 마을​",
+   "creatorName": "오유 교육",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요",
+   "like": 33,
+   "likePercent": 33,
+   "hate": 2,
+   "visitors": 119,
+   "recentVisitors": 117,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hS3U3Wk876VbtQNua1Ypb2/1uGSX3Wk89MVbtQNv51uGyK/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6RmsY3Wk87OVZ6qQQiTfnFX",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T18:39:10+09:00",
+   "createdAt": "2026-12-01T18:39:10+09:00"
+  },
+  {
+   "mapId": "1uIXq3Wk87ZVZOpTr81hS2U",
+   "mapCode": "7E884A4A",
+   "mapName": "신재인의 자연 속 한옥​",
+   "creatorName": "ZEPETO894",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요~",
+   "like": 33,
+   "likePercent": 33,
+   "hate": 2,
+   "visitors": 18,
+   "recentVisitors": 18,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1uJZQ3Wk87IVbtQrQa1s8fe/6Rxcn3Wk89NVbtQrR7PWQha/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1uIXq3Wk87ZVZOpTr81hS2U",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "한옥"
+   ],
+   "publishedAt": "2026-12-01T18:59:07+09:00",
+   "createdAt": "2026-12-01T18:59:07+09:00"
+  },
+  {
+   "mapId": "6S1su3Wk87sVZ6qNaL1wRsc",
+   "mapCode": "E4B465DF",
+   "mapName": "성내초 슈퍼점프 맵 (개발자x)​",
+   "creatorName": "오유 교육",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요",
+   "like": 0,
+   "likePercent": 0,
+   "hate": 1,
+   "visitors": 69,
+   "recentVisitors": 66,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S40i3Wk876VbtPvbP1q1Nv/1wQKr3Wk89MVbtPvbs6Rmvf/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/6S1su3Wk87sVZ6qNaL1wRsc",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T17:58:21+09:00",
+   "createdAt": "2026-12-01T17:58:21+09:00"
+  },
+  {
+   "mapId": "1nrVT3Wk87OVZ6qNWr6RvTR",
+   "mapCode": "18231C2C",
+   "mapName": "(성내초)곰돌이 월드^^​",
+   "creatorName": "오유 교육",
+   "summary": "놀이, 모임",
+   "description": "재미있게 즐겨주세요",
+   "like": 0,
+   "likePercent": 0,
+   "hate": 1,
+   "visitors": 24,
+   "recentVisitors": 24,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hOwD3Wk87IVbtQAiM6RrBm/6S1uz3Wk89BVbtQAis6RtND/playMapThumbnailRegular/s240",
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1nrVT3Wk87OVZ6qNWr6RvTR",
+   "tags": [
+    "기타"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-01T18:30:33+09:00",
+   "createdAt": "2026-12-01T18:30:33+09:00"
+  }
+ ]
+}
