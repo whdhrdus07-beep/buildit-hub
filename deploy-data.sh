@@ -93,6 +93,21 @@ if [ "$DRY_RUN" -eq 1 ]; then
 else
   git push origin "HEAD:$BRANCH"
   echo "ok: $BRANCH 푸시 완료"
+
+  # Pages 빌드가 끝나 라이브 데이터가 바뀔 때까지 잠깐 기다린다(최대 약 2분). 실패해도 종료 코드는 0.
+  EXPECT=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('updatedAt',''))" "$ROOT/data/worlds.json")
+  LIVE=""
+  for i in $(seq 1 20); do
+    LIVE=$(curl -fsS "https://$OWNER.github.io/$REPO/data/worlds.json" 2>/dev/null \
+      | python3 -c "import json,sys;print(json.load(sys.stdin).get('updatedAt',''))" 2>/dev/null || true)
+    [ "$LIVE" = "$EXPECT" ] && break
+    sleep 6
+  done
+  if [ "$LIVE" = "$EXPECT" ]; then
+    echo "ok: 라이브 반영 확인 ($LIVE)"
+  else
+    echo "참고: 라이브 확인은 아직입니다(푸시는 완료). 1~2분 뒤 다시 보면 반영됩니다."
+  fi
 fi
 
 cd "$ROOT"
