@@ -28,7 +28,14 @@ if ! git remote get-url origin >/dev/null 2>&1; then
   git remote add origin "https://github.com/$SLUG.git"
 fi
 git branch -M main
-git push -u origin main --force
+# 저장소를 README와 함께 만들었다면 그 커밋을 지우지 않고 합쳐서 올린다.
+if git ls-remote --exit-code --heads origin >/dev/null 2>&1; then
+  git fetch origin
+  if git rev-parse --verify --quiet origin/main >/dev/null; then
+    git merge --allow-unrelated-histories --no-edit -X ours origin/main >/dev/null 2>&1 || true
+  fi
+fi
+git push -u origin main
 echo "ok: main 푸시 완료"
 
 echo "== 3/4 GitHub Pages 활성화 (main 브랜치 / 루트)"
