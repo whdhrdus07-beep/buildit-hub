@@ -93,4 +93,4 @@ create or update workflow`). 나중에 Actions로 옮기고 싶으면 저장소 
 - 앱 코드는 `main`에, 데이터 갱신은 `gh-pages`에 올라갑니다. 앱 코드를 고치면 화면에 반영되도록
   `gh-pages`에도 함께 올려야 합니다(`deploy.sh` 는 main 푸시와 Pages 활성화를 담당, `deploy-data.sh` 는 데이터만 gh-pages에 푸시).
 - `main`의 `data/worlds.json` 은 배포 시점 스냅샷이고, 화면이 실제로 읽는 데이터는 `gh-pages` 의 것입니다.
-- 마지막 데이터 갱신: 2026-12-06 18:24 KST, 월드 121개
+- 갱신 시각은 화면 아래 안내줄에 표시됩니다.
