@@ -72,4 +72,11 @@ python3 crawler/crawl_zepeto.py
 `.github/workflows/crawl.yml`
 
 - 매일 UTC 21:00 (KST 06:00)에 실행하고, Actions 탭에서 `Run workflow`로 직접 돌릴 수 있습니다.
-- `data/worlds.json`이 바뀌면 `buildit-crawler-bot` 이름으로 자동 커밋·푸시합니다.
+- `data/worlds.json`이 바뀌면 `buildit-crawler-bot` 이름으로 자동 커밋·푸시하고, Pages 발행 브랜치(`gh-pages`)에도 같은 데이터를 올립니다.
+- 2026-12-06 배포 시점에는 이 파일이 저장소에 아직 없습니다. Pickle의 GitHub 연결에 workflow 쓰기 권한이 없어 푸시가 거부됐습니다(`refusing to allow a GitHub App to create or update workflow`). 저장소 웹에서 `.github/workflows/crawl.yml` 파일을 한 번 추가하면 그대로 동작합니다. 로컬 파일은 `work/buildit-hub/.github/workflows/crawl.yml`에 있습니다.
+
+## 배포
+
+- 저장소: https://github.com/whdhrdus07-beep/buildit-hub
+- 라이브: https://whdhrdus07-beep.github.io/buildit-hub/
+- Pages 발행 브랜치: `gh-pages` 루트. GitHub Pages API가 권한으로 막혀(`Resource not accessible by integration`) `gh-pages` 브랜치를 올려 자동 활성화했습니다. `main`에서 발행하려면 Settings → Pages에서 Source를 `main` / `(root)`로 바꾸면 됩니다.
