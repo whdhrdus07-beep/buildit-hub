@@ -910,7 +910,7 @@
   }
 
   /* 이미 병합된 브라우저에서도 요약 문구·태그를 최신 시드로 맞춘다 (사용자가 손대지 않은 카드만) */
-  if (!localStorage.getItem('builditHub.seedMerged.notion2')) {
+  if (!localStorage.getItem('builditHub.seedMerged.notion3')) {
     const ideaMap = new Map(SEED_NOTION_IDEAS.map((s) => [s.id, s]));
     const curIdeas = read(K.ideas, []);
     if (Array.isArray(curIdeas)) {
@@ -927,11 +927,11 @@
       let changed = false;
       curNotes.forEach((n) => {
         const s = n && noteMap.get(n.id);
-        if (s && n.text !== s.text) { n.text = s.text; n.prio = s.prio; changed = true; }
+        if (s && (n.text !== s.text || n.prio !== s.prio)) { n.text = s.text; n.prio = s.prio; changed = true; }
       });
       if (changed) write(K.notes, curNotes);
     }
-    localStorage.setItem('builditHub.seedMerged.notion2', '1');
+    localStorage.setItem('builditHub.seedMerged.notion3', '1');
   }
 
 
