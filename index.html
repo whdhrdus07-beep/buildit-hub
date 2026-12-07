@@ -665,6 +665,10 @@
       tags:['일상·롤플레이','스토리·NPC'],
       memo:'침대에 누워 천장 칠판 수업을 듣는 개그 월드 · 천장에서 떨어지는 분필가루 파티클 맞으면 눈 가리고 꿈틀대는 숏츠용 기믹 (참고: @gemini_inha 릴스)',
       createdAt:'2026-12-07T14:59:00+09:00' },
+    { id:'seed-jangsaengpo-bridge', title:'🌉 울산 장생포 브릿지 구도 (공중보행교·전망 뷰)', status:'구상중',
+      tags:['감성·포토','포토스팟','야간·조명'],
+      memo:'울산대교가 걸친 공원 뷰가 핵심 · 장생포 공원·보행교에서 울산대교가 시원하게 걸쳐 보이는 구도, 다리 곡선 너머로 울산대교 주탑·교량과 바다가 겹쳐 보이는 배경 레이아웃 · 장생포 고래문화마을 공중보행교(고래등길)처럼 높은 곳에서 뻗은 다리 곡선과 아래 풍경이 한눈에 내려다보이는 구도 · 다리 위 원근감 포토존, 야경·노을 조명 포인트',
+      createdAt:'2026-12-08T04:25:00+09:00' },
     { id:'seed-villa', title:'👻 지박령과 영끌 빌라', status:'아이디어',
       tags:['공포·코믹','역할극'],
       memo:'',
@@ -688,6 +692,15 @@
       write(K.ideas, cur);
     }
     localStorage.setItem('builditHub.seedMerged.chalk', '1');
+  }
+  if (!localStorage.getItem('builditHub.seedMerged.jangsaengpo')) {
+    const cur = read(K.ideas, []);
+    const bridge = SEED_IDEAS.find((s) => s.id === 'seed-jangsaengpo-bridge');
+    if (bridge && !cur.some((i) => i.id === bridge.id)) {
+      cur.unshift(bridge);
+      write(K.ideas, cur);
+    }
+    localStorage.setItem('builditHub.seedMerged.jangsaengpo', '1');
   }
 
   const state = {
