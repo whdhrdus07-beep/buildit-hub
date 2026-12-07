@@ -39,7 +39,7 @@ UA = (
     "(KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
 )
 
-# 감성/장르 자동 분류 규칙. 앞쪽 규칙이 우선순위가 높다.
+# 감성/장르 자동 분류 규칙. 앞쪽 규칙이 우선순위가 높다(= 점수가 같으면 앞 규칙).
 CATEGORIES = [
     (
         "공포·미스터리",
@@ -85,7 +85,9 @@ CATEGORIES = [
         ],
     ),
 ]
-FALLBACK = "기타"
+# 한 월드는 태그를 딱 하나만 갖는다(같은 맵이 여러 태그에 겹쳐 들어가지 않게).
+# 키워드가 하나도 안 걸리는 월드는 허브 성격에 맞춰 감성·포토로 둔다.
+FALLBACK = "감성·포토"
 
 # 카드 배지로 보여 줄 세부 키워드 (앞에서부터 최대 3개)
 KEYWORDS = [
@@ -172,19 +174,17 @@ KEYWORD_MATCHERS = [
 
 
 def classify(world: dict) -> tuple[list[str], list[str]]:
-    """(카테고리 목록, 세부 키워드 목록)을 돌려준다."""
+    """(카테고리 1개짜리 목록, 세부 키워드 목록)을 돌려준다.
+
+    점수가 가장 높은 카테고리 하나만 고른다(같으면 규칙 순서가 앞선 쪽).
+    """
     haystack = text_of(world)
-    scores: dict[str, int] = {}
-    for name, patterns in CATEGORY_MATCHERS:
+    best: tuple[int, int, str] | None = None
+    for idx, (name, patterns) in enumerate(CATEGORY_MATCHERS):
         hits = sum(1 for p in patterns if p.search(haystack))
-        if hits:
-            scores[name] = hits
-    if scores:
-        # 점수가 높은 순, 같으면 규칙 순서
-        order = [name for name, _ in CATEGORIES]
-        tags = sorted(scores, key=lambda n: (-scores[n], order.index(n)))
-    else:
-        tags = [FALLBACK]
+        if hits and (best is None or hits > best[0]):
+            best = (hits, idx, name)
+    tags = [best[2] if best else FALLBACK]
     keywords = [
         label for label, patterns in KEYWORD_MATCHERS if any(p.search(haystack) for p in patterns)
     ]
