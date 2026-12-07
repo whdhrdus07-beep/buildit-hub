@@ -26,6 +26,8 @@ KST = timezone(timedelta(hours=9))
 API = "https://content-fgw.zepeto.io/wapi/map/popular-maps"
 API_RECENT = "https://content-fgw.zepeto.io/wapi/map/recently-published-maps"
 DETAIL = "https://web.zepeto.me/ko/detail/{map_id}"
+# 제페토 앱 바로 플레이 딥링크 (웹 상세 페이지의 '플레이' 버튼이 쓰는 같은 스킴)
+PLAY = "zepeto://home/menu/world?{map_type}={map_code}"
 # popular-maps의 page 값은 목록 구간을 가리킨다. 0은 첫 20개, 1은 상위 60개, 2는 마지막 몇 개가 온다.
 POPULAR_PAGES = (0, 1, 2)
 # recently-published-maps는 보통 페이지네이션처럼 동작한다(한 페이지 50개).
@@ -110,6 +112,8 @@ KEYWORDS = [
     ("꽃", ["flower", "꽃", "garden", "정원"]),
 ]
 NEW_DAYS = 7  # 최근 공개된 월드에 신규 배지를 붙이는 기준
+# 카드 호버 슬라이드에 쓸 스크린샷은 최대 4장만 (앞에서부터)
+MAX_SCREENSHOTS = 4
 # recently-published 목록은 한 제작자가 여러 개를 한꺼번에 올리는 경우가 많아
 # 같은 제작자 월드를 최대 3개까지만 담아 목록이 한 사람으로 채워지지 않게 한다.
 RECENT_PER_CREATOR = 3
@@ -200,11 +204,25 @@ def iso(ts) -> str | None:
         return None
 
 
+def screenshots_of(world: dict) -> list[str]:
+    """카드 슬라이드용 스크린샷 URL 목록. (API: mapScreenshot = w642, mapScreenshotWide = w1200)"""
+    shots = world.get("mapScreenshot") or []
+    if not isinstance(shots, list):
+        return []
+    out: list[str] = []
+    for url in shots:
+        if isinstance(url, str) and url.startswith("https://") and url not in out:
+            out.append(url)
+    return out[:MAX_SCREENSHOTS]
+
+
 def normalize(world: dict, section: str) -> dict:
     tags, keywords = classify(world)
     summary = " ".join(str(world.get("summary") or "").split())
     description = " ".join(str(world.get("description") or "").split())
     published_at = iso(world.get("publishedTime"))
+    map_type = world.get("mapType") or "custom"
+    map_code = world.get("mapCode") or ""
     recent = False
     if published_at:
         try:
@@ -221,7 +239,8 @@ def normalize(world: dict, section: str) -> dict:
         "like": world.get("like"),
         "likePercent": world.get("like"),
         "hate": world.get("hate"),
-        "visitors": world.get("visitors"),
+        "visitors": world.get("visitors"),  # 누적(전체) 방문수
+        "visitCount": world.get("visitors"),
         "recentVisitors": world.get("recentVisitors"),
         "isNew": bool(world.get("isNew")),
         "isRecent": recent,
@@ -229,8 +248,11 @@ def normalize(world: dict, section: str) -> dict:
         or world.get("mapThumbnailWide")
         or world.get("mapThumbnailOriginal")
         or "",
+        "screenshots": screenshots_of(world),
         "sourceSection": section,
         "url": DETAIL.format(map_id=world.get("mapId")),
+        # 카드 클릭 → 상세 페이지가 아니라 제페토 앱에서 그 월드를 바로 연다.
+        "playUrl": PLAY.format(map_type=map_type, map_code=map_code) if map_code else "",
         "tags": tags,
         "keywords": keywords,
         "publishedAt": published_at,
