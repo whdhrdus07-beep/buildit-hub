@@ -661,6 +661,10 @@
       tags:['공포·미스터리','리미널'],
       memo:'Front Room · 노란 복도 · 붉은 터널 · 레드시티',
       createdAt:'2026-12-06T00:00:00+09:00' },
+    { id:'seed-chalk-classroom', title:'🛏️ 천장 칠판 누워서 듣는 강의실 (분필가루 트랩)', status:'구상중',
+      tags:['일상·롤플레이','스토리·NPC'],
+      memo:'침대에 누워 천장 칠판 수업을 듣는 개그 월드 · 천장에서 떨어지는 분필가루 파티클 맞으면 눈 가리고 꿈틀대는 숏츠용 기믹 (참고: @gemini_inha 릴스)',
+      createdAt:'2026-12-07T14:59:00+09:00' },
     { id:'seed-villa', title:'👻 지박령과 영끌 빌라', status:'아이디어',
       tags:['공포·코믹','역할극'],
       memo:'',
@@ -674,6 +678,17 @@
   /* 시드: 저장된 값이 아예 없을 때만 넣는다. 사용자가 다 지운 상태([])는 건드리지 않는다. */
   if (localStorage.getItem(K.ideas) === null) write(K.ideas, SEED_IDEAS);
   if (localStorage.getItem(K.notes) === null) write(K.notes, SEED_NOTES);
+
+  /* 새 시드 1회 병합 (이미 열린 브라우저에도 반영, 이후 삭제 시 재추가 안 함) */
+  if (!localStorage.getItem('builditHub.seedMerged.chalk')) {
+    const cur = read(K.ideas, []);
+    const chalk = SEED_IDEAS.find((s) => s.id === 'seed-chalk-classroom');
+    if (chalk && !cur.some((i) => i.id === chalk.id)) {
+      cur.unshift(chalk);
+      write(K.ideas, cur);
+    }
+    localStorage.setItem('builditHub.seedMerged.chalk', '1');
+  }
 
   const state = {
     worlds: [],
