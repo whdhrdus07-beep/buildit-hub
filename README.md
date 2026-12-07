@@ -35,11 +35,13 @@ localStorage에만 있어서, 기기를 바꾸면 백업 파일로 옮겨 주세
       "mapId": "...", "mapCode": "...", "mapName": "...", "creatorName": "...",
       "summary": "...", "description": "...",
       "like": 94, "likePercent": 94, "hate": 7655,
-      "visitors": 19926646, "recentVisitors": 146638,
+      "visitors": 18084265, "visitCount": 18084265, "recentVisitors": 146638,
       "isNew": false, "isRecent": false,
       "mapThumbnail": "https://asset-zepetoful.zepeto.io/...",
+      "screenshots": ["https://asset-zepetoful.zepeto.io/.../screenshot_1/w642", "..."],
       "sourceSection": "popular_custom",
       "url": "https://web.zepeto.me/ko/detail/{mapId}",
+      "playUrl": "zepeto://home/menu/world?custom={mapCode}",
       "tags": ["감성·포토"], "keywords": ["포토존", "밤"],
       "publishedAt": "...", "createdAt": "..."
     }
@@ -48,6 +50,9 @@ localStorage에만 있어서, 기기를 바꾸면 백업 파일로 옮겨 주세
 ```
 
 - `like`는 제페토가 보여 주는 좋아요 비율(%)입니다. 0이면 아직 평가가 없는 새 월드라 화면에서 `새 월드`로 표시합니다.
+- `visitors`(=`visitCount`)는 **누적(전체) 방문수**, `recentVisitors`는 최근 방문수입니다. 카드에는 누적을 `방문 78만`처럼 줄여 쓰고, 정확한 숫자와 최근 방문은 마우스를 올리면(title) 보입니다.
+- `screenshots`는 카드 호버 슬라이드용 스크린샷(API `mapScreenshot` = w642, 최대 4장)입니다. 2장 이상이면 1초마다 넘어가고, 1장 이하이면 대표 이미지만 씁니다.
+- `playUrl`은 제페토 앱 바로 플레이 딥링크입니다. ZEPETO 웹 상세 페이지의 `플레이` 버튼이 모바일에서 쓰는 것과 같은 스킴(`zepeto://home/menu/world?{mapType}={mapCode}`)이고, 웹에는 별도 https 플레이 주소가 없습니다(PC에서는 웹 로그인 뒤 `zepeto://world/quickenter?...&token=`로 넘어갑니다).
 - `tags`는 `mapName`·`summary`·`description` 키워드로 붙인 장르 분류(공포·미스터리 / 점프·오비 / 감성·포토 / 일상·롤플레이)이고,
   **월드당 하나만** 붙습니다(같은 맵이 여러 태그에 겹치지 않게). 키워드가 하나도 안 걸리면 `감성·포토`로 둡니다.
   `keywords`는 카드 배지용 세부 키워드(드림코어, 리미널, 포토존, 카페 ...)입니다.

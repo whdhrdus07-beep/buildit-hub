@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T06:02:31+09:00",
- "count": 132,
+ "updatedAt": "2026-12-07T13:33:30+09:00",
+ "count": 120,
  "source": "zepeto popular-maps + recently-published-maps (mapType=custom, region=KR, language=ko)",
  "sections": [
   "popular_custom",
@@ -9,31 +9,34 @@
  "failedPages": [],
  "worlds": [
   {
-   "mapId": "6Rxet3Wk8B2VaxsnhI1jYHU",
-   "mapCode": "1C5ED1EF",
-   "mapName": "Apple by the Lake",
-   "creatorName": "朔☪︎¹³",
-   "summary": "카페, 포토스팟, 자연, 가을",
-   "description": "A little autumn hideaway by the lake. Wander through the apple orchard,visit the cozy little café,and enjoy the beauty of the autumn leaves.",
-   "like": 98,
-   "likePercent": 98,
-   "hate": 2,
-   "visitors": 3224,
-   "recentVisitors": 1003,
+   "mapId": "bKN5J3wK87cvlx2vZASG7aE",
+   "mapCode": "7D8A67E6",
+   "mapName": "PAVILIUM",
+   "creatorName": "ᴰᴺᴰ Dim'z",
+   "summary": "집, 판타지, 낮",
+   "description": "Pavilium of gods",
+   "like": 100,
+   "likePercent": 100,
+   "hate": 0,
+   "visitors": 782,
+   "visitCount": 782,
+   "recentVisitors": 33,
    "isNew": false,
    "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1w13Wk88KVbO1r456RrDq/1jbPH3Wk89CVbO1r4f1nqzg/playMapThumbnailRegular/s240",
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/lxgtc3wK87cvlx4gBxepldw/GvVsd3wK88504d8dd7b720a1c8158494ab1f77a0625vlx4gC5bK5MU/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/a49SA3wK870vlx4hd1X6w7J/xxgur3wK88a946098fc834669b90dfc4a6edcc795cfvlx4hdCtp9ns/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/zof9N3wK870vlx4hNnxvFk3/lNcs13wK88518ac6e7cffc511d9f7b4dc85103d3628vlx4hNYLbO4I/screenshot_2/w642"
+   ],
    "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/6Rxet3Wk8B2VaxsnhI1jYHU",
+   "url": "https://web.zepeto.me/ko/detail/bKN5J3wK87cvlx2vZASG7aE",
+   "playUrl": "zepeto://home/menu/world?custom=7D8A67E6",
    "tags": [
-    "감성·포토"
+    "일상·롤플레이"
    ],
-   "keywords": [
-    "포토존",
-    "카페"
-   ],
-   "publishedAt": "2026-11-25T18:50:39+09:00",
-   "createdAt": "2026-11-06T22:30:14+09:00"
+   "keywords": [],
+   "publishedAt": "2026-06-08T16:57:23+09:00",
+   "createdAt": "2026-06-04T09:51:48+09:00"
   },
   {
    "mapId": "6Rr9i3Wk870Vc4TJrZSea84",
@@ -45,13 +48,21 @@
    "like": 98,
    "likePercent": 98,
    "hate": 11,
-   "visitors": 14716,
-   "recentVisitors": 366,
+   "visitors": 14730,
+   "visitCount": 14730,
+   "recentVisitors": 365,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1wNkN3Wk87IVc4U0Q71wRtc/1lg4t3Wk89BVc4U0Qf1uEu1/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1lig73Wk878Vc4U15x6RtJZ/1hRXS3Wk89NVc4U16W1jasq/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jbPO3Wk87LVc4U1jy6Rmwi/1hRWh3Wk89MVc4U1kY1s63u/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1lgbY3Wk876Vc4U2OZ6Rmu7/6Rxes3Wk89BVc4U2P51pyH9/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1Yq7a3Wk875Vc4U32z6RtK5/6RvUU3Wk89CVc4U33X1sAjw/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6Rr9i3Wk870Vc4TJrZSea84",
+   "playUrl": "zepeto://home/menu/world?custom=2C13567D",
    "tags": [
     "감성·포토"
    ],
@@ -62,54 +73,38 @@
    "createdAt": "2024-10-23T20:30:08+09:00"
   },
   {
-   "mapId": "9Rbff3wK872t0oSopdf9of9",
-   "mapCode": "EC87B32D",
-   "mapName": "Share house",
-   "creatorName": "HAN ",
-   "summary": "도시, 집, 포토스팟, 방",
-   "description": "Welcome to the \"share house\" where you can have a good day with many people. . 여러 사람들과 즐거운 하루를 보낼 수 있는 HAN 셰어하우스에 오신 것을 환영합니다.",
+   "mapId": "WLIKv3wK87dutId9GiNuPks",
+   "mapCode": "5BFE509F",
+   "mapName": "Abandoned towns",
+   "creatorName": "JAY.T",
+   "summary": "공포, 도시, 포토스팟, 건축물",
+   "description": "While some may see them as decaying eyesores, others will view these forgotten former towns as beautiful spaces that history has all but forgotten. designed by ©JAY.T studio2024",
    "like": 98,
    "likePercent": 98,
-   "hate": 84,
-   "visitors": 183764,
-   "recentVisitors": 245,
+   "hate": 22,
+   "visitors": 43402,
+   "visitCount": 43402,
+   "recentVisitors": 102,
    "isNew": false,
    "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/sMCHR3wK871t0pgnJThVXR3/6Kmsk3wK8887afa6ab459039d526b36601facf87548t0pgnKDEeY55/playMapThumbnailRegular/s240",
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/vAXui3wK87dutIgfMY7hWKX/EV4vL3wK87h8046c7526cae47e140de482148683571utIgfO2gAs9Y/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/YEfpW3wK87cutIggpvSzDtz/5Ot5c3wK87h828eb53b4a635bad0ab3f674b7e575f7utIggqPpJgXF/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/nybsR3wK87cutIgh0OswcrA/ChBYm3wK87h3050d1b624e54cc63870b47626faafddutIgh1v67PfW/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1Kvve3wK87dutIghC1qkMEI/LEjuV3wK87h7768ffcafa13d472c4e31756fa34d1e3utIghCEz2XEC/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/hYBnZ3wK87cutIgidrKkkpU/X9gbn3wK87Fab3467af8f3b8a51e0db3e32ce5241cdutIgie9GKqW0/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/9Rbff3wK872t0oSopdf9of9",
+   "url": "https://web.zepeto.me/ko/detail/WLIKv3wK87dutId9GiNuPks",
+   "playUrl": "zepeto://home/menu/world?custom=5BFE509F",
    "tags": [
-    "일상·롤플레이"
+    "공포·미스터리"
    ],
    "keywords": [
     "포토존"
    ],
-   "publishedAt": "2022-03-22T16:07:07+09:00",
-   "createdAt": "2022-01-18T22:15:21+09:00"
-  },
-  {
-   "mapId": "9qRul3wK870v8QoRS7dzb21",
-   "mapCode": "8E482DF3",
-   "mapName": "Orphanage",
-   "creatorName": "hazel",
-   "summary": "건축물, 집, 상황극",
-   "description": "Volunteering at the orphanage is a heartwarming experience that you'll never forget.",
-   "like": 98,
-   "likePercent": 98,
-   "hate": 7,
-   "visitors": 24847,
-   "recentVisitors": 200,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/5toRN3wK870v9rmaRUYjogR/zd30t3wK88a5fd36405997dc841148e2ae4363a30ddv9rmaSyFLmQ6/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/9qRul3wK870v8QoRS7dzb21",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [],
-   "publishedAt": "2026-02-10T16:44:41+09:00",
-   "createdAt": "2026-01-20T21:04:22+09:00"
+   "publishedAt": "2024-11-14T15:25:59+09:00",
+   "createdAt": "2024-10-11T11:54:02+09:00"
   },
   {
    "mapId": "PXYhb3Wk87IVbwk7nY1wOFX",
@@ -122,12 +117,20 @@
    "likePercent": 98,
    "hate": 8,
    "visitors": 6192,
-   "recentVisitors": 58,
+   "visitCount": 6192,
+   "recentVisitors": 57,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1nr033Wk875VbwoWG66Rmt4/6Rzld3Wk89BVbwoWGc1s76V/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hPyR3Wk87IVbwoWtv6RvTS/6Rmud3Wk89MVbwoWuY1hPyR/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1wQKb3Wk87IVbwoXW81liA4/6RmsY3Wk89NVbwoXWj1ljCA/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rxdq3Wk87IVbwoY9K6RznC/6Rp1u3Wk89BVbwoY9t6Rp0s/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1uU3Wk878VbwoYn46RzmA/6Rxcn3Wk89CVbwoYng6RvTy/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/PXYhb3Wk87IVbwk7nY1wOFX",
+   "playUrl": "zepeto://home/menu/world?custom=A29C2E81",
    "tags": [
     "감성·포토"
    ],
@@ -149,46 +152,27 @@
    "like": 97,
    "likePercent": 97,
    "hate": 4383,
-   "visitors": 13172063,
-   "recentVisitors": 79845,
+   "visitors": 13175054,
+   "visitCount": 13175054,
+   "recentVisitors": 77143,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/utWkv3wK87MsEB243NmEF0j/2d8Ns3wK87iabafd2073191046cabcfbc552d7dd8bdsEB246BEKXbv/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/tItgc3wK87MsE1nKDZxuX1H/Y3Wxg3wK87he7a119568a99b400ef38bfed2edc989fsE1nKEQYTz8l/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/yNuGm3wK88bsE1nLhxd3fSI/fL98G3wK87f6d8a5234da5c00d92d82e83a457e6894sE1nLilI5UGB/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/QCJLA3wK88gsE1nLTaiFote/67sMS3wK87h9cbb42b6bdc17cc253fb999f94e13fd6sE1nLTZoAC6N/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/hSLV63wK87MsE1nMuSYmPZb/hRKeY3wK87kde46e42c3b03617684b8ac1027a0a6c1sE1nMvF6snQu/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/WYoWq3wK87XsD6N3IYDRzTb",
+   "playUrl": "zepeto://home/menu/world?custom=9A3C75E7",
    "tags": [
     "일상·롤플레이"
    ],
    "keywords": [],
    "publishedAt": "2021-07-30T07:52:07+09:00",
    "createdAt": "2021-06-13T05:00:41+09:00"
-  },
-  {
-   "mapId": "3GuDq3wK87qsGOYvUiy7p9z",
-   "mapCode": "CB0A2B71",
-   "mapName": "Bali Indonesia",
-   "creatorName": "Teh Poci",
-   "summary": "벚꽃, 포토스팟, 모임, 공원",
-   "description": "Map Bali, Indonesia New update 2.0",
-   "like": 97,
-   "likePercent": 97,
-   "hate": 516,
-   "visitors": 786998,
-   "recentVisitors": 6533,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/pdwL33wK874sHJRPHqto6mb/DyE2i3wK8b1b60e432681d42c138de020b9dd21782esHJRPK825rN6/thumbnailResize/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/3GuDq3wK87qsGOYvUiy7p9z",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "포토존",
-    "꽃"
-   ],
-   "publishedAt": "2021-09-01T15:34:34+09:00",
-   "createdAt": "2021-08-11T21:03:03+09:00"
   },
   {
    "mapId": "8IqU43wK87cueNnjXx65rRU",
@@ -200,13 +184,21 @@
    "like": 97,
    "likePercent": 97,
    "hate": 276,
-   "visitors": 537648,
-   "recentVisitors": 6424,
+   "visitors": 538023,
+   "visitCount": 538023,
+   "recentVisitors": 6550,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/H2Pnn3wK87dueNnqxdFa9be/FK5Jb3wK87h39b9b66f4bd1f37e3358c7504cca9c40ueNnqxVXX20k/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/BurRt3wK87cueNnraARH13w/kdxUP3wK87Ffe4d64e7e94adba8efd58c025f572c1aueNnrblJlXCO/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/sznoI3wK87cueNnrLMFAARn/eng0T3wK87F0312b6ae49468dc85ae9e87dea5e9f41ueNnrMvwCIwY/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/txRfQ3wK87cueNnsmUcvEUw/fhAF83wK87h2bfeaf323cd7005d24676eaffb77069aueNnsnEHPUsD/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/8pGiO3wK87dueNnsYmE7h5O/P1ChO3wK87Fd12605732bc87bfc1918f07662f9c5f0ueNnsZ5xXiTz/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/8IqU43wK87cueNnjXx65rRU",
+   "playUrl": "zepeto://home/menu/world?custom=BFFFDED5",
    "tags": [
     "감성·포토"
    ],
@@ -219,6 +211,41 @@
    "createdAt": "2024-01-04T18:23:00+09:00"
   },
   {
+   "mapId": "3GuDq3wK87qsGOYvUiy7p9z",
+   "mapCode": "CB0A2B71",
+   "mapName": "Bali Indonesia",
+   "creatorName": "Teh Poci",
+   "summary": "벚꽃, 포토스팟, 모임, 공원",
+   "description": "Map Bali, Indonesia New update 2.0",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 516,
+   "visitors": 787259,
+   "visitCount": 787259,
+   "recentVisitors": 6302,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/pdwL33wK874sHJRPHqto6mb/DyE2i3wK8b1b60e432681d42c138de020b9dd21782esHJRPK825rN6/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OlE173wK87JsGWfvvRp1bPG/R7Gm53wK8b20b6e7385453dccc0da716a3f2d670d44sGWfvwzeeqJx/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/cj8TC3wK87qsGWfw941d1QZ/vXwa03wK8b0e7c9c1e3662259316c58dae068dc0dedsGWfw9QCmUg9/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Z2AeD3wK87psGWfwKIcsyUS/7Hilk3wK8b2cc9f8744600e29551fd08bcd50d3fb6csGWfwLunWsHL/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ch0gA3wK87osGWfxmucbHq5/4PgKp3wK8aZa3d5099741e5e8d8a4a84c86f97b86bdsGWfxnduMA2k/screenshot_3/w642"
+   ],
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/3GuDq3wK87qsGOYvUiy7p9z",
+   "playUrl": "zepeto://home/menu/world?custom=CB0A2B71",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "포토존",
+    "꽃"
+   ],
+   "publishedAt": "2021-09-01T15:34:34+09:00",
+   "createdAt": "2021-08-11T21:03:03+09:00"
+  },
+  {
    "mapId": "jxt1g3wK87PsCH7dpbGeXmq",
    "mapCode": "7C778977",
    "mapName": "MALL INDONESIA",
@@ -228,13 +255,21 @@
    "like": 97,
    "likePercent": 97,
    "hate": 907,
-   "visitors": 1641433,
-   "recentVisitors": 4062,
+   "visitors": 1641544,
+   "visitCount": 1641544,
+   "recentVisitors": 3964,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TZSyW3wK88gsDf4Z5hltKbq/ONneG3wK87i5c5f940e7ed67d973208e54a027a0e5asDf4Z81106Wy/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rjs0d3wK87PsCNk3L1cEUwk/EaU0U3wK87j8e02332e096b6a626f032b7823557cadsCNk3LNhpl58/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/wiJo83wK88bsCNk4oDyoX6W/Xdm9M3wK87h6d132b6eaca4f9370ae940da2e37794fsCNk4psYC2nX/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/iotiZ3wK88gsCNk501HK1tb/7hB1W3wK87i6a05a34b5a045f3a477cf56222275c8csCNk50QAfwiM/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/FP7S03wK87XsCNk5BydPrDS/kjJgG3wK87k0ec10bbf4b7b4c53b442f5051b5b2e05sCNk5CoXNmRz/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/jxt1g3wK87PsCH7dpbGeXmq",
+   "playUrl": "zepeto://home/menu/world?custom=7C778977",
    "tags": [
     "일상·롤플레이"
    ],
@@ -252,13 +287,21 @@
    "like": 97,
    "likePercent": 97,
    "hate": 235,
-   "visitors": 426769,
-   "recentVisitors": 3047,
+   "visitors": 426933,
+   "visitCount": 426933,
+   "recentVisitors": 3070,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1LxZ33wK8aItvDhMarGyCmL/KeLfR3wK8aDf9481a6dc115b7061cec7695bc579deftvDhMb9ypPtl/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/HMakn3wK8aItvDhMMDOWTkY/A0qVX3wK8aD7e45b8f23f79e52666f6bd54e6b5a4b1tvDhMNzd1KO9/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/48Y3o3wK8aItvDhNnKLbQbT/vXPVu3wK8aD763d645f7fb36ec9395ed62c41ddd094tvDhNomg7nt2/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZRs7V3wK8aGtvDhNYZvtJs0/AXksv3wK8946307335d14450d7301f267888e19420atvDhNZz8abL5/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/aLK0G3wK8aItvDhOzinaRKk/vkTGw3wK8945f1df1368da18a997298f6d2640beb64tvDhOA2nASSk/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/nilPN3wK87XtvDhI3IIutBj",
+   "playUrl": "zepeto://home/menu/world?custom=A08FF98E",
    "tags": [
     "점프·오비"
    ],
@@ -267,46 +310,30 @@
    "createdAt": "2022-11-26T17:31:14+09:00"
   },
   {
-   "mapId": "f1DBb3wK876tR3pJD0S0UQb",
-   "mapCode": "121346D5",
-   "mapName": "おすしアスレチック",
-   "creatorName": "",
-   "summary": "점프, 음식점, 판타지",
-   "description": "おすしがたくさんのアスレチックです ❀ \" I love sushi !! \"",
-   "like": 97,
-   "likePercent": 97,
-   "hate": 276,
-   "visitors": 648579,
-   "recentVisitors": 2304,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/uOB4Y3wK879tRwUBZqizWPM/zJ6wu3wK87c8a9b67af2fbb829e42faafea3152b695tRwUC01uS59u/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/f1DBb3wK876tR3pJD0S0UQb",
-   "tags": [
-    "점프·오비"
-   ],
-   "keywords": [],
-   "publishedAt": "2023-10-06T16:08:22+09:00",
-   "createdAt": "2023-09-27T19:58:54+09:00"
-  },
-  {
    "mapId": "Px81K3wK87cuFQnPrk2OkmR",
    "mapCode": "24F34B3F",
    "mapName": "SUITE ROOM AT NIGHT~of HOTEL~",
-   "creatorName": "Roo 企画最終日🍎",
+   "creatorName": "Roo 企画終了🍎",
    "summary": "아지트, 모임, 포토스팟, 방",
    "description": "I imaged a luxury hotel where you can see the night view. Complete with sauna and bedrock beth!Let's go! 夜景の見える高級ホテルをイメージしました。 サウナと岩盤浴完備！行ってみよう！",
    "like": 97,
    "likePercent": 97,
    "hate": 83,
-   "visitors": 161586,
-   "recentVisitors": 2186,
+   "visitors": 161752,
+   "visitCount": 161752,
+   "recentVisitors": 2276,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kFlJM3wK87duFThjmX7iwdf/pWbOk3wK87hd26b3f96a178793afafd681502e9eb45uFThjoj6OvFW/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/C1eum3wK87duFThjZJtbnx9/Mcwn43wK87Fdfaddff6c295168b64ca944642b82a71uFThk0LgSMFJ/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/K30AP3wK87duFThkANFQuAK/62I9M3wK87F1efc3bc5f2fae1793db4d3631506abbduFThkBrX4SBs/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/KGdmR3wK87cuFThlbBimXzh/Ck1Xu3wK87F8afb28005f0f45f2dde95e9fe8581db2uFThllMW3gcx/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9SejL3wK87duFThlMTs7TJy/WOnwl3wK87F671725719ed1970728fc28081cf84566uFThlWDkEhMD/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/Px81K3wK87cuFQnPrk2OkmR",
+   "playUrl": "zepeto://home/menu/world?custom=24F34B3F",
    "tags": [
     "감성·포토"
    ],
@@ -318,6 +345,38 @@
    "createdAt": "2023-02-10T21:42:37+09:00"
   },
   {
+   "mapId": "f1DBb3wK876tR3pJD0S0UQb",
+   "mapCode": "121346D5",
+   "mapName": "おすしアスレチック",
+   "creatorName": "",
+   "summary": "점프, 음식점, 판타지",
+   "description": "おすしがたくさんのアスレチックです ❀ \" I love sushi !! \"",
+   "like": 97,
+   "likePercent": 97,
+   "hate": 276,
+   "visitors": 648630,
+   "visitCount": 648630,
+   "recentVisitors": 2205,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/uOB4Y3wK879tRwUBZqizWPM/zJ6wu3wK87c8a9b67af2fbb829e42faafea3152b695tRwUC01uS59u/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TZGj73wK879tRwUCBXSdq3U/6ZRko3wK874aa1c5bea0ec5c6ac3c2553d42887a9betRwUCCFznolM/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/b9dyz3wK879tRwUDcNGrc2k/vmX6J3wK87c254b8dc996728b9b7a8cc928a05b419ftRwUDdvEfqTl/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZLrCJ3wK876tRwUDNUSJtFu/3YW323wK874e47ee4f661c129d50b57cc0e58009de7tRwUDOJ2EUcW/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/mc9qv3wK879tRwUEoSxx2oY/HYG0e3wK87c0ca39ccaf998b3b5dd0fb5d5022918fctRwUEpB3m2KS/screenshot_4/w642"
+   ],
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/f1DBb3wK876tR3pJD0S0UQb",
+   "playUrl": "zepeto://home/menu/world?custom=121346D5",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [],
+   "publishedAt": "2023-10-06T16:08:22+09:00",
+   "createdAt": "2023-09-27T19:58:54+09:00"
+  },
+  {
    "mapId": "1qLkA3wK87cvjHfWd5z1Xv3",
    "mapCode": "30D24BED",
    "mapName": "Monet.",
@@ -327,13 +386,21 @@
    "like": 97,
    "likePercent": 97,
    "hate": 140,
-   "visitors": 414293,
-   "recentVisitors": 1440,
+   "visitors": 414336,
+   "visitCount": 414336,
+   "recentVisitors": 1377,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OfTD43wK870vjHg0knWsBt4/5M1eu3wK88a2393dbd7d623436344e00334e682ed50vjHg0l5E1xcP/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/D2GLb3wK87cvjHg0W4lUzu4/Wb1J93wK885e502873b1ae9898ac3d184101462f9c0vjHg0WRIXpGM/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/AHJDh3wK870vjHg1wDpcFvU/yX9lR3wK88a6086f5ead80d9ba27913c0178474fa70vjHg1xiMVf0L/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/B7xgt3wK87cvjHg275sOYfX/GVMdf3wK885fb5ee52e5cee230da236ce434d8cebb3vjHg27LPBcUb/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/DaiG93wK870vjHg2HvvH0uc/Vu2vg3wK885a5ec1f135085233268a69130619765e2vjHg2I9K4cWu/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/1qLkA3wK87cvjHfWd5z1Xv3",
+   "playUrl": "zepeto://home/menu/world?custom=30D24BED",
    "tags": [
     "감성·포토"
    ],
@@ -351,13 +418,21 @@
    "like": 97,
    "likePercent": 97,
    "hate": 64,
-   "visitors": 124491,
-   "recentVisitors": 1330,
+   "visitors": 124544,
+   "visitCount": 124544,
+   "recentVisitors": 1319,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/P6tCp3wK87durXD3ucfIxM7/XLC853wK87h3f1bb7cebb82f545228d514d79bef094urXD3vjqV3Kw/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/uwsxv3wK87curXD46OC59Dm/gfiBc3wK87F68c129bdfc62f35f4c236c1c531766c0urXD483ZFjkE/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/U5qER3wK87durXD4HZ74LeN/emNks3wK87F8a3e93d18b1716459d2758602c88d058urXD4IK28JVz/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/WtusB3wK87durXD5iK33gOU/Eyrei3wK87F952b2770468738c07d3e1c7c5c2eda3curXD5mfGKhFE/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/PBSUF3wK87curXD5TisyK0t/7SL5N3wK87Ff37e6b780e800d414d497d3b0da48375urXD5UdWfeTC/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/cWpzm3wK87durNL8OjPMa79",
+   "playUrl": "zepeto://home/menu/world?custom=162231F4",
    "tags": [
     "감성·포토"
    ],
@@ -379,13 +454,21 @@
    "like": 97,
    "likePercent": 97,
    "hate": 42,
-   "visitors": 106604,
-   "recentVisitors": 1190,
+   "visitors": 106665,
+   "visitCount": 106665,
+   "recentVisitors": 1225,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/qHT6Z3wK87cukxq2ysRqQL8/5yElQ3wK87hab2a9436baf66cf9a8166f7f012bfb21ukxq2zkZhtNP/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9yj8T3wK87cukxq3axDbitq/6h4Cf3wK87F14d3e42249f1963747729092cc488cc3ukxq3czmPGNR/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/AyQrI3wK87dukxq3M9zxPLm/MNmQy3wK87hddc12f16422902fb7632e60a8a0e7a50ukxq3MKQhRzT/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/5LqOu3wK87dukxq4nlyTKaE/aE4Tn3wK87h2dc1e13d8ca8df983b9ed16053233689ukxq4nXRNcbV/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/u1q7Z3wK87dukxq4YCKFO7S/7tivn3wK87had999079a25d2f0c19342bc6ce6f153fukxq4ZhfgOBb/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/eqCI03wK87dukxpY0uvnGsT",
+   "playUrl": "zepeto://home/menu/world?custom=F783ECD2",
    "tags": [
     "일상·롤플레이"
    ],
@@ -394,54 +477,6 @@
    ],
    "publishedAt": "2024-08-13T17:18:34+09:00",
    "createdAt": "2024-05-06T03:05:21+09:00"
-  },
-  {
-   "mapId": "6peTh3wK87KtXVIjtJoZAfY",
-   "mapCode": "EA582EF0",
-   "mapName": "ラーメン アスレチック",
-   "creatorName": "",
-   "summary": "점프, 동물, 음식점",
-   "description": "ラーメン×パンダの組み合わせにしてみました！",
-   "like": 97,
-   "likePercent": 97,
-   "hate": 266,
-   "visitors": 652337,
-   "recentVisitors": 979,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/yd36i3wK87HtYCxToqNrnR3/vJ8dB3wK87D5c1748b1c099a9e500ce84035091aa6ctYCxTpbV3wy5/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/6peTh3wK87KtXVIjtJoZAfY",
-   "tags": [
-    "점프·오비"
-   ],
-   "keywords": [],
-   "publishedAt": "2023-12-20T21:21:35+09:00",
-   "createdAt": "2023-12-09T17:44:41+09:00"
-  },
-  {
-   "mapId": "WbWZu3wK87osH17tPfTuNEU",
-   "mapCode": "9C9B8DAB",
-   "mapName": "INDONESIA (NKRI)",
-   "creatorName": "Fin",
-   "summary": "건축물, 라이딩",
-   "description": "Selamat datang di Map Indonesia. Jika kalian suka dengan map ini, jangan lupa tekan tombol like ya. Terima Kasih.",
-   "like": 97,
-   "likePercent": 97,
-   "hate": 395,
-   "visitors": 687138,
-   "recentVisitors": 558,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/UXNwp3wK878sJagUMDrMXDo/bDvxo3wK87B396a1bbc83bdb814a6f6e871d3cc377bsJagUPnuoTQj/thumbnailResize/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/WbWZu3wK87osH17tPfTuNEU",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [],
-   "publishedAt": "2021-09-16T18:26:10+09:00",
-   "createdAt": "2021-08-24T23:54:27+09:00"
   },
   {
    "mapId": "com.hage.hageworld@054cad03ece39b66f29d3606e89afb84",
@@ -453,13 +488,20 @@
    "like": 97,
    "likePercent": 97,
    "hate": 3,
-   "visitors": 4028,
-   "recentVisitors": 315,
+   "visitors": 4038,
+   "visitCount": 4038,
+   "recentVisitors": 312,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101569/COVER_IMAGE/0d98f131db5443ef87a026701b02a8c7/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101569/SCREENSHOT/63ca3145016b45fdb61ccc2b06f5569a/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101569/SCREENSHOT/2682ad80d4184d4ca46d29d0fdf3e2ed/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101569/SCREENSHOT/8afdb391f079491ba071981f6045ddac/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.hage.hageworld@054cad03ece39b66f29d3606e89afb84",
+   "playUrl": "zepeto://home/menu/world?new_world=com.hage.hageworld",
    "tags": [
     "감성·포토"
    ],
@@ -472,31 +514,39 @@
    "createdAt": "2026-10-05T18:57:54+09:00"
   },
   {
-   "mapId": "vHBnu3wK87st7r99LX3ibY1",
-   "mapCode": "D73A34E6",
-   "mapName": "ZEPETO INTERNATIONAL HIGH SCHOOL",
-   "creatorName": "Luna Hannah",
-   "summary": "한국, 놀이, 학교, 봄",
-   "description": "Welcome to Zepeto International High School! Have fun, explore the school, and take pictures with friends!",
+   "mapId": "jtIHt3wK87stsrvvEY6XyMN",
+   "mapCode": "A0831FCB",
+   "mapName": "KENNY Store - christmas ver.",
+   "creatorName": "kenny",
+   "summary": "콘테스트, 카페, 포토스팟, 샵",
+   "description": "Hi guys! I'm back with KENNY Store. This map has been edited from Kenny x S.U.M. BEAUTY. Enjoy a bigger, better store and mini KENNY Cafe and small downtown. Hop you love it :) support me on Zepto&Insta: kennychloris",
    "like": 97,
    "likePercent": 97,
-   "hate": 113,
-   "visitors": 176003,
-   "recentVisitors": 136,
+   "hate": 9,
+   "visitors": 10794,
+   "visitCount": 10794,
+   "recentVisitors": 119,
    "isNew": false,
    "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/SwRJv3wK87rt7rA0r6qFxSm/CGlte3wK887d501495634e27c315ad24180b773448at7rA0rP6oGxv/playMapThumbnailRegular/s240",
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9k7gN3wK87rtsrvCDSUa3Ia/gpb2U3wK88L02f4e43a7bb4babc83eb2333c2e98d50tsrvCEsvQn4g/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/RkEs63wK87rtsrvDgatY6o0/4lFYA3wK88B3c56d4d5172a455557dcc0cf6b8f8ecdtsrvDgLfVjyt/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/cdxKk3wK87utsrvDRgw60iy/J7v7c3wK88Lf663352a2577b8609b15153ceecb87b2tsrvDRWbc2Hm/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/3PhJX3wK87CtsrvEtfv6i3C/XOPpM3wK88L72b000b3e410632759e21286b12d8681tsrvEtYlzUYB/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/vHBnu3wK87st7r99LX3ibY1",
+   "url": "https://web.zepeto.me/ko/detail/jtIHt3wK87stsrvvEY6XyMN",
+   "playUrl": "zepeto://home/menu/world?custom=A0831FCB",
    "tags": [
-    "일상·롤플레이"
+    "감성·포토"
    ],
    "keywords": [
-    "학교",
-    "한옥"
+    "포토존",
+    "카페",
+    "크리스마스"
    ],
-   "publishedAt": "2022-06-02T12:34:51+09:00",
-   "createdAt": "2022-05-17T01:38:05+09:00"
+   "publishedAt": "2023-01-11T17:10:00+09:00",
+   "createdAt": "2022-08-18T03:23:50+09:00"
   },
   {
    "mapId": "com.ren.chiikawatomo@235e05a083483545133165d98dadedff",
@@ -507,14 +557,21 @@
    "description": "v1.1 업데이트 — 광장의 프레임률(FPS)을 높이고 튜토리얼 시스템을 개선했어요. 🌼 치이카와, 하치와레, 우사기가 기다리는 마을! 오늘은 누구와 무얼 해 볼까요? 🌱 느긋하게 풀을 뽑다가, 모험이 하고 싶어지면 숲으로 들어가 키치키치 토벌에 도전해요. 🎁 친구가 좋아할 선물을 골라 보세요. 조금 더 가까워지면, 마음에 드는 옷을 입고 나란히 산책을 떠나요!",
    "like": 96,
    "likePercent": 96,
-   "hate": 10,
-   "visitors": 17855,
-   "recentVisitors": 17850,
+   "hate": 11,
+   "visitors": 18400,
+   "visitCount": 18400,
+   "recentVisitors": 18345,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101975/COVER_IMAGE/6fa7de8a563d47199a2ce4565dae3ef1/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101975/SCREENSHOT/f4e1c66ed7064e08bef54c689ec974c9/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101975/SCREENSHOT/727bebd363314d03a3c7917caa195939/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101975/SCREENSHOT/017debdfa8714d8ea22ab2804f810b56/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.ren.chiikawatomo@235e05a083483545133165d98dadedff",
+   "playUrl": "zepeto://home/menu/world?new_world=com.ren.chiikawatomo",
    "tags": [
     "감성·포토"
    ],
@@ -532,13 +589,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 2538,
-   "visitors": 13233305,
-   "recentVisitors": 10148,
+   "visitors": 13233818,
+   "visitCount": 13233818,
+   "recentVisitors": 10126,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/qWbpo3wK877sPnFMIbpcyWv/blduf3wK87V528b36188763c9434279455e89f24a41sPnFMKZsKSNR/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/14hzo3wK88AsOWTKLx4hCx1/XUx623wK87N728559ef2d7474d562a822e87648015csOWTKMdoMX94/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ufi5o3wK88BsOWTLoUK9epr/ZHMMP3wK87Va52151a883afe4d0949aac1ed4f4bc0dsOWTLpHR9kvl/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/3lKwZ3wK877sOWTM0zPlStH/C33l53wK87N571d89a72417901021fd9bb94e8e9f65sOWTM1hFP8Za/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Hb0IP3wK88BsOWTMC8UcWQf/uUD9F3wK87O98622ca150c29c919e30e4e8183d455esOWTMCTCwvNQ/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/hxAkD3wK88AsOW94nk8FLRg",
+   "playUrl": "zepeto://home/menu/world?custom=2B0E6BF8",
    "tags": [
     "일상·롤플레이"
    ],
@@ -556,13 +621,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 824,
-   "visitors": 1239979,
-   "recentVisitors": 6871,
+   "visitors": 1240612,
+   "visitCount": 1240612,
+   "recentVisitors": 7256,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/QC5iQ3wK87nsVsJrN6UQSwS/etInz3wK88m1f98a52ad1da1bd0ff0ec5e0070cbd9esVsJrNQxSkS3/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/i3zew3wK87PsVsJspHRbYqc/P2Wr13wK88E7a2ae6ef55361fba9c01c29d155b7786sVsJsqoxBzKr/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/5HP5E3wK87msVsJt0z4Mpxg/RiyPS3wK88Gfbea9df2a57bec94fa85ce596a2f0fa2sVsJt18oy7h9/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ibi6x3wK87qsVsJtBd8A6jW/KxSqo3wK88Gd89b1d83d2505e74e51181f6574d28aasVsJtBW6TTMl/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/XdwIB3wK87QsVsJucj2F7q2/JmaBF3wK88Ede167d4f582b642d22bbf029e1e6693asVsJucT7YC7d/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/F32fP3wK887sVsJfaGzdJ3y",
+   "playUrl": "zepeto://home/menu/world?custom=C02E395E",
    "tags": [
     "일상·롤플레이"
    ],
@@ -583,13 +656,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 401,
-   "visitors": 2442706,
-   "recentVisitors": 4568,
+   "visitors": 2442733,
+   "visitCount": 2442733,
+   "recentVisitors": 4147,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/L7E3U3wK87XuRQRAIj6ycMA/49B1I3wK88adf6871fa3215a37b7277704d1da3062duRQRAJ15UBCy/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/2Qei23wK886uRQRBkPKszqx/9kkmE3wK88a2c1419fd11b79209f94802213fc74edfuRQRBlyzgDyt/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1IsnS3wK87XuRQRBVtrrp0z/jgl1F3wK88a47ad67386032d302d390fb740b540099uRQRBWaRf7Zu/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Y4rim3wK886uRQRCwA1vE6B/wDuOP3wK88aae0e8fc25f007b9bf22ed3be7c0e41beuRQRCxacS8Ow/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/cMx1y3wK87XuRQRD7l471ns/vbh6P3wK88ac117ccf955e8fc780d21847e4f527151uRQRD8emSQ74/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/XuuEY3wK87XuRQQZWhAK0RZ",
+   "playUrl": "zepeto://home/menu/world?custom=2FF3A088",
    "tags": [
     "감성·포토"
    ],
@@ -610,13 +691,20 @@
    "like": 96,
    "likePercent": 96,
    "hate": 2,
-   "visitors": 3862,
-   "recentVisitors": 3858,
+   "visitors": 4143,
+   "visitCount": 4143,
+   "recentVisitors": 4127,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101974/COVER_IMAGE/47559a6fc0fe409dab6c1322e0958e42/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101974/SCREENSHOT/69e180f6f7d54b6f956bf7c4b9276054/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101974/SCREENSHOT/95c74cd3c0244cee89ccf1f3afb78207/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101974/SCREENSHOT/7a0d75e657fe4ce28b58a2ef87b4c282/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.catvibe.adoptone@d254dfda17a654443eede8d449b96e29",
+   "playUrl": "zepeto://home/menu/world?new_world=com.catvibe.adoptone",
    "tags": [
     "일상·롤플레이"
    ],
@@ -633,14 +721,22 @@
    "description": "Iconic Modern architecture",
    "like": 96,
    "likePercent": 96,
-   "hate": 157,
-   "visitors": 414261,
-   "recentVisitors": 3194,
+   "hate": 158,
+   "visitors": 414469,
+   "visitCount": 414469,
+   "recentVisitors": 3277,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/MISOo3wK87qsVQBIZvtVbPa/WFdIA3wK876f0e8eb17717af589e23e7bf6378d2bd9sVQBJ033XkIX/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/eDa3k3wK87QsVQBJBQsmHZ5/ntdko3wK87134d0cd5412b678a524118cc2c016cda5sVQBJCzhNF3Z/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6EPtQ3wK87PsVQBKcZo0Fdj/FNHXa3wK879312e420b3eb0f02f787d216cbaad0d14sVQBKdAP3mFi/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/CCksh3wK87msVQBKNWPHD8r/k7BPW3wK872f955f5bb63f0105b99306b46d827a4d6sVQBKOJ9f9M2/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/o3g8L3wK887sVQBLoHdR61K/6goba3wK879e8c8c1c6fd2f632dd4528f03d0e0de86sVQBLpgsHQiA/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/8316a3wK87msVQybvdtOldN",
+   "playUrl": "zepeto://home/menu/world?custom=E7D52A76",
    "tags": [
     "일상·롤플레이"
    ],
@@ -657,14 +753,22 @@
    "description": "Enjoy your days off in this cozy, relaxing, private vacation home featuring plenty of indoor/outdoor living space, panoramic ocean views, and breathtaking sunset ♡",
    "like": 96,
    "likePercent": 96,
-   "hate": 1584,
-   "visitors": 2656077,
-   "recentVisitors": 3068,
+   "hate": 1585,
+   "visitors": 2656282,
+   "visitCount": 2656282,
+   "recentVisitors": 3167,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rIvK93wK87Jsyr5kRyhItHs/R6swS3wK87Cb68434de5ada97a6299c7b6c2569d677syr5kUmBtuiU/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/SbFbG3wK87ssxJ7Za1L731p/ByK7n3wK87yb53311afae15109885c1b155c22838a7sxJ7ZaREoXkR/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/mtm203wK87ssxJ7ZNKsaFL4/g4nue3wK87Cf2f77f3bdba48b845c8ca795eb5d6bd7sxJ7ZOB9bvd1/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/8VLBr3wK87qsxJ80pFrnUzp/yfNeJ3wK87Dfea5f9e1876470fbad49995af4900614sxJ80qrnQzpB/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/XAd023wK87tsxJ811l7tr6U/Y2JVx3wK87Ccba239e6021f8b2e9abe4d6a1bff270asxJ8126zJhty/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/3UkyI3wK87IsxJ0IrDpEkc4",
+   "playUrl": "zepeto://home/menu/world?custom=C66F7EBD",
    "tags": [
     "감성·포토"
    ],
@@ -685,13 +789,19 @@
    "like": 96,
    "likePercent": 96,
    "hate": 3,
-   "visitors": 4516,
-   "recentVisitors": 2926,
+   "visitors": 4628,
+   "visitCount": 4628,
+   "recentVisitors": 2906,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102160/COVER_IMAGE/b2195b57e3374195a24036fbc50dd3b4/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102160/SCREENSHOT/458583b2c8704d8aaabb838aec8181d5/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102160/SCREENSHOT/9b3b49de3db841c5b33815368b8785e0/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.codeler.starz@03b8ef9210a7ae0e8cbc0ca825ff756d",
+   "playUrl": "zepeto://home/menu/world?new_world=com.codeler.starz",
    "tags": [
     "일상·롤플레이"
    ],
@@ -711,13 +821,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 100,
-   "visitors": 228200,
-   "recentVisitors": 2751,
+   "visitors": 228252,
+   "visitCount": 228252,
+   "recentVisitors": 2679,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/gF6dg3wK87Ru8MC9v7JkOVU/YHeyF3wK8aU3cc48adacfc3d3a98165caafbbf4a849u8MC9w3oD6ZY/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/THDh83wK87Su8MCa7Pn7o6G/LsUY23wK8aZe26c95957c14d757965c2a84140c1a08u8MCa8x6mWVo/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/8znxv3wK87Su8MCaIPUquyJ/B5sov3wK8aZ0f6708471ed31a7708409e6b52037fb8u8MCaJAAxoMS/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1Tq283wK87Su8MCbjG2Aw3p/bhcMt3wK8aUe1d690f60167bd6a9d29a3bbda35a0edu8MCbkXSuX61/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/KY8843wK87Ru8MCbV4M2Vwn/Vhzdh3wK8aZba80ce148016f5a81caf916b6065b619u8MCbVO91Xwa/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/IBbKA3wK87Su8MC7bpfpPEJ",
+   "playUrl": "zepeto://home/menu/world?custom=2E897824",
    "tags": [
     "점프·오비"
    ],
@@ -735,13 +853,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 371,
-   "visitors": 1044941,
-   "recentVisitors": 2611,
+   "visitors": 1045048,
+   "visitCount": 1045048,
+   "recentVisitors": 2596,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/u5xZa3wK87cvcx3sIniE4Qs/GpHB83wK88a3759c8c4e26e5c17648bd62efa6149f1vcx3sJaaicV2/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/X55ab3wK870vcx3tlgDW1wo/KKi6M3wK8859627404f009be1005dc0254bb912834bvcx3tmbocPdf/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/h3nih3wK870vcx3tWsTUa1X/ft3mI3wK8852bed9aed8da53cae6e325b11e3ad674cvcx3tXasfdGC/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/d9fAE3wK87cvcx3uxAfW6Ua/sIwrH3wK88ac1d1b39f7acbfcf9a105955f7d0d8cdbvcx3uyfvmW4B/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/D1dFP3wK870vcx3v8B6rwt2/A6lOu3wK885736318e23c40185c810e81c8ce84c668vcx3v9c395XJ/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/Qrsc83wK870vcx16H825w5e",
+   "playUrl": "zepeto://home/menu/world?custom=8122DF26",
    "tags": [
     "일상·롤플레이"
    ],
@@ -761,13 +887,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 111,
-   "visitors": 96912,
-   "recentVisitors": 1870,
+   "visitors": 97031,
+   "visitCount": 97031,
+   "recentVisitors": 1933,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/GfIqQ3wK886v2kOnMlIkWGn/KLPSg3wK885556ec83b5f1e668b78485afe811c570fv2kOnN48ecOH/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/SK1c13wK886v2kOoqkNPJ4T/AgaQq3wK885ffc85ef9b682a7e1eb1f544b218bbecdv2kOor1aiHVG/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jQEOe3wK87Xv2kOp1AuiVjd/6MkL63wK88ac1eba94712ceb0c93ab1e57e05224daav2kOp2fwWitE/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/hS1zd3wK886v2kOpCQw8fQ8/bPE6W3wK88aa6aae1535e804c35fb5a7c2831d727f6v2kOpDuqo1Jr/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rsrjr3wK886v2kOqdTt2kXA/OEvi03wK88a922a9eb571856eb717d25e1d10ffcab5v2kOqeBHf9Ko/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/bsRCp3wK87Xv2fZUPyRXN09",
+   "playUrl": "zepeto://home/menu/world?custom=4C3647B4",
    "tags": [
     "일상·롤플레이"
    ],
@@ -789,13 +923,20 @@
    "like": 96,
    "likePercent": 96,
    "hate": 243,
-   "visitors": 557092,
-   "recentVisitors": 1597,
+   "visitors": 557132,
+   "visitCount": 557132,
+   "recentVisitors": 1556,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kkmv23wK87cug1BEKCJm8MO/wbud73wK87had13ded2958da22dbbb58ca1cc63b6f4ug1BELf2MYOl/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/mnSrz3wK87dug1BFE8PRBaG/ktLQx3wK87h0f6fee011f45f478b8f91762f27523aeug1BFEZwS9xK/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/3UZFu3wK87dug1BGwBwxtf0/PDsuY3wK87F4daadf658a509a2d8cbe022349f35988ug1BGxdr6ECB/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/E9o8D3wK87cug1BHnjZuk3u/oOl8H3wK87F1823b9df522cee93cb3a87f4cdb38264ug1BHnVsyOCo/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/Ja1i43wK87cufrt1qNKeO90",
+   "playUrl": "zepeto://home/menu/world?custom=5D7E54C0",
    "tags": [
     "점프·오비"
    ],
@@ -813,13 +954,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 1234,
-   "visitors": 5492503,
-   "recentVisitors": 1389,
+   "visitors": 5492534,
+   "visitCount": 5492534,
+   "recentVisitors": 1327,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/fY6A33wK87cukjOcff7WML1/YZkEd3wK87h8c10e62d20817b0a925c5497af823be0ukjOciJrFZUD/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Qp8zt3wK87cukjOcSbsNuRR/TuNuz3wK87h86f45c42b42928440b7ab811c8b9a67bukjOcTRIxsvB/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/iEzpT3wK87dukjOdtzjVAkB/5PmTg3wK87h58f520272552bf0bdb8016c0a1a27014ukjOduEPaTyl/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ksBhF3wK87dukjOe5xdBzXS/UQcOG3wK87F79c680851f3faf87f86dfc00758ca182ukjOe6y73X54/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/iqYAb3wK87dukjOeGSixBbH/EBglt3wK87Fabe8fbfb64526ef87e73603efc968c5aukjOeHIyKn1i/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/IRcgH3wK87HtYf0P6AEi3Gl",
+   "playUrl": "zepeto://home/menu/world?custom=30575F6B",
    "tags": [
     "감성·포토"
    ],
@@ -839,13 +988,21 @@
    "like": 96,
    "likePercent": 96,
    "hate": 112,
-   "visitors": 165220,
-   "recentVisitors": 1196,
+   "visitors": 165290,
+   "visitCount": 165290,
+   "recentVisitors": 1195,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/VSitx3wK873sZpHxSMydT4X/Jx7Fp3wK88ca2d03a5b6fa87b71d631405a0b38fb4bsZpHxTvryqxF/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/CcsS33wK871sZpHyv935vz5/BwhcZ3wK888cd8d9ec8aa45ff4c6c918bc1a2d5e434sZpHyvRkt3fq/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/fhbfe3wK872sZpHz6kurFzM/atCFB3wK888a626b0a28641f02b5096056172b68862sZpHz6WOC4I6/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/hyvsR3wK873sZpHzHb6xhSU/lSzL73wK88f5d65a675f6fe0511c6bc95f7458f47f6sZpHzHMrN65j/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/v1hvA3wK872sZpHAhgCd7C4/hYHe13wK88cd8f7898eb971e3ac04e00a8fed92be11sZpHAi15v36W/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/jAvHP3wK88NsYQpUBqLM8L1",
+   "playUrl": "zepeto://home/menu/world?custom=A980C59F",
    "tags": [
     "일상·롤플레이"
    ],
@@ -865,13 +1022,20 @@
    "like": 96,
    "likePercent": 96,
    "hate": 606,
-   "visitors": 1488585,
-   "recentVisitors": 1108,
+   "visitors": 1488629,
+   "visitCount": 1488629,
+   "recentVisitors": 1058,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/nNA0B3wK87KtXKKMl0Ir0e4/qpCAM3wK87D50610c72b6d0f0128142435d3250ce14tXKKMlO6ZEJB/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/cuhYq3wK87KtXKKMY2fjxQJ/TPskR3wK87A4314a02aaf7f21cd194cc19627e53e5dtXKKMYMynGM9/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/YjjS63wK87KtXKKNSx3t9Ha/QAZxO3wK87D9d2459cce977e23c270597524eb8862etXKKO4XyDhkP/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Fz1hK3wK87KtXKKOQRPgpoN/ZPRN93wK87Dbd0a79a2af6e8a87d5c60981578c928etXKKOREKp791/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/qUXLn3wK87KtXKH8uPOX5kj",
+   "playUrl": "zepeto://home/menu/world?custom=23031BE4",
    "tags": [
     "점프·오비"
    ],
@@ -880,28 +1044,36 @@
    "createdAt": "2023-11-27T20:57:31+09:00"
   },
   {
-   "mapId": "4HM3Q3wK87duEQPRgibBpZH",
-   "mapCode": "A252C58E",
-   "mapName": "いちごみるくタワー",
-   "creatorName": "Hiyori",
-   "summary": "디저트, 점프, 놀이",
-   "description": "ピンクと白のタワー型アスレチックです！ 真ん中の塔の頂上を目指して下さい！ リクエストありがとうございます！",
+   "mapId": "FdVsE3wK87htxLuzoZSGXQM",
+   "mapCode": "E4B5F0BD",
+   "mapName": "Chill Vibes Room",
+   "creatorName": "Luna Hannah",
+   "summary": "2023콜라보, 아지트, 집, 모임",
+   "description": "Welcome to the Chill Vibes Room! Hang out, relax, and have fun!",
    "like": 96,
    "likePercent": 96,
-   "hate": 253,
-   "visitors": 547687,
-   "recentVisitors": 1041,
+   "hate": 235,
+   "visitors": 494501,
+   "visitCount": 494501,
+   "recentVisitors": 1009,
    "isNew": false,
    "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/BJpH43wK87cuEQVc77p65G7/2lhef3wK87hc75d3bac55355df86d1b898a8fb27dd3uEQVc9QDNMci/playMapThumbnailRegular/s240",
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jnIP53wK87htxLvgk4UaO56/yle2A3wK8947666c873f715d84db434b74517bf5620txLvgkGx2O1A/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/5nYrO3wK879txLvgWEFgAoH/v69Ey3wK8aD4f930b5fb1ad3df5fafb29e8cbd2962btxLvgXeoCQqe/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/YFkVu3wK87ftxLvhx7huIV0/YRbTD3wK8aD51c6a0c4383fd85a679a9d9a41725055txLvhxIqCaef/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/JJI8i3wK879txLvi7DBUulQ/tmfE73wK8aD168e64793826bfed2d8040090d495c35txLvi8nAVwY4/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/73BBr3wK87ftxLviINgNEnF/hKo6q3wK894db5c4a48e73c7d39faa446bdcb69a22etxLviJoeUC24/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/4HM3Q3wK87duEQPRgibBpZH",
+   "url": "https://web.zepeto.me/ko/detail/FdVsE3wK87htxLuzoZSGXQM",
+   "playUrl": "zepeto://home/menu/world?custom=E4B5F0BD",
    "tags": [
-    "점프·오비"
+    "일상·롤플레이"
    ],
    "keywords": [],
-   "publishedAt": "2025-03-14T01:35:02+09:00",
-   "createdAt": "2022-07-29T19:50:36+09:00"
+   "publishedAt": "2023-03-07T16:44:30+09:00",
+   "createdAt": "2022-11-15T05:09:31+09:00"
   },
   {
    "mapId": "com.zeo.christmastown@379826b761dc43c2d6bc70041d5ecd14",
@@ -913,13 +1085,20 @@
    "like": 96,
    "likePercent": 96,
    "hate": 1,
-   "visitors": 806,
-   "recentVisitors": 804,
+   "visitors": 865,
+   "visitCount": 865,
+   "recentVisitors": 862,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102521/COVER_IMAGE/7ca74eb8d20644e3b7f27d334eea4e49/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102521/SCREENSHOT/1b37f4753ceb42c6ac4b1082883ae479/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102521/SCREENSHOT/3caf6658489a4238852bd1aab4bd0de0/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102521/SCREENSHOT/0a6eebb95abc44b28163d272e74475f4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.zeo.christmastown@379826b761dc43c2d6bc70041d5ecd14",
+   "playUrl": "zepeto://home/menu/world?new_world=com.zeo.christmastown",
    "tags": [
     "감성·포토"
    ],
@@ -928,33 +1107,6 @@
    ],
    "publishedAt": "2026-12-04T18:44:55+09:00",
    "createdAt": "2026-12-04T18:44:55+09:00"
-  },
-  {
-   "mapId": "ZI0wN3wK87HtW5n9jUILTx5",
-   "mapCode": "0C0CCB3E",
-   "mapName": "Winter Cabin",
-   "creatorName": "Luna Hannah",
-   "summary": "크리스마스, 포토스팟, 자연, 겨울",
-   "description": "Welcome to the Winter Cabin! Skate through the forest, relax, and have fun!",
-   "like": 96,
-   "likePercent": 96,
-   "hate": 87,
-   "visitors": 153850,
-   "recentVisitors": 440,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OHgsX3wK87HtYOUYe61l7IL/vHnZ13wK87Aa6c73010dcabde49591667e90d8dd7bbtYOUYeNUNma4/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/ZI0wN3wK87HtW5n9jUILTx5",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "포토존",
-    "크리스마스"
-   ],
-   "publishedAt": "2023-12-22T23:48:58+09:00",
-   "createdAt": "2023-11-20T04:25:30+09:00"
   },
   {
    "mapId": "com.iraem.world040@52ead53be233505f7cb6a47fa90a0769",
@@ -966,13 +1118,20 @@
    "like": 96,
    "likePercent": 96,
    "hate": 1,
-   "visitors": 393,
-   "recentVisitors": 393,
+   "visitors": 412,
+   "visitCount": 412,
+   "recentVisitors": 407,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102319/COVER_IMAGE/636a9fe9e43547d891b29282f3e617c7/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102319/SCREENSHOT/c532f86f4aa143d6a4d583aae703c7b7/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102319/SCREENSHOT/65f1975c6b3747bc8544c067bf7c9dd7/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102319/SCREENSHOT/53d1910395354d6f99c72178a414e14d/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.iraem.world040@52ead53be233505f7cb6a47fa90a0769",
+   "playUrl": "zepeto://home/menu/world?new_world=com.iraem.world040",
    "tags": [
     "감성·포토"
    ],
@@ -981,82 +1140,38 @@
    "createdAt": "2026-12-01T10:00:24+09:00"
   },
   {
-   "mapId": "DiCV53wK87dux42G8JFJehc",
-   "mapCode": "52C0DACF",
-   "mapName": "Christmas Cabin",
-   "creatorName": "N",
-   "summary": "겨울, 휴양, 크리스마스, 새해",
-   "description": "Happy Winter Holiday!",
+   "mapId": "6eeFY3wK880tzVEWoWoyrUQ",
+   "mapCode": "F64DE136",
+   "mapName": "PICNIC",
+   "creatorName": "ᴏғғ",
+   "summary": "봄, 공원, 모임, 벚꽃",
+   "description": "햇살 따뜻한 봄날 [소풍, 휴식, 데이트, 힐링]",
    "like": 96,
    "likePercent": 96,
-   "hate": 11,
-   "visitors": 11830,
-   "recentVisitors": 214,
+   "hate": 12,
+   "visitors": 14972,
+   "visitCount": 14972,
+   "recentVisitors": 18,
    "isNew": false,
    "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6KIDJ3wK87dux46g0v83giX/a4HuH3wK87h1abd4f319c48357262d29725c45afa66ux46g1erLcah/playMapThumbnailRegular/s240",
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/hUhSE3wK87YtzVFidnujN0A/vcqrI3wK87K541ade5c60491cc818b7773123d22b3btzVFie4SLt5R/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Qi8YB3wK87YtzVFiPELrvwR/fOctW3wK87H65376e19a50c41f69cc37c819cb6004dtzVFiQpSRXIx/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/b88333wK87YtzVFjr1VIGWk/p8B5K3wK87H58300405f8da4da3b0d692eecbd3ff29tzVFjrKmiwNe/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/vQaHV3wK87YtzVFk2pVsYAl/UuDiR3wK87Kb969ffb859046fe7c664729a687a75c0tzVFk3aqN4Jd/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/DOjAz3wK87YtzVFkDDOPl8z/26iJr3wK87K30c67b855ef525ac45e3855db3aa02a1tzVFkEjtV3tx/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/DiCV53wK87dux42G8JFJehc",
+   "url": "https://web.zepeto.me/ko/detail/6eeFY3wK880tzVEWoWoyrUQ",
+   "playUrl": "zepeto://home/menu/world?custom=F64DE136",
    "tags": [
     "감성·포토"
    ],
    "keywords": [
-    "크리스마스"
+    "꽃"
    ],
-   "publishedAt": "2024-12-24T19:49:03+09:00",
-   "createdAt": "2021-10-29T14:25:30+09:00"
-  },
-  {
-   "mapId": "zv8gX3wK88bsD7MNHkynNRf",
-   "mapCode": "582EA0B4",
-   "mapName": "Miraculous: Tales of Ladybug & Cat Noir",
-   "creatorName": "케이시",
-   "summary": "모임, 포토스팟, 공원, 여름",
-   "description": "Come and visit the Miraculous Park Inspired from Miraculous: Tales of Ladybug & Cat Noir! - Based on \"The Place des Vosges\", originally 'Place Royale' in Paris.",
-   "like": 96,
-   "likePercent": 96,
-   "hate": 116,
-   "visitors": 77796,
-   "recentVisitors": 126,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/8iYdP3wK87PsDUJ9MH19tdu/Y4jzc3wK87jf33e873a9095d7e4f15fe9bc26037006sDUJ9PuZnOUJ/thumbnailResize/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/zv8gX3wK88bsD7MNHkynNRf",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "포토존"
-   ],
-   "publishedAt": "2021-07-23T02:13:35+09:00",
-   "createdAt": "2021-07-09T01:09:14+09:00"
-  },
-  {
-   "mapId": "TAV8c3Wk87ZVXMKlvO1yX61",
-   "mapCode": "8B5C9AD1",
-   "mapName": "MONSTER CORP.",
-   "creatorName": "N G",
-   "summary": "방, 어린이날, 공연, 파티",
-   "description": "Welcome to Monster Corporation bodulski. kitty and Boo the Movie (base on the the cartoon movie for children)",
-   "like": 96,
-   "likePercent": 96,
-   "hate": 3,
-   "visitors": 2693,
-   "recentVisitors": 112,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp3z3Wk872VXqmUPU6RtL9/6RxbF3Wk875VXqmUQ81nqzQ/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/TAV8c3Wk87ZVXMKlvO1yX61",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [
-    "파티"
-   ],
-   "publishedAt": "2026-10-19T18:27:28+09:00",
-   "createdAt": "2026-04-17T13:04:01+09:00"
+   "publishedAt": "2023-04-03T18:59:55+09:00",
+   "createdAt": "2022-02-25T01:18:51+09:00"
   },
   {
    "mapId": "6oEKZ3Wk87EVbJDwSr6Rzl7",
@@ -1067,14 +1182,19 @@
    "description": "Nongkrong Bareng.",
    "like": 95,
    "likePercent": 95,
-   "hate": 1387,
-   "visitors": 8676434,
-   "recentVisitors": 23768,
+   "hate": 1388,
+   "visitors": 8677064,
+   "visitCount": 8677064,
+   "recentVisitors": 23225,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RvSP3Wk8B2VbJE1BL1hOvi/1uJZB3Wk87nVbJE1Br1hOvi/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp1O3Wk87KVbJE1ur1jbOt/6Rp5X3Wk87mVbJE1vQ6Rp51/screenshot_1/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/6oEKZ3Wk87EVbJDwSr6Rzl7",
+   "playUrl": "zepeto://home/menu/world?custom=5AE221DC",
    "tags": [
     "감성·포토"
    ],
@@ -1096,13 +1216,20 @@
    "like": 95,
    "likePercent": 95,
    "hate": 465,
-   "visitors": 1043409,
-   "recentVisitors": 10611,
+   "visitors": 1043687,
+   "visitCount": 1043687,
+   "recentVisitors": 10143,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/SfEbM3wK876tUJt71GEPHp7/mjOyz3wK87u8924984f70af26b3f90f19b3fd9d7852tUJt73Lh1OfL/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/deyUK3wK876tUJt7FAtjmLG/zBvct3wK87v8b37675fd39b1d0d2ea844c7de68b467tUJt7GbiBxuR/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/VlZjv3wK879tUJt8gj30TxU/Eddxj3wK87u80244c8811a524643e980984b7ce9ba6tUJt8hDcr9ox/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZbTVj3wK876tUJt8RdQAuj1/USDwv3wK87v76c198670ed7ceea9a83acdfbf512990tUJt8TksVSyk/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/5mb7x3wK876tUJt1kxl3pCB",
+   "playUrl": "zepeto://home/menu/world?custom=97B4E3D8",
    "tags": [
     "점프·오비"
    ],
@@ -1120,13 +1247,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 407,
-   "visitors": 1241649,
-   "recentVisitors": 7551,
+   "visitors": 1241841,
+   "visitCount": 1241841,
+   "recentVisitors": 7107,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZlUUX3wK87dujtyYgrtsmPe/6D40P3wK87ha696e49ab15a7d0990ea4ab726ad1ab1ujtyYhmDynH2/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/YS2TD3wK87dujtyYTBPClyp/OGQJG3wK87hd04d3df14912cb723d7e7fc5a8631378ujtyYUpNPsEq/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/v2byk3wK87dujtyZuznM4pi/ICev03wK87h5422d2efdc5bd7149420f90b203463ceujtyZvn4OaGF/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/cw0xy3wK87dujtz05yl3wX7/rW0Ro3wK87h0a5bd2e57d67796835194697da951c60ujtz06ktdJfi/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/bwvlA3wK87dujtz0GtsFIzR/1WsXa3wK87h985e087eb563f047bab71ba0d368f309ujtz0HaCpLzs/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/bW6NU3wK87cubXkXMuhhS5Y",
+   "playUrl": "zepeto://home/menu/world?custom=5B7B5452",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1147,13 +1282,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 276,
-   "visitors": 379471,
-   "recentVisitors": 5511,
+   "visitors": 379740,
+   "visitCount": 379740,
+   "recentVisitors": 5609,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/k8GCY3wK88dtBnhPlXEADBe/zU0rc3wK888724d4a11349442e48b520113738a3edftBnhPmJvTDJg/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/2q8RL3wK889tBnhPYsp9fYJ/MhZgq3wK887738597f8081fa7f46a2e388ea32fe373tBnhPZbmUgsM/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/HuWa93wK88dtBnhQzCVb1O0/acpM73wK8881e35349288c2ad1e25f0bd6f4d283b2btBnhQApewjCn/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/heqBm3wK889tBnhRaOXOdwV/NBvIa3wK88853936e16f04e20817818fa973570f0fbtBnhRbydoeSR/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/yxc1F3wK889tBnhRM0QQNQV/2MebD3wK88726fc87a17ab27d7fc1f07b6c073614d7tBnhRMIfaoY5/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/hrrHq3wK889tBnfnnm6rKfH",
+   "playUrl": "zepeto://home/menu/world?custom=EBC113E2",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1172,14 +1315,22 @@
    "description": "สงกรานต์ ประเพณีวันสงกรานต์ของชาวไทย",
    "like": 95,
    "likePercent": 95,
-   "hate": 279,
-   "visitors": 782037,
-   "recentVisitors": 4110,
+   "hate": 280,
+   "visitors": 782654,
+   "visitCount": 782654,
+   "recentVisitors": 4473,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/WPZ8g3wK872t0HzzIlIceQB/LqE7I3wK88f74809d259a73d40f74a4c3b531b1e6b4t0HzzJavLxAb/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/IkBhd3wK871t0HzAl0KS2XM/fxdF43wK888da1ab137772ebfd959e2fff38b5fb513t0HzAlDMcrAq/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/JQZhr3wK872t0HzAVXzIuT3/HBWQ53wK88b0d10abf2fd4e85d17d89ab870c868898t0HzAWFLRbQG/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/DyRVn3wK871t0HzBwOJZjdT/QigGn3wK88f75d6cf18a1146e4771886bfc9f28fa7bt0HzBxBFbIbG/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/vGIRt3wK873t0HzC7q6Otu3/7T00x3wK88g5dc4d5b7ec94f9f9093c3301fcdb7803t0HzC83wBmAT/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/KBoHx3wK873t0wa8GYieMOX",
+   "playUrl": "zepeto://home/menu/world?custom=C07149A7",
    "tags": [
     "감성·포토"
    ],
@@ -1200,13 +1351,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 597,
-   "visitors": 663824,
-   "recentVisitors": 3712,
+   "visitors": 664056,
+   "visitCount": 664056,
+   "recentVisitors": 3799,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/L5VRm3wK88qsMgnsjKf9WEl/JxOmc3wK88i8e8c4dc485f4104bc9261f72ccd2e290sMgnsmqsawMj/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/R0br93wK88nsLTYqmKjmJtp/P2YIR3wK88mbfcd2aa9f454747193bf30307b8c4b3esLTYqntXYff5/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/QTTbj3wK88ssLTYr0mnFMDm/hcZ9T3wK88mc0afc1d5d595c207d1848464516d95bbsLTYr14sGrBS/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/PcVrh3wK88usLTYrBLvd25G/RUjAG3wK88h1bc35d37723de3a956804cbad43965aesLTYrCFY24sk/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/zvDmH3wK88qsLTYsdFfE69Y/AagGf3wK88j70e917ad68ecb770d735775088a736besLTYsep2BgGZ/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/LEV5r3wK88ssLTXZvdvuu3U",
+   "playUrl": "zepeto://home/menu/world?custom=828EEFAA",
    "tags": [
     "감성·포토"
    ],
@@ -1227,13 +1386,18 @@
    "like": 95,
    "likePercent": 95,
    "hate": 1115,
-   "visitors": 3160008,
-   "recentVisitors": 3679,
+   "visitors": 3160065,
+   "visitCount": 3160065,
+   "recentVisitors": 3279,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/7mffI3wK87strX8raLMIA0K/1hcW03wK88L49088162584d6bcd1c1f82ba04e7b601trX8rbzsnYpY/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/KobFd3wK87strX8rNgviApM/rRsXT3wK88Bd0db5484a9bb27d9c4e3f5ea724aec77trX8rNRJhiDf/screenshot_1/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/J4b6h3wK87rtrzS3V9zGX5e",
+   "playUrl": "zepeto://home/menu/world?custom=A578D263",
    "tags": [
     "점프·오비"
    ],
@@ -1251,13 +1415,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 187,
-   "visitors": 423817,
-   "recentVisitors": 2632,
+   "visitors": 423956,
+   "visitCount": 423956,
+   "recentVisitors": 2671,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/W6g4e3wK8aVu0N2t4sxbAug/P18KQ3wK8aU8611043fce685a309fe79b66b6d0f45bu0N2t5b46Wfv/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OuhOy3wK8aVu0N2tHxtjCQ0/tpyMP3wK8aU118962cafa899f2a30b1afdd9a684aa0u0N2tIczoCgU/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ues2l3wK8aPu0N2ujUUcE8N/QE3bs3wK8aZe1a8701bab6e8a8c966ac995d3cf5279u0N2ukEJzyJU/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZYeyB3wK8aPu0N2uV1VAXYe/23I0A3wK8aUfeba828791837179429c98375b89d19au0N2uVDwCQZs/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/o5bli3wK8aVu0N2vwDlkyYj/rwzRk3wK8aZf0c0b15eeadbee7387fe0493015ee5e3u0N2vxpk10Ws/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/X0nty3wK879tEv894B5urWk",
+   "playUrl": "zepeto://home/menu/world?custom=01A70F14",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1277,13 +1449,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 21,
-   "visitors": 59737,
-   "recentVisitors": 2148,
+   "visitors": 59747,
+   "visitCount": 59747,
+   "recentVisitors": 2134,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/FMyRC3wK88xsUz2XcnH5Ya5/ATDvA3wK8854b45c59d5328811cbf96eb70838bfe66sUz2XcYSw6cc/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/u7oRl3wK88xsUz2XRnh60Bg/VmM6j3wK87W92e312bb1b4b2071cdedb5c02a06d09esUz2XS4Cl9kl/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/l4gVv3wK88zsUz2Ytzg9kwU/KF5jX3wK87Y7b6faf72262dbcfaae8b74eec8754830sUz2YulQjyAB/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1nLkd3wK87tsUz2Z57gQiJF/AkJQy3wK87X803043d3df4beec2ca09277199b26b48sUz2Z5RgoTOO/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/CohIS3wK88zsUz2ZGIis4lI/5KoxI3wK8853dcc0a77b4daad8d6cba7d3582fd478bsUz2ZHtiaai3/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/VIgil3wK88xsUyXQNGClZNt",
+   "playUrl": "zepeto://home/menu/world?custom=AD1EF450",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1292,32 +1472,6 @@
    ],
    "publishedAt": "2022-01-20T02:20:45+09:00",
    "createdAt": "2022-01-10T13:43:25+09:00"
-  },
-  {
-   "mapId": "6Rms23Wk884VQcfgeR1lji5",
-   "mapCode": "A19D8813",
-   "mapName": "마음산책",
-   "creatorName": "온에어곰",
-   "summary": "히든, 자연, 공원, 모험",
-   "description": "지칠때 마음산책에서 잠깐 쉬었다 가자곰. 마음키우곰즈와 함께 고민과 이야기를 나눠보자곰. 멘토링 약속은 키우곰에게 dm달라곰! 세 가지 산책로 코스를 걸으며 마음힐링 해봐도 좋다곰~! 1. 나른나른 편하게 둘러볼 수 있는 호수공원 2. 바닷속 생태계가 한눈에! 아쿠아리움 3. 다이나믹한 도전을 즐길 수 있는 둥둥섬 코스 중간중간에 있는 게시판도 찾아서 질문에 답해보자곰! #마음키우곰즈 #힐링톡톡",
-   "like": 95,
-   "likePercent": 95,
-   "hate": 78,
-   "visitors": 373170,
-   "recentVisitors": 1623,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jXG23Wk886VQcgFY61jatE/6S41E3Wk87mVQcgFYf6Rmtb/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/6Rms23Wk884VQcfgeR1lji5",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "크리스마스"
-   ],
-   "publishedAt": "2026-07-30T19:12:19+09:00",
-   "createdAt": "2022-12-05T03:57:38+09:00"
   },
   {
    "mapId": "ofYNg3wK87Xt3s0OdpuKfWD",
@@ -1329,13 +1483,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 131,
-   "visitors": 220474,
-   "recentVisitors": 1572,
+   "visitors": 220590,
+   "visitCount": 220590,
+   "recentVisitors": 1626,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OUeGP3wK88kt3s0VHrbRU8g/uLlBm3wK878c3080288ca8bf55c899fb30ae8cbe5ddt3s0VIfPibIC/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/KaHXH3wK88jt3s0Wk9eTVVd/LraOx3wK87K4b914f7fc754cb67246fee81ceb48d54t3s0WkVEe4GA/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/a82ig3wK88jt3s0WW0HHaI4/JZlKD3wK8775efa3fafc9748d895c852b205ae3ec9et3s0WWFRw0n9/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/3dWlC3wK87Xt3s0XxD6PZ0Q/j7eaX3wK87L8479b84cea458f7d58b180f894f89191t3s0XyqracT7/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ineih3wK88gt3s0Y9mCwfax/VE8MU3wK87K4eabb234ea61419c470f309cdb4ec69dt3s0YaxOKivo/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/ofYNg3wK87Xt3s0OdpuKfWD",
+   "playUrl": "zepeto://home/menu/world?custom=A708D393",
    "tags": [
     "감성·포토"
    ],
@@ -1353,13 +1515,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 100,
-   "visitors": 203167,
-   "recentVisitors": 1514,
+   "visitors": 203174,
+   "visitCount": 203174,
+   "recentVisitors": 1520,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/NurP93wK87KtWgkdeIhFrwo/LiDfj3wK87Aaffdb142fb6e111dc4e13d5a5cb0cb02tWgkdfxiTJPU/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/cUl8J3wK87KtWgkdShmsKAk/jpiTL3wK87A7d4426f95cbd174e54aa9d752f940a46tWgkdTakqwZY/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/O7CUI3wK87HtWgketen7TUE/F9WY53wK87A79600b73a1278da1b0cbfda92a10e8cctWgketZGWa7J/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/JIPLE3wK87HtWgkf4qHlU5o/YCLhs3wK87Df0bc50c83317b1a734d8e69795f210c8tWgkf54lQtpr/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TPwNq3wK87KtWgkfFj5yBS5/uIODf3wK87Ad404376c03bb6b23312a6b7df286fd77tWgkfG2HMHh5/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/6xU7V3wK87KtWgj7cDlxW1e",
+   "playUrl": "zepeto://home/menu/world?custom=FE345E5E",
    "tags": [
     "감성·포토"
    ],
@@ -1379,13 +1549,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 396,
-   "visitors": 2327572,
-   "recentVisitors": 1482,
+   "visitors": 2327623,
+   "visitCount": 2327623,
+   "recentVisitors": 1472,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ok0sj3wK87rt6Ix7iE5giCu/LH1Ie3wK888881ea2d80bb26a768731f7dbbe6bfdc0t6Ix7joBnPoy/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/zIYLU3wK87pt6Ix7Vup2EEd/qgZHK3wK888acb61acc0c49aa67c0de722d7f309e22t6Ix7W6Cs62r/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/UAHCS3wK87rt6Ix8wWlbYiG/bQiJQ3wK88595e0678bef5174ca753e3da541ff94a5t6Ix8xGMdEOG/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/LIEjB3wK87st6Ix97Y3VVr1/JKVuF3wK88578035a7113585080014b436042285873t6Ix98GQOH7x/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/tixD33wK87st6Ix9JwlXOOb/TgIsI3wK8836fe11b9532c0562329d278af7376a663t6Ix9Khm3mRQ/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/AOrU63wK88dt58EqjJlNwru",
+   "playUrl": "zepeto://home/menu/world?custom=F5386901",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1405,13 +1583,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 2935,
-   "visitors": 4791542,
-   "recentVisitors": 1429,
+   "visitors": 4791582,
+   "visitCount": 4791582,
+   "recentVisitors": 1465,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kW3AS3wK892tbUtsxtXmxtG/O44mi3wK88Zb15888f44ad4ce33189daa31c9831a8atbUtsyo6O7CR/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/M85LS3wK893tbUtt9W83YzU/WAy213wK88Z98bb2143e118218ca921baf72a254659tbUttaNbc2gj/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Yx46W3wK894tbUttLdkkNfr/bwRCt3wK88Z7843356122c799eecd6cdfca03fe7bectbUttMdpGt5b/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Xr8483wK892tbUtumrFvZEk/yvCgM3wK88Z995b0f5dec186c610cbbefd749e1366etbUtun71r9wB/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/orPZz3wK895tbUtuXdRq127/JSsWV3wK88O45a62ac43a203f45a43d4fd0ef160c4ftbUtuY3nIavm/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/ecFNF3wK892tbUtnjTyYxxt",
+   "playUrl": "zepeto://home/menu/world?custom=A3103A14",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1420,6 +1606,40 @@
    ],
    "publishedAt": "2022-07-19T15:11:49+09:00",
    "createdAt": "2022-01-07T23:13:04+09:00"
+  },
+  {
+   "mapId": "6Rms23Wk884VQcfgeR1lji5",
+   "mapCode": "A19D8813",
+   "mapName": "마음산책",
+   "creatorName": "온에어곰",
+   "summary": "히든, 자연, 공원, 모험",
+   "description": "지칠때 마음산책에서 잠깐 쉬었다 가자곰. 마음키우곰즈와 함께 고민과 이야기를 나눠보자곰. 멘토링 약속은 키우곰에게 dm달라곰! 세 가지 산책로 코스를 걸으며 마음힐링 해봐도 좋다곰~! 1. 나른나른 편하게 둘러볼 수 있는 호수공원 2. 바닷속 생태계가 한눈에! 아쿠아리움 3. 다이나믹한 도전을 즐길 수 있는 둥둥섬 코스 중간중간에 있는 게시판도 찾아서 질문에 답해보자곰! #마음키우곰즈 #힐링톡톡",
+   "like": 95,
+   "likePercent": 95,
+   "hate": 78,
+   "visitors": 373171,
+   "visitCount": 373171,
+   "recentVisitors": 1395,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jXG23Wk886VQcgFY61jatE/6S41E3Wk87mVQcgFYf6Rmtb/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1q1NQ3Wk886VQcgGB46BKoD/6Rms13Wk88VVQcgGBg6RrAk/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hOwL3Wk87fVQcgGmi1pxky/1wRMw3Wk87mVQcgGnE1s642/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RvVW3Wk87fVQcgHOO1lifc/6RvSv3Wk88RVQcgHOs6RtMg/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RtLe3Wk87fVQcgHzZ1hQUM/1uHUN3Wk88VVQcgI02NSkQK/screenshot_4/w642"
+   ],
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/6Rms23Wk884VQcfgeR1lji5",
+   "playUrl": "zepeto://home/menu/world?custom=A19D8813",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "크리스마스"
+   ],
+   "publishedAt": "2026-07-30T19:12:19+09:00",
+   "createdAt": "2022-12-05T03:57:38+09:00"
   },
   {
    "mapId": "QfR6U3wK879tIjsVorowGnc",
@@ -1431,13 +1651,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 104,
-   "visitors": 130842,
-   "recentVisitors": 1114,
+   "visitors": 130915,
+   "visitCount": 130915,
+   "recentVisitors": 1164,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9I0s53wK876tIju8vyNnosj/1qrCl3wK87c104cd86a9f85d9864b8df29053f09591tIju8wiRR3dl/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ysqAU3wK876tIju98eKnx2s/58kcY3wK87c6f6d9d735fc8b4bc9e9abdd16ef4af78tIju98ThhSNw/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kr8Fp3wK876tIju9JaSYV4i/ChivS3wK87477656bf50f8ac78079983777acb7d1a8tIju9JXXhvkz/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/a2CXx3wK876tIjuakCNvsoM/xbLyR3wK87c4edfb1677b7c39b500f897c7fc9064d2tIjuald5a8r6/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/igGXj3wK876tIjuaVLuM51r/drboM3wK8745f9048dcdac8f902532da83dd70cf890tIjuaWx5oJzr/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/QfR6U3wK879tIjsVorowGnc",
+   "playUrl": "zepeto://home/menu/world?custom=6B28BE03",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1457,13 +1685,18 @@
    "like": 95,
    "likePercent": 95,
    "hate": 3,
-   "visitors": 3284,
-   "recentVisitors": 165,
+   "visitors": 3288,
+   "visitCount": 3288,
+   "recentVisitors": 158,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101676/COVER_IMAGE/d1cd00eb0b6d4776a2278b793fc74a72/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101676/SCREENSHOT/6323282401b44ca3b0fbe905ec48318b/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.iraem.world029@69280927125abecf7cdcf8af422243d4",
+   "playUrl": "zepeto://home/menu/world?new_world=com.iraem.world029",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1483,13 +1716,21 @@
    "like": 95,
    "likePercent": 95,
    "hate": 146,
-   "visitors": 204039,
+   "visitors": 204040,
+   "visitCount": 204040,
    "recentVisitors": 38,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrEN3Wk87LVc4eye56RtLe/1uFQg3Wk89CVc4eyed1wOFQ/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jYnv3Wk87IVc4ezHwR5h0k/1s88T3Wk89MVc4ezIX6RrBH/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1lhe13Wk878Vc4ezug1hQUr/1li9h3Wk89MVc4ezvA6Rxai/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrCJ3Wk878Vc4f0Xm6RvVW/6Rms23Wk89BVc4f0YK6RrCp/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/S7X9O3Wk875Vc4f1Ar1sAjZ/1wRMZ3Wk89MVc4f1BT1wOGI/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6RtK53Wk878Vc4ewAv1lgbQ",
+   "playUrl": "zepeto://home/menu/world?custom=35FC52E6",
    "tags": [
     "감성·포토"
    ],
@@ -1508,14 +1749,22 @@
    "description": "This map is about things to do after school",
    "like": 94,
    "likePercent": 94,
-   "hate": 7661,
-   "visitors": 19947232,
-   "recentVisitors": 150225,
+   "hate": 7666,
+   "visitors": 19954701,
+   "visitCount": 19954701,
+   "recentVisitors": 153279,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/LyA1M3wK88vt4iPS228bQff/jOIsZ3wK89F82934c3f8fe4ab87a1de13684c7c554bt4iPS2DFmfPb/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/kGn5w3wK88tt4iPSEdOc2nl/YazuZ3wK87Sbdfc8a74cefdc5e236f5e50700283c32t4iPSENsAmgd/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jDYRt3wK88tt4iPTfKq85YF/UepM93wK87S9f1ad642a059b8d9a329476b2012e03ft4iPTgsEOTQp/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/InaPF3wK88vt4iPTQx1BmA9/3ZPgG3wK89Fcf4b0be35258d33a11eb724268af6385t4iPTRgQviJm/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/nB40p3wK88vt4iPUr4UCmT2/vfnTB3wK89G4b463420a30975117d4b1520addb8edat4iPUrBeck89/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/PjFYT3wK88vt4iLj9H6z39V",
+   "playUrl": "zepeto://home/menu/world?custom=67AB9589",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1535,46 +1784,27 @@
    "like": 94,
    "likePercent": 94,
    "hate": 1455,
-   "visitors": 3176800,
-   "recentVisitors": 27169,
+   "visitors": 3178957,
+   "visitCount": 3178957,
+   "recentVisitors": 28755,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/VWrz53wK88xsXcXgHRif1Lr/Z8W6g3wK87t08f5c40ff95c35b081e7b6a3cfce1e7fsXcXgItmPZLn/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/AF0YZ3wK88AsXcXhknT4gHJ/tvHtY3wK87Jdb4195cf9958b0ef51591270daa69d13sXcXhkZkYgoW/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/7LvJy3wK88zsXcXhV8xi819/gBXjL3wK87K53c3092f1c7e0dea9bb8117f23595a9csXcXhVFajG3V/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/KRAfe3wK88AsXcXivGzuqcc/gfG0A3wK87K17cde5c9250078003839d321ece9a3c0sXcXiwol7gkl/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/YKC0r3wK88xsXcXj6NYNaKS/Ktx4q3wK87K0933241fe8610743ff5d849971b4fe5csXcXj7kz0Ci4/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/7zCtM3wK88AsXcL8wetIpz0",
+   "playUrl": "zepeto://home/menu/world?custom=AC701121",
    "tags": [
     "일상·롤플레이"
    ],
    "keywords": [],
    "publishedAt": "2022-02-17T17:58:28+09:00",
    "createdAt": "2022-01-27T03:02:37+09:00"
-  },
-  {
-   "mapId": "me.zepeto.occult@ee57bb32633a84e53c0f0f4e5bfad54d",
-   "mapCode": "me.zepeto.occult",
-   "mapName": "오컬트 동아리 「괴담 연구부」",
-   "creatorName": "CREATOR ZEA🌐",
-   "summary": "학교가 지워 버린 이름을 찾아라 👻",
-   "description": "밤의 학교에 떠도는 괴담, 그 끝에 지워진 이름이 있다 👻 제페토고등학교 오컬트 동아리 「괴담 연구부」의 신입 부원이 된 나. 괴담을 조사할수록, 오래전 동아리에서 사라진 한 부원의 흔적이 드러나기 시작한다. 1. 🔦 8곳의 괴담 장소를 직접 걸으며 조사 - 과학실, 음악실부터 옥상, 굳게 막힌 계단까지. 숨은 단서를 찾아 조사 노트에 모으세요. 2. 🧩 방식이 모두 다른 7가지 미니게임 - 하나를 풀 때마다 진실에 한 걸음 가까워집니다. 3. 💬 함께 조사하는 부원 3명 - 밝은 부장 하린, 꼼꼼한 기록 담당 지아, 말수 적은 촬영 담당 현우. 함께 쌓은 신뢰가 결말을 바꿔요. 4. 🗝️ 단서와 선택으로 갈리는 4가지 엔딩 - 무엇을 찾고 마지막에 무엇을 고르느냐에 따라 결말이 달라져요. 그중 하나는 숨겨진 엔딩! ✨ 지금 괴담 연구부에 입부해, 사라진 이름의 진실을 밝혀 보세요!",
-   "like": 94,
-   "likePercent": 94,
-   "hate": 13,
-   "visitors": 15339,
-   "recentVisitors": 13449,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102457/COVER_IMAGE/1e55a333f4094be2b7faf2a6980af093/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/me.zepeto.occult@ee57bb32633a84e53c0f0f4e5bfad54d",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [
-    "학교",
-    "밤"
-   ],
-   "publishedAt": "2026-12-01T18:42:44+09:00",
-   "createdAt": "2026-11-27T12:02:54+09:00"
   },
   {
    "mapId": "VAdEG3wK874sIjZKgHUCs3p",
@@ -1586,13 +1816,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 910,
-   "visitors": 1920159,
-   "recentVisitors": 13067,
+   "visitors": 1920839,
+   "visitCount": 1920839,
+   "recentVisitors": 13487,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/G6llK3wK88zsOVWapS33sHt/Zokfn3wK87V02a553947ddea73ed42ba8208dfdf786sOVWasHntCOk/thumbnailResize/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/JMMhC3wK87xsOw4HJA1eodG/2vs6F3wK87Cf89fe898d41cce6cb23bd37cf916a41csOw4HKm4lc4m/playMapThumbnail/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/C1go23wK87gsOw4ImU7eXAM/ttvja3wK87F2c5b043ae7e2948bb71522f3c112e0easOw4InJ5QOOu/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/XMGGD3wK87gsOw4IYCiWLyh/1UepC3wK87wf8f964fbb7455b2b6991769ff3fbc7b5sOw4IZlnYdZx/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/HVbDl3wK87qsOw4JACbinyw/NiVo83wK87F68b063e91701c29ce9a0928226ba2a28sOw4JBrvYcfv/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/VAdEG3wK874sIjZKgHUCs3p",
+   "playUrl": "zepeto://home/menu/world?custom=C80AA977",
    "tags": [
     "감성·포토"
    ],
@@ -1612,13 +1850,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 420,
-   "visitors": 811576,
-   "recentVisitors": 10348,
+   "visitors": 812145,
+   "visitCount": 812145,
+   "recentVisitors": 10672,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/c2RDQ3wK87Ru37r490moOQM/PsCO33wK8aU5e0ffa1ced3b215b2d4afc8134ad845bu37r49MHtQ8B/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rlQEt3wK87Ru37r4LK59hrk/wfZR83wK8aZe2523980a33f30b815a72a5fb9200fd4u37r4MqmrHgQ/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/MN4Z53wK87Ru37r5mUtJPF0/Otv8B3wK8aZbe7fd7b562091d5aa00d38733c84fbe9u37r5nsIsYF2/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/aSrRA3wK87Ru37r5Y31j0J9/lbaiT3wK8aZd5363362925f07859e56260f413b0cbeu37r5Z6S1XCP/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ZMR3l3wK87Su37r6zyB7rsE/woBTV3wK8aZ89833dc3c34216a53110edd5ccce3024u37r6Alcx5Oa/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/3H86w3wK87Ru37qVu1cBslR",
+   "playUrl": "zepeto://home/menu/world?custom=0DCC4EA5",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1636,13 +1882,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 145,
-   "visitors": 340005,
-   "recentVisitors": 5593,
+   "visitors": 340125,
+   "visitCount": 340125,
+   "recentVisitors": 5522,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/2Qm973wK88dt5nct7uHzPy2/sie2D3wK88nfa72b4653bde12f300b9e005bea3fef6t5nct8e49US8/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/8LkdV3wK88at5nctKtK1NmE/7UIIC3wK88z68a54b765f8dfb0421294777aa81411ct5nctLeyvYyf/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/BzfYr3wK88kt5nculVqysVp/1IPR63wK88z238de7d0c580b6f5d904dae79ab53191t5ncumKWMBPn/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/iWhZl3wK88dt5ncuXbUQGcm/iAoY83wK88n3652857d1e48b87ef3dd0226c25ad99at5ncuXMUBCKx/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/in3cp3wK88dt5ncvyEMMJZN/F8Cwg3wK88n69dc3ec1fd0a0a9f1755ab9842ae633ft5ncvzcFk7TT/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/X96ht3wK88dt4Mj94rDHuPH",
+   "playUrl": "zepeto://home/menu/world?custom=339C7F89",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1662,13 +1916,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 269,
-   "visitors": 1677618,
-   "recentVisitors": 5287,
+   "visitors": 1677631,
+   "visitCount": 1677631,
+   "recentVisitors": 4794,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ct6cN3wK88at4Wqnu6jY0IO/ZbXQ93wK88ne3eebaf3d434713ddb5778439565beect4WqnuQkOXMi/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/wDSXa3wK88kt4Wqo7rCw7ui/PN4zC3wK88m39ee244fa2403af606ce97797a1d0ba0t4Wqo826JKTx/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/npOHx3wK88dt4WqoIBUFWyj/VgZul3wK88zbdd33875969cffb7f5ebb35b3ade66cbt4WqoJkOYiHg/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/mV1eV3wK88gt4WqpjMooliM/SBTAJ3wK88n6ea5be376a632ce634dc7284b6753fect4WqpkzisMr4/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/DJKQg3wK88gt4WqpVfrBKKp/6uh3Q3wK88zca6a54d2bc22f1d7d005106c4809c8c2t4WqpVXDi4BX/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/ClbI73wK88dt4px7w2Yfs8Z",
+   "playUrl": "zepeto://home/menu/world?custom=D52201AE",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1677,6 +1939,39 @@
    ],
    "publishedAt": "2022-05-09T18:00:04+09:00",
    "createdAt": "2022-04-30T01:11:00+09:00"
+  },
+  {
+   "mapId": "com.teamfx.mongletown@489f0d33e1275055c85d29644b26364b",
+   "mapCode": "com.teamfx.mongletown",
+   "mapName": "먼가 많고 귀여운 몽글 마을.exe",
+   "creatorName": "Coco",
+   "summary": "잡아늘리고 쌓으며 추억을 모아 꾸미는 y2k 힐링 월드ೀ",
+   "description": "MBTI 진단을 받을 수 있는 ASMR 말랑타워, 맘대로 쭉쭉 늘리는 포즈블럭 게임, 아슬아슬 쌓는 탑, 숨겨진 비밀들, 밤에만 열리는 상점까지! 내가 꾸민 집에 친구를 초대하고 배달 음식을 시켜 먹어요. 날씨가 좋으면 피크닉도 해요! 소중한 추억들을 모아 나만의 바인더를 꾸밀 수 있어요. 놀러와요>_ㅇ",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 21,
+   "visitors": 30586,
+   "visitCount": 30586,
+   "recentVisitors": 4081,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102249/COVER_IMAGE/81d45e99abaf449abcdce9f1cff68662/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102249/SCREENSHOT/b77d480a94fd4f49a96f0cfb46a3022e/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102249/SCREENSHOT/dbd07c2fb52a45af8112a03b2abc6aa1/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102249/SCREENSHOT/8ae29fb0355a42d0ac56e7621b65918e/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.teamfx.mongletown@489f0d33e1275055c85d29644b26364b",
+   "playUrl": "zepeto://home/menu/world?new_world=com.teamfx.mongletown",
+   "tags": [
+    "점프·오비"
+   ],
+   "keywords": [
+    "밤"
+   ],
+   "publishedAt": "2026-12-07T11:01:13+09:00",
+   "createdAt": "2026-11-20T14:03:54+09:00"
   },
   {
    "mapId": "vYT1V3wK879tNh8ByYVfvxw",
@@ -1688,13 +1983,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 359,
-   "visitors": 709933,
-   "recentVisitors": 4218,
+   "visitors": 710054,
+   "visitCount": 710054,
+   "recentVisitors": 4032,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/mFYFl3wK879tPK1Fo27hhpF/gorEx3wK87cb23cdb2338c2a88b643106c5dc21ec81tPK1FoIAGiLm/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/I8oqj3wK879tPK1G0Js75JJ/VswUj3wK874d0c220a4db8d6615e28722acc4c38465tPK1G1pdgo45/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/89e313wK879tPK1GBJHRx7S/hPFyS3wK87471c9abfd75f6749c23e0031fe1ac4600tPK1GCqEx5e7/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9bjYF3wK876tPK1HcFVPxzx/bfuna3wK874fa3649427867b11222bd6c2b304bb986tPK1HdniyB6I/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/abMOu3wK879tPK1HNUrus2T/UmokB3wK874636268a455a9173c084d0febe4592030tPK1HOuLGSjk/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/vYT1V3wK879tNh8ByYVfvxw",
+   "playUrl": "zepeto://home/menu/world?custom=2BBFD326",
    "tags": [
     "점프·오비"
    ],
@@ -1714,13 +2017,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 741,
-   "visitors": 2278712,
-   "recentVisitors": 3575,
+   "visitors": 2279018,
+   "visitCount": 2279018,
+   "recentVisitors": 3822,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/vi3bj3wK89atmvAjAA9tOyx/8F9fV3wK88z740e441b1bbc1938b8ba47ed1f854f08tmvAjBu1OPK3/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/HqeSu3wK89atmvAkefeyv8q/lIlfv3wK88zcc758bf96fda20164ede927bce87ae49tmvAkf73L3Ew/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/K9W583wK89btmvAkPly969j/V2nIa3wK88z9c98ed10178b59858efde9f717994212tmvAkQfGOxNo/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/HsLoX3wK89btmvAlqruNxrC/XFfvK3wK88zf2696d824898ac8d3f987d588d364ed1tmvAlr8H53zP/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/wenlO3wK89atmvAm1s2ghBz/6EUDF3wK88ze18fad5ee2803d3a8cbfa7d5d965f9d5tmvAm2hjzDbM/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/EZpk93wK899tmvvjSICz7YQ",
+   "playUrl": "zepeto://home/menu/world?custom=4B704A27",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1740,13 +2051,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 193,
-   "visitors": 387812,
-   "recentVisitors": 2168,
+   "visitors": 387952,
+   "visitCount": 387952,
+   "recentVisitors": 2240,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/NuCct3wK87KthpEg2xZFZmF/kcVFV3wK87C6ee8bd319a83d0f7070c0af06cd1249athpEg3iVDw8J/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/xXa4Y3wK87MthpEgFg7iEj0/pitMz3wK87C6c95803e0a1380c0e6c3b20adf1afc29thpEgG3davNi/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/13Ts83wK87MthpEhgpUcWib/T3RoR3wK87C9daa1e54ff320908dff87ff3da1219eethpEhhbArrhO/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/s3U3v3wK87MthpEhRGBCDuU/WAhyZ3wK87Eb00d73e3a1e24d746df57ba8d727d1f3thpEhSuzqyBg/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/njEdo3wK87KthpEisMEiGy9/LurHq3wK87C47fcbba3cd361c2b11371dd0500ab2f0thpEitNgFPEm/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/LllBS3wK87NthpDuJBHYzUY",
+   "playUrl": "zepeto://home/menu/world?custom=A31ECC01",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1755,6 +2074,41 @@
    ],
    "publishedAt": "2022-09-16T19:13:45+09:00",
    "createdAt": "2022-09-07T22:16:48+09:00"
+  },
+  {
+   "mapId": "xdYDj3wK87duzFChqHgFcff",
+   "mapCode": "881748D0",
+   "mapName": "M.I.X modern house",
+   "creatorName": "xyloukie",
+   "summary": "방, 집, 밤, 파티",
+   "description": "welcome to MD modern house! i hope you guys enjoy playing on this map if you like this map , please press the like button thank you and have fun!",
+   "like": 94,
+   "likePercent": 94,
+   "hate": 75,
+   "visitors": 252721,
+   "visitCount": 252721,
+   "recentVisitors": 1947,
+   "isNew": false,
+   "isRecent": false,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Arg9k3wK87cuzFJoArIEdFo/rTIhe3wK87F1c623f55d74a862baeb4711ea38c4d02uzFJoB5jhJI2/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rMU9M3wK87cuzFJpcES7Sef/EeHuT3wK87h421b688afa7e206ffae1490a6128a289uzFJpdiO3xCH/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/UZDdS3wK87duzFJpNA7Ba08/V8t8X3wK87Fcdcdf39dc6ce02405ceccb57525df250uzFJpOhEzSHi/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/4vQNw3wK87cuzFJqojnZq8R/IYAIa3wK87hc4a2d064c3e3c8458ca119b7cc1e7eacuzFJqoWB1x7A/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/REofv3wK87duzFJqZ6NpGL8/w3V6g3wK87h060cdeb7620a167f95785360de8bbb87uzFJqZIKHV6M/screenshot_4/w642"
+   ],
+   "sourceSection": "popular_custom",
+   "url": "https://web.zepeto.me/ko/detail/xdYDj3wK87duzFChqHgFcff",
+   "playUrl": "zepeto://home/menu/world?custom=881748D0",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "파티",
+    "밤"
+   ],
+   "publishedAt": "2025-01-15T19:45:50+09:00",
+   "createdAt": "2023-03-17T20:33:23+09:00"
   },
   {
    "mapId": "fqX0E3wK876tTyef5LSvv62",
@@ -1766,13 +2120,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 69,
-   "visitors": 69954,
+   "visitors": 70038,
+   "visitCount": 70038,
    "recentVisitors": 1831,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jF0io3wK876tTyeoJH4PQp8/6MdsH3wK8748a0c88df63cd883fe94d6c0db1e54ab4tTyeoKh3LsSX/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/7A32r3wK879tTyeplLsZ6MP/usta23wK874d813c336d952ecc0bad3b7d3870795d1tTyepmnI7H2b/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/SCTvn3wK876tTyepWzoybBs/4rJP13wK87cab55d0209a7e5299117e3e45663f1fdbtTyepXeJcXyn/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/OhtlQ3wK876tTyeqxWbqwVL/JKBl93wK874478b0b7814ce7a93cac03fdcc182b8e3tTyeqyKeeb8t/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TrfDq3wK876tTyer90yiKt3/EptjW3wK87c3a1a0fa1ff12b691b0f65ac281323067tTyer9G9QWBV/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/fqX0E3wK876tTyef5LSvv62",
+   "playUrl": "zepeto://home/menu/world?custom=B1917E93",
    "tags": [
     "점프·오비"
    ],
@@ -1792,13 +2154,21 @@
    "like": 94,
    "likePercent": 94,
    "hate": 89,
-   "visitors": 63245,
-   "recentVisitors": 61,
+   "visitors": 63246,
+   "visitCount": 63246,
+   "recentVisitors": 59,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1Yqds3Wk876Vc4f8DdTAcvg/1Yp5F3Wk89NVc4f8EA6Rmud/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1lhdO3Wk87LVc4f8rY6Rzl7/6RvSv3Wk89CVc4f8s66Rznj/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rxdp3Wk875Vc4f9UD1sAjh/1q0LK3Wk89MVc4f9Ui1hPxo/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1wOlq3Wk87IVc4fA7Z6S40i/1hS3U3Wk89CVc4fA8A6RrDL/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1pyH93Wk87IVc4fAk26RxcI/1s9BZ3Wk89NVc4fAkZ1novc/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1ljCP3Wk875Vc4f58A6Rms2",
+   "playUrl": "zepeto://home/menu/world?custom=A774E76D",
    "tags": [
     "감성·포토"
    ],
@@ -1820,12 +2190,20 @@
    "likePercent": 94,
    "hate": 60,
    "visitors": 46467,
+   "visitCount": 46467,
    "recentVisitors": 18,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1ligU3Wk876Vc4fIUV1YtDz/1nsYh3Wk89BVc4fIV51ligF/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hOvy3Wk87LVc4fJ9E6RrCJ/6Rmvf3Wk89CVc4fJ9o1noPS/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp3z3Wk87LVc4fJmY1uFQp/6RxeM3Wk89MVc4fJn86Rp3z/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TA0BY3Wk876Vc4fKPO1hPyg/1wPHt3Wk89NVc4fKPy1wNkN/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TgvP23Wk87IVc4fL1t1uGTA/6RmwC3Wk89MVc4fL2Q1yWa7/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6RtL83Wk878Vc4fEgZ1q0La",
+   "playUrl": "zepeto://home/menu/world?custom=BFB31373",
    "tags": [
     "감성·포토"
    ],
@@ -1838,30 +2216,6 @@
    "createdAt": "2021-07-12T15:08:20+09:00"
   },
   {
-   "mapId": "com.potato.sabotage@eea962c04628087591881793017d6fa4",
-   "mapCode": "com.potato.sabotage",
-   "mapName": "Among Us",
-   "creatorName": "감자도링스",
-   "summary": "우리 중 숨은 임포스터를 찾아라!",
-   "description": "[Among Us] 우리 중에 임포스터가 있다! 🚀 크루원은 미션을 끝내고 임포스터를 찾아내세요. 임포스터는 정체를 숨기고 사보타주로 크루원을 혼란에 빠뜨리세요. 🆕 새 업데이트 - 새 맵 '마법사의 집' 오픈! 마법 미니게임 미션을 풀고 마력 폭풍 같은 새 사보타주를 막아 보세요. - 자동 번역! 다른 나라 친구의 채팅이 내 언어로 번역돼요. 이제 전 세계 친구와 함께 추리하세요! - 새 마법 보급 상자에서 마법 모자, 가고일 모양과 새 이름표, 투표 카드를 얻어 보세요. 1. 🛸 우주선, 저택, 마법사의 집 - 세 맵에서 미니게임 미션을 해결하고 정전, 문 잠금 같은 사보타주를 막아 보세요. 임포스터는 몰래 숨어다닐 수도 있어요! 2. 🎨 내 얼굴로 꾸미는 크루 - 내 캐릭터의 얼굴이 크루에 그대로! 코인을 모아 보급 상자를 열고 모양, 색, 이름표, 투표 카드로 나만의 크루를 꾸며 보세요. 3. 🗳️ 회의와 투표로 범인 찾기 - 쓰러진 크루원을 신고하면 회의가 열려요. 빠른 채팅과 보이스챗으로 이야기하고 수상한 사람에게 투표하세요. 4. ⛲ 최대 32명 광장 - 게임에 지치면 최대 32명이 접속 가능한 광장에서 친구들과 쉬다 가세요! ✨ 지금 우주선에 올라 누가 임포스터인지 밝혀내세요!",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 201,
-   "visitors": 645937,
-   "recentVisitors": 74102,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101776/COVER_IMAGE/fafcae0e180342879b0f38b83c371c33/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/com.potato.sabotage@eea962c04628087591881793017d6fa4",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [],
-   "publishedAt": "2026-12-05T15:41:47+09:00",
-   "createdAt": "2026-11-03T16:11:16+09:00"
-  },
-  {
    "mapId": "3WN3R3wK879tSnUkuOrmn89",
    "mapCode": "DF10034D",
    "mapName": "STARBOY night appt.",
@@ -1870,14 +2224,21 @@
    "description": "i creat a map with of my friend ACE vibe. its a moderne appt in city",
    "like": 93,
    "likePercent": 93,
-   "hate": 3995,
-   "visitors": 18079034,
-   "recentVisitors": 71446,
+   "hate": 3996,
+   "visitors": 18084284,
+   "visitCount": 18084284,
+   "recentVisitors": 74476,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/f1ZlT3wK876tT3xWGk4PpQM/boCQA3wK87c3b9aa339541ee26b82351575da81d2a5tT3xWH3Cfjnx/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/7jAzI3wK879tT3xXj57dyXy/lNlWR3wK87c486015058d522926fda627dd48ff5bd4tT3xXjENb14e/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/5vKDh3wK879tT3xXTxZuDgZ/uMUjy3wK87c123a21c2392d235dd4ce920da4bf5cf1tT3xXU75lSLB/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/M3wCw3wK879tT3xYuN7e69r/G96D43wK874a826337c7dff7395322dbd86a28e7839tT3xYvlqmpzY/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/3WN3R3wK879tSnUkuOrmn89",
+   "playUrl": "zepeto://home/menu/world?custom=DF10034D",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1888,6 +2249,37 @@
    "createdAt": "2023-10-11T22:34:38+09:00"
   },
   {
+   "mapId": "com.potato.sabotage@eea962c04628087591881793017d6fa4",
+   "mapCode": "com.potato.sabotage",
+   "mapName": "Among Us",
+   "creatorName": "감자도링스",
+   "summary": "우리 중 숨은 임포스터를 찾아라!",
+   "description": "[Among Us] 우리 중에 임포스터가 있다! 🚀 크루원은 미션을 끝내고 임포스터를 찾아내세요. 임포스터는 정체를 숨기고 사보타주로 크루원을 혼란에 빠뜨리세요. 🆕 새 업데이트 - 새 맵 '마법사의 집' 오픈! 마법 미니게임 미션을 풀고 마력 폭풍 같은 새 사보타주를 막아 보세요. - 자동 번역! 다른 나라 친구의 채팅이 내 언어로 번역돼요. 이제 전 세계 친구와 함께 추리하세요! - 새 마법 보급 상자에서 마법 모자, 가고일 모양과 새 이름표, 투표 카드를 얻어 보세요. 1. 🛸 우주선, 저택, 마법사의 집 - 세 맵에서 미니게임 미션을 해결하고 정전, 문 잠금 같은 사보타주를 막아 보세요. 임포스터는 몰래 숨어다닐 수도 있어요! 2. 🎨 내 얼굴로 꾸미는 크루 - 내 캐릭터의 얼굴이 크루에 그대로! 코인을 모아 보급 상자를 열고 모양, 색, 이름표, 투표 카드로 나만의 크루를 꾸며 보세요. 3. 🗳️ 회의와 투표로 범인 찾기 - 쓰러진 크루원을 신고하면 회의가 열려요. 빠른 채팅과 보이스챗으로 이야기하고 수상한 사람에게 투표하세요. 4. ⛲ 최대 32명 광장 - 게임에 지치면 최대 32명이 접속 가능한 광장에서 친구들과 쉬다 가세요! ✨ 지금 우주선에 올라 누가 임포스터인지 밝혀내세요!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 201,
+   "visitors": 648694,
+   "visitCount": 648694,
+   "recentVisitors": 72760,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101776/COVER_IMAGE/fafcae0e180342879b0f38b83c371c33/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101776/SCREENSHOT/84d6b33413d945eab80a4876381058fc/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101776/SCREENSHOT/178c61f8473945e7ab0b992bf3738fad/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101776/SCREENSHOT/0dc6380951c340b9ac044616c8ee8010/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.potato.sabotage@eea962c04628087591881793017d6fa4",
+   "playUrl": "zepeto://home/menu/world?new_world=com.potato.sabotage",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-05T15:41:47+09:00",
+   "createdAt": "2026-11-03T16:11:16+09:00"
+  },
+  {
    "mapId": "com.uniplaystudio.zww@541a2f6712421e816323116d7f2a633f",
    "mapCode": "com.uniplaystudio.zww",
    "mapName": "ZWW: 제페토 월드 레슬링 로얄 배틀",
@@ -1896,14 +2288,21 @@
    "description": "ZWW(Zepeto World Wrestling) 로얄 배틀에 오신 걸 환영합니다! 6명이 한 링에 올라 마지막까지 살아남는 단 한 명만이 ZWW 챔피언 벨트를 차지합니다. ▶ 화려한 레슬링 기술 보스턴 크랩, 스쿱 슬램, DDT, 사이드 슬램 등 다양한 기술로 상대를 제압하세요. ▶ 장외 = 즉시 탈락 링 밖으로 떨어지면 심판이 바로 탈락을 선언합니다. 로프 근처를 조심하세요! ▶ 개성 넘치는 파이터 의사, 간호사, 소방관, 야구선수, 판교 개발자, 저승사자까지! 독특한 파이터들과 맞붙어 보세요. ▶ 나만의 파이터 마음에 드는 캐릭터를 골라 링에 올라 보세요. 지금 바로 링에 올라 ZWW 챔피언 벨트를 차지하세요!",
    "like": 93,
    "likePercent": 93,
-   "hate": 36,
-   "visitors": 110255,
-   "recentVisitors": 54874,
+   "hate": 37,
+   "visitors": 112038,
+   "visitCount": 112038,
+   "recentVisitors": 54550,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102052/COVER_IMAGE/67decdb1ffb34b67b79a9803a1f3db70/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102052/SCREENSHOT/460ef2f5b9824897b687e73d9191a104/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102052/SCREENSHOT/714f540e7ab74f1ba5b11e99293667c6/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102052/SCREENSHOT/7f1701eae2c149a4a7874deb1fc73919/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.zww@541a2f6712421e816323116d7f2a633f",
+   "playUrl": "zepeto://home/menu/world?new_world=com.uniplaystudio.zww",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1920,14 +2319,22 @@
    "description": "Welcome to My Private Resort!",
    "like": 93,
    "likePercent": 93,
-   "hate": 1071,
-   "visitors": 2517784,
-   "recentVisitors": 41359,
+   "hate": 1074,
+   "visitors": 2520161,
+   "visitCount": 2520161,
+   "recentVisitors": 42257,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1tR3Wk87fVQmAs9k1s9hj/1nsY43Wk87kVQmAsAI1uGSP/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1YsCW3Wk886VQmAsoN6RvV0/6S1rs3Wk88RVQmAsot1sAjK/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1uJ3l3Wk87fVQmAtQW1lgav/6RtKc3Wk87kVQmAtQz1ljC2/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RvW23Wk87fVQmAu2m1s8fG/6RmwC3Wk88RVQmAu3D6Rmu7/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1wPoo3Wk87rVQmAuew1uGyK/1s7cv3Wk88RVQmAufP6RtIY/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/mITlK3wK87ttCPaneqAFLkb",
+   "playUrl": "zepeto://home/menu/world?custom=B957310A",
    "tags": [
     "감성·포토"
    ],
@@ -1947,14 +2354,22 @@
    "description": "맵 공개 1주년을 맞이하여, 한 달여의 대공사를 마치고 ‘호텔 벨라’로 새롭게 문을 엽니다. 호텔 벨라로 놀러 오세요. 놀고, 먹고, 쉬면서 재충전하세요~ Celebrating the first anniversary of the map's release, it will open anew as Hotel Bella after a month of major construction. Come visit Hotel Bella. Play, eat, rest and recharge.",
    "like": 93,
    "likePercent": 93,
-   "hate": 2285,
-   "visitors": 4743436,
-   "recentVisitors": 30025,
+   "hate": 2287,
+   "visitors": 4745043,
+   "visitCount": 4745043,
+   "recentVisitors": 31000,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/i2xY13wK87htwmdS0i4tKwP/CjHjz3wK89400720f2e95529e218e4199fe17b8d91ftwmdS13y0llj/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/I9yFz3wK87gtwmdSC3i5KbP/OxQF83wK894c83b824192ef9eef3a245ad615a780c5twmdSCKW510J/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/d0BRH3wK87gtwmdTd4lB1or/gs6VK3wK8aD4ff3e9262b88335323885a11f00a05f2twmdTdFVvt5u/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/F1ne13wK87gtwmdTNupGfw7/1W1nq3wK894fcb7d974f4581d4b533befd5734e9ac0twmdTObL5Q6Q/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/LcQCu3wK879twmdUnRYYxkU/pdeLx3wK8947be8e6c1fdf04f6bea9408f8485a5c55twmdUovSXfH5/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/5rwqZ3wK87gtw6dSt2c6tL5",
+   "playUrl": "zepeto://home/menu/world?custom=48C4DFAE",
    "tags": [
     "감성·포토"
    ],
@@ -1973,14 +2388,22 @@
    "description": "- Open-concept living room and kitchen - Formal dining room - Breakfast nook - 5 Bedrooms en suite - Nursery - Home Office - Laundry room - Pantry - Prayer/Meditation room - Private pool and garden Thank you for visiting ^^ You're welcomed to roleplay at this house!",
    "like": 93,
    "likePercent": 93,
-   "hate": 1068,
-   "visitors": 3510570,
-   "recentVisitors": 25221,
+   "hate": 1069,
+   "visitors": 3510907,
+   "visitCount": 3510907,
+   "recentVisitors": 25075,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/XZsWB3wK89GsTrA6Eq6c5RD/C5JYg3wK89Ccaa4b783c6e3ff105a20bce03175ddafsTrA6F3hAuJJ/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/jUSsE3wK89IsTrA7gVBhQEV/l67t13wK89E05fb37596f8d14ab1f5e8670c5f3f9a4sTrA7hIXXDRZ/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/EkmaL3wK89RsTrA7RWqtmjT/fta9q3wK89C50354fa9d5fc519ae3329aeeaaf685fcsTrA7SySCvi6/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/ue7Zw3wK89RsTrA8sGGa5lY/f1j2o3wK89jf768cec3d2c286728b581063df27f199sTrA8thXy7Eu/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/7U5tz3wK89SsTrA93tr5lNv/LJn8b3wK89j22ff28609d6847e94751abbfa6787a14sTrA9446Hg6q/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/VREDR3wK89IsTrvh7SO6Kk1",
+   "playUrl": "zepeto://home/menu/world?custom=4DEF18AB",
    "tags": [
     "일상·롤플레이"
    ],
@@ -1999,14 +2422,22 @@
    "description": "薄ピンクと白のアスレチックです セーブポイントあります pink,white obby. 핑크×흰색 jump map",
    "like": 93,
    "likePercent": 93,
-   "hate": 682,
-   "visitors": 1238995,
-   "recentVisitors": 17771,
+   "hate": 683,
+   "visitors": 1239739,
+   "visitCount": 1239739,
+   "recentVisitors": 17472,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/MWasc3wK876tS6M4YTA3ko3/2Defx3wK87c3ba272d1d149e425afbcd704e9c8b50etS6M4ZAPd0Rp/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/GfHbS3wK876tS6M5C9Ee12M/xiHp43wK874e2d768dc395d4f346e8b2df360518450tS6M5CPTyIpO/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/LRq0i3wK876tS6M6drWNgjZ/hvcKg3wK874d4e49ccd7b16da7e134ba77f2eba5034tS6M6ec4fa3t/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/Ra4le3wK879tS6M6Oy5nJh2/8m6rY3wK87c8f4fb2cc0e4db8c390b0f542bb5964b6tS6M6PcwCN5g/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/UbTYj3wK879tS6M7pd8Alhx/U4a0a3wK87c61d9029afc46746964debe674c6e2555tS6M7pNLzlRh/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/RXEPP3wK879tS6G5z8O9X3Q",
+   "playUrl": "zepeto://home/menu/world?custom=E99A37B7",
    "tags": [
     "점프·오비"
    ],
@@ -2015,6 +2446,40 @@
    ],
    "publishedAt": "2023-10-12T06:28:21+09:00",
    "createdAt": "2023-07-29T10:26:37+09:00"
+  },
+  {
+   "mapId": "me.zepeto.occult@ee57bb32633a84e53c0f0f4e5bfad54d",
+   "mapCode": "me.zepeto.occult",
+   "mapName": "오컬트 동아리 「괴담 연구부」",
+   "creatorName": "CREATOR ZEA🌐",
+   "summary": "학교가 지워 버린 이름을 찾아라 👻",
+   "description": "밤의 학교에 떠도는 괴담, 그 끝에 지워진 이름이 있다 👻 제페토고등학교 오컬트 동아리 「괴담 연구부」의 신입 부원이 된 나. 괴담을 조사할수록, 오래전 동아리에서 사라진 한 부원의 흔적이 드러나기 시작한다. 1. 🔦 8곳의 괴담 장소를 직접 걸으며 조사 - 과학실, 음악실부터 옥상, 굳게 막힌 계단까지. 숨은 단서를 찾아 조사 노트에 모으세요. 2. 🧩 방식이 모두 다른 7가지 미니게임 - 하나를 풀 때마다 진실에 한 걸음 가까워집니다. 3. 💬 함께 조사하는 부원 3명 - 밝은 부장 하린, 꼼꼼한 기록 담당 지아, 말수 적은 촬영 담당 현우. 함께 쌓은 신뢰가 결말을 바꿔요. 4. 🗝️ 단서와 선택으로 갈리는 4가지 엔딩 - 무엇을 찾고 마지막에 무엇을 고르느냐에 따라 결말이 달라져요. 그중 하나는 숨겨진 엔딩! ✨ 지금 괴담 연구부에 입부해, 사라진 이름의 진실을 밝혀 보세요!",
+   "like": 93,
+   "likePercent": 93,
+   "hate": 15,
+   "visitors": 15734,
+   "visitCount": 15734,
+   "recentVisitors": 13004,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102457/COVER_IMAGE/1e55a333f4094be2b7faf2a6980af093/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102457/SCREENSHOT/3f8ac4e468384160b75981c01346802c/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102457/SCREENSHOT/0dabb6b925cc40ce953500c7681a2d70/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102457/SCREENSHOT/9f350579183c4fc280f5122a7cbda3ae/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/me.zepeto.occult@ee57bb32633a84e53c0f0f4e5bfad54d",
+   "playUrl": "zepeto://home/menu/world?new_world=me.zepeto.occult",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [
+    "학교",
+    "밤"
+   ],
+   "publishedAt": "2026-12-01T18:42:44+09:00",
+   "createdAt": "2026-11-27T12:02:54+09:00"
   },
   {
    "mapId": "jl7Nl3wK87KtWwqCZcQKP31",
@@ -2026,13 +2491,21 @@
    "like": 93,
    "likePercent": 93,
    "hate": 452,
-   "visitors": 805048,
-   "recentVisitors": 11484,
+   "visitors": 805674,
+   "visitCount": 805674,
+   "recentVisitors": 11658,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/PUw4J3wK87KtWwZr6MVowyW/7uUAx3wK87D487d855fe7c4647a528462772be0ad49tWwZr7xHMsz8/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/vS09N3wK87HtWwZrJxlCXkU/YCIFk3wK87A2750fbd31150194d9d437e4a2fb36db7tWwZrKirsGbu/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/lA8ZZ3wK87KtWwZsl6PPLih/d1hMi3wK87D09c7f635bb8d690bd58575fd1fb19c40tWwZslJDAUjI/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/CO6Ni3wK87HtWwZsVVuCjvF/bsta63wK87Acf552c843726ef76f22049a69403da7ctWwZsWCMSTgS/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/qmv7v3wK87HtWwZtxigGgXQ/2IuEN3wK87A9879197c4677e0018bfa786efe5c9d27tWwZty3R0atr/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/jl7Nl3wK87KtWwqCZcQKP31",
+   "playUrl": "zepeto://home/menu/world?custom=3DC2277F",
    "tags": [
     "일상·롤플레이"
    ],
@@ -2041,85 +2514,6 @@
    ],
    "publishedAt": "2023-11-27T13:06:54+09:00",
    "createdAt": "2023-10-18T16:49:44+09:00"
-  },
-  {
-   "mapId": "jwKpO3wK87KtYXbwwz6DZug",
-   "mapCode": "9D6C1687",
-   "mapName": "Timmy's Pink House",
-   "creatorName": "✘ ~ Aydiaz ωт",
-   "summary": "스타일, 어린이날, 한국, 벚꽃",
-   "description": "Hello everyone, this is a house with a pink concept, I hope you will be happy <3",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 145,
-   "visitors": 98645,
-   "recentVisitors": 5030,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/o5exs3wK87HtYXcjlv6ESeb/1xTyG3wK87A75e9492bc731b9428958e0016ee3f1d4tYXcjmafiipj/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/jwKpO3wK87KtYXbwwz6DZug",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "한옥",
-    "꽃"
-   ],
-   "publishedAt": "2023-12-23T12:51:21+09:00",
-   "createdAt": "2023-06-29T20:23:16+09:00"
-  },
-  {
-   "mapId": "GOev43wK886v09h5qBUeE1e",
-   "mapCode": "912B82E1",
-   "mapName": "[BIG UPDATE] Gunung Indohmie",
-   "creatorName": "ɪɴᴅᴏᴍɪᴇ👑",
-   "summary": "점프, 탈출, 모임, 판타지",
-   "description": "Halo, ayo mendaki ke gunung Indohmie! BIG UPDATE : - Perjalanan menuju puncak diperpanjang - Update Foto terbaik - Perubahan Warna Jembatan Ayo bermain dan jangan lupa ajak teman-temanmu kesini!!",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 191,
-   "visitors": 406343,
-   "recentVisitors": 3631,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/PuZnw3wK87Xv09i1L7gKXu7/XVUAQ3wK88ab1d4831b79243a3b6a18164b3f8c4148v09i1LPNf0ck/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/GOev43wK886v09h5qBUeE1e",
-   "tags": [
-    "공포·미스터리"
-   ],
-   "keywords": [
-    "탈출"
-   ],
-   "publishedAt": "2025-10-22T14:09:22+09:00",
-   "createdAt": "2025-09-30T17:42:45+09:00"
-  },
-  {
-   "mapId": "I5oJi3wK87utsksR7kfR0a2",
-   "mapCode": "C9C7FFA4",
-   "mapName": "LOVE ROOM",
-   "creatorName": "☪TURKᴹᴱᴺ",
-   "summary": "한국, 새해, 방, 사랑",
-   "description": "welcome",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 682,
-   "visitors": 1728390,
-   "recentVisitors": 3567,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/S5UAf3wK8aDtC3K2JkRp3WY/NKhyE3wK8aN5d5c28a0a402c119c5d21baaa3448d81tC3K2KdiybAN/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/I5oJi3wK87utsksR7kfR0a2",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [
-    "한옥"
-   ],
-   "publishedAt": "2023-04-24T20:51:38+09:00",
-   "createdAt": "2023-01-04T20:40:03+09:00"
   },
   {
    "mapId": "Wk1yX3wK87Su7zwNTB5i5mc",
@@ -2131,13 +2525,20 @@
    "like": 93,
    "likePercent": 93,
    "hate": 211,
-   "visitors": 667234,
-   "recentVisitors": 2372,
+   "visitors": 667362,
+   "visitCount": 667362,
+   "recentVisitors": 2404,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/66lqC3wK87Ru7KGqLftB6ll/Un3uI3wK8aU4e5120ad0971dd504419839027298c9eu7KGqMBRXGtD/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TvI743wK87Ru7KGro13zriS/gBzYe3wK8aZ51de907137746158bc56b9f15dd16ee5u7KGroOf4Bcl/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/gB3LB3wK87Ru7KGrZ31nFVp/e6aZQ3wK8aZf34ebb2b4b22b1614f5bd25b0d08c51du7KGrZLUxO4j/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/87ENF3wK87Su7KGszI6ab5G/nSfOE3wK8aZ5b73bba659ea7e7be3a19723bd102d1au7KGsApLQ2QJ/screenshot_3/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/Wk1yX3wK87Su7zwNTB5i5mc",
+   "playUrl": "zepeto://home/menu/world?custom=3442E491",
    "tags": [
     "감성·포토"
    ],
@@ -2157,13 +2558,21 @@
    "like": 93,
    "likePercent": 93,
    "hate": 1272,
-   "visitors": 1348274,
-   "recentVisitors": 1925,
+   "visitors": 1348404,
+   "visitCount": 1348404,
+   "recentVisitors": 1958,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/FmpdM3wK88dtBtKfVtuxhsw/tEJ8g3wK8883fb1de36034f920a61a694704b7c69aftBtKfWfIr4l0/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/9Bl7e3wK88dtBtKgySwENXT/y3GbX3wK8882c0f89dcaf865d65dce2d35110d7b9c9tBtKgzwRaGtj/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/yVgLX3wK889tBtKh9Uo1CJJ/FLtCq3wK888664ec30a9852cb04d97b11ddc9b44d69tBtKhaHvgpTi/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/3Vjqn3wK889tBtKhLpqnDQG/pB8A13wK8884e8f84fd6bf23f59a258436da254db00tBtKhM2YpYcP/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/uuVhq3wK889tBtKimG80TUj/pRTWh3wK887c75738d923c978cd8cc1af43f059e08etBtKinqBTQO9/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/F0GIM3wK889tBtJxkdcfyA1",
+   "playUrl": "zepeto://home/menu/world?custom=11440EEB",
    "tags": [
     "점프·오비"
    ],
@@ -2172,56 +2581,6 @@
    ],
    "publishedAt": "2023-04-17T17:57:36+09:00",
    "createdAt": "2022-08-10T00:11:04+09:00"
-  },
-  {
-   "mapId": "6Rmv83Wk88dVXR296t1YsC1",
-   "mapCode": "D0A40197",
-   "mapName": "BIKINI BOTTOM",
-   "creatorName": "N G",
-   "summary": "만우절, 바다, 놀이, 여름",
-   "description": "Hi ! welcome thanks for visit :> (star & sponge) Created 2023",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 228,
-   "visitors": 237629,
-   "recentVisitors": 1705,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1s7783Wk87ZVXR2HvR6S1tx/6Rzl83Wk875VXR2Hvy6S1rs/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/6Rmv83Wk88dVXR296t1YsC1",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "바다"
-   ],
-   "publishedAt": "2026-10-14T18:47:40+09:00",
-   "createdAt": "2024-03-30T18:16:40+09:00"
-  },
-  {
-   "mapId": "6j4Z53wK88xt9Sb2SJVOYLk",
-   "mapCode": "A3A2EBC6",
-   "mapName": "Kidz Playground",
-   "creatorName": "Hildur",
-   "summary": "어린이날, 놀이, 일상, 공원",
-   "description": "Ah it's a perfect day... a perfect day to go to the playground! Come on let's go and play in the playground together! It's located in a nice park. It's so colourful! Hey let's see who can make the best sandcastle! Enjoy! // Hildur",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 33,
-   "visitors": 38891,
-   "recentVisitors": 1467,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/odWKl3wK892tbBE8O6Ly0Vn/heCoZ3wK88O4a9bb3993e78220bcc7e69aa690dc935tbBE8PwREEVm/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/6j4Z53wK88xt9Sb2SJVOYLk",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [],
-   "publishedAt": "2022-07-18T13:32:22+09:00",
-   "createdAt": "2022-06-26T23:09:42+09:00"
   },
   {
    "mapId": "VZ6YN3wK873t38WdkcQCkfS",
@@ -2233,13 +2592,21 @@
    "like": 93,
    "likePercent": 93,
    "hate": 2792,
-   "visitors": 4055054,
-   "recentVisitors": 1392,
+   "visitors": 4055080,
+   "visitCount": 4055080,
+   "recentVisitors": 1285,
    "isNew": false,
    "isRecent": false,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/rRLmQ3wK88kt5PmJ1MJ00sW/T21KR3wK88ndc955d49390fd01b4182f6d60bafe4det5PmJ2kRmdli/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/VHAaa3wK88kt5PmJFa8Lrcm/AHPMd3wK87h26597d9beb8587e58908c791a3677e2dt5PmJFLGR6YF/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/a24Oq3wK88dt5PmKg6rgC1n/9quFT3wK88m202d8a78cc6944b1f579077f540f1d5bt5PmKgPGoyTE/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/2mmgN3wK88kt5PmKRtuCn4Y/4refP3wK87hdd2064d333626e0fa823aad2b86a5231t5PmKSf4hnED/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/TaJSL3wK88gt5PmLt5EXXcC/9tQ2t3wK88ma845a2c1f148fa5ba3d1a93444c751cdt5PmLtQ6pEmP/screenshot_4/w642"
+   ],
    "sourceSection": "popular_custom",
    "url": "https://web.zepeto.me/ko/detail/VZ6YN3wK873t38WdkcQCkfS",
+   "playUrl": "zepeto://home/menu/world?custom=FA227790",
    "tags": [
     "점프·오비"
    ],
@@ -2248,32 +2615,6 @@
    ],
    "publishedAt": "2022-05-17T10:25:49+09:00",
    "createdAt": "2022-04-16T14:35:12+09:00"
-  },
-  {
-   "mapId": "6RvRt3Wk876VSHdqj51wNjN",
-   "mapCode": "B4035909",
-   "mapName": "Black Forest",
-   "creatorName": "m_.hyeon",
-   "summary": "포토스팟, 모임, 사랑, 아지트",
-   "description": "The Black Forest - Secret hideout with a great view of the peaceful forest, perfect for private hangouts",
-   "like": 93,
-   "likePercent": 93,
-   "hate": 387,
-   "visitors": 1383107,
-   "recentVisitors": 1002,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RxcH3Wk871VSHesE61YpbA/1hRWK3Wk87kVSHesEe6RmvA/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/6RvRt3Wk876VSHdqj51wNjN",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "포토존"
-   ],
-   "publishedAt": "2026-08-17T19:45:58+09:00",
-   "createdAt": "2022-04-02T21:50:00+09:00"
   },
   {
    "mapId": "com.b4bu.winter@addac88b6ae42b5fcfc6899b11a7fb1f",
@@ -2285,13 +2626,20 @@
    "like": 93,
    "likePercent": 93,
    "hate": 2,
-   "visitors": 431,
-   "recentVisitors": 430,
+   "visitors": 483,
+   "visitCount": 483,
+   "recentVisitors": 482,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102109/COVER_IMAGE/8fcf2592accf422fb860c3cf1c2204f6/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102109/SCREENSHOT/14910420a4b24b4b8d23d990d251f7ed/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102109/SCREENSHOT/dc5e4e847f8f4ff79dae77c4f0adafe3/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102109/SCREENSHOT/d5c9425b95a3451589fd517ee6bd43e6/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.b4bu.winter@addac88b6ae42b5fcfc6899b11a7fb1f",
+   "playUrl": "zepeto://home/menu/world?new_world=com.b4bu.winter",
    "tags": [
     "감성·포토"
    ],
@@ -2312,13 +2660,20 @@
    "like": 93,
    "likePercent": 93,
    "hate": 1,
-   "visitors": 399,
-   "recentVisitors": 399,
+   "visitors": 411,
+   "visitCount": 411,
+   "recentVisitors": 409,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102408/COVER_IMAGE/a878df7b81784a7b9270bf3b5e5976da/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102408/SCREENSHOT/6304f07945b54d89a4e6f42925d51843/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102408/SCREENSHOT/e02592c46b644843acbca4b3a3889474/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102408/SCREENSHOT/39c677433af347edbfc8939eeaf1544d/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.zen.santaworkshop@fe107567cbc9d3f8f5dcb3f6860a0ede",
+   "playUrl": "zepeto://home/menu/world?new_world=com.zen.santaworkshop",
    "tags": [
     "감성·포토"
    ],
@@ -2338,13 +2693,20 @@
    "like": 93,
    "likePercent": 93,
    "hate": 1,
-   "visitors": 366,
-   "recentVisitors": 366,
+   "visitors": 374,
+   "visitCount": 374,
+   "recentVisitors": 353,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102463/COVER_IMAGE/3ff1d319503d4ad996bb7790a471e580/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102463/SCREENSHOT/036cc50063f44dbfbfab126ab50f866f/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102463/SCREENSHOT/0c3819ca34c840e5b1e1a787378ae170/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102463/SCREENSHOT/a086129198444b8bb0fded0a798caf3d/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.jo.midnight@a910e85b484931791e09b5505189f391",
+   "playUrl": "zepeto://home/menu/world?new_world=com.jo.midnight",
    "tags": [
     "일상·롤플레이"
    ],
@@ -2364,13 +2726,18 @@
    "like": 93,
    "likePercent": 93,
    "hate": 1,
-   "visitors": 207,
-   "recentVisitors": 206,
+   "visitors": 212,
+   "visitCount": 212,
+   "recentVisitors": 211,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102479/COVER_IMAGE/ce17ae6ca3a14be19a6efe768c649778/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102479/SCREENSHOT/d4889ba85bd647ef92a691b563904959/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.yung.mouseyxmas@a3d0f5b34753f629e4565e1c5d24bb04",
+   "playUrl": "zepeto://home/menu/world?new_world=com.yung.mouseyxmas",
    "tags": [
     "감성·포토"
    ],
@@ -2390,13 +2757,20 @@
    "like": 93,
    "likePercent": 93,
    "hate": 90,
-   "visitors": 44481,
-   "recentVisitors": 48,
+   "visitors": 44482,
+   "visitCount": 44482,
+   "recentVisitors": 47,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-76858/COVER_IMAGE/e1cad5a7318147148c231e483b50b00b/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-76858/SCREENSHOT/f72cfebe97c24b4db0ee8733d0158dfd/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-76858/SCREENSHOT/57035c61defe4f49a300fdb5a53328f0/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-76858/SCREENSHOT/2033f5beea0e4622bb5ec16606e53a76/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.momigihachimangu.momijihachimangu@0f53b2521edd0a82404ac5d82782c036",
+   "playUrl": "zepeto://home/menu/world?new_world=com.momigihachimangu.momijihachimangu",
    "tags": [
     "감성·포토"
    ],
@@ -2417,12 +2791,19 @@
    "likePercent": 93,
    "hate": 18,
    "visitors": 8687,
-   "recentVisitors": 44,
+   "visitCount": 8687,
+   "recentVisitors": 43,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-97423/COVER_IMAGE/cac802cb55ce4f7b83ee01110d815a46/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-97423/SCREENSHOT/b978db16777b484786c1f202a1588d46/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-97423/SCREENSHOT/0a92440fb77c4f03af471e734473f6b1/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-97423/SCREENSHOT/997178c8ea014b6fbba8146eaf4069f4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.zen.santavillage@19b9f0f149a90efb1fa3bd196b64962f",
+   "playUrl": "zepeto://home/menu/world?new_world=com.zen.santavillage",
    "tags": [
     "감성·포토"
    ],
@@ -2442,14 +2823,21 @@
    "description": "Sneak up to a sleeping guardian, grab an egg and run for the safe zone. Hatch it in your pen to meet your new pet. Your pets earn cash for pen upgrades, and a few runs on the treadmill can give you the speed to escape the next guardian. Explore the biomes with friends and see who brings home the rarest hatch. Music includes Spring from The Four Seasons by Antonio Vivaldi. Performed by John Harrison and the Wichita State University Chamber Players, conducted by Robert Turizziani. Recording from Wikimedia Commons, converted to mono. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
    "like": 92,
    "likePercent": 92,
-   "hate": 169,
-   "visitors": 418102,
-   "recentVisitors": 319745,
+   "hate": 175,
+   "visitors": 430596,
+   "visitCount": 430596,
+   "recentVisitors": 324216,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102227/COVER_IMAGE/c5b20115394f40948d635d3496862520/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102227/SCREENSHOT/6e97544381cf4b968a23662156aaa329/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102227/SCREENSHOT/2fae4d16093a41abbff42f27669e6a23/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102227/SCREENSHOT/52f71a22d7c247ecae824217e5593dc7/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.davanlabs.world1@f1ceb64c7a6afac16f041c6e51e1d192",
+   "playUrl": "zepeto://home/menu/world?new_world=com.davanlabs.world1",
    "tags": [
     "공포·미스터리"
    ],
@@ -2468,14 +2856,21 @@
    "description": "🚨 요원 호출! SCP 재단이 봉쇄한 폐호텔에 투입됐다!🚨 괴물한테 들키면 끝이야!! 서랍 털어서 열쇠 모으고🔑 보일러실 발전기 켜는 순간 진짜 시작이야! 엘리베이터까지 전력 질주하자!💨 최대 6명! 친구랑 하면 비명 2배 👻괴물 5종 키다리 / 광대 / 스마일러 / 3008 직원 / 곰인형 🏨맵 2곳 폐호텔 + 백룸 매번 길이 바뀌어! 🤦‍♂️잡혀도 포기 금지 구급 키트로 친구 살리기 🔥탈출할수록 연속 생존 점수 쌓고 이번 주 생존 랭킹 도전 D등급 요원 ➔ O5 📸괴물한테 들킨 순간 피드에 인증하기 오늘 밤, 살아서 나갈 수 있을까?",
    "like": 92,
    "likePercent": 92,
-   "hate": 577,
-   "visitors": 2091163,
-   "recentVisitors": 234376,
+   "hate": 580,
+   "visitors": 2100111,
+   "visitCount": 2100111,
+   "recentVisitors": 232896,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101717/COVER_IMAGE/f77a2a14dab14fc5b567383e294eb8f8/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101717/SCREENSHOT/caec0e88862a4684bfacab88a365c8d4/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101717/SCREENSHOT/038e1fd6365646b894abdb162e5eba05/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101717/SCREENSHOT/8bce850ad7db41b4b8b27ee6ce8b8c6e/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.catvibe.scproom@0e93f0c5d8d313c60600c1f9e66999bf",
+   "playUrl": "zepeto://home/menu/world?new_world=com.catvibe.scproom",
    "tags": [
     "공포·미스터리"
    ],
@@ -2488,32 +2883,6 @@
    "createdAt": "2026-10-13T15:41:38+09:00"
   },
   {
-   "mapId": "t91ET3wK87cuCdXfiSfEhcH",
-   "mapCode": "131DE633",
-   "mapName": "Royal Family Island",
-   "creatorName": "ʀғ |THOR",
-   "summary": "모임, 건축물, 거인, 바다",
-   "description": "Island of Royal Family. Enjoy",
-   "like": 92,
-   "likePercent": 92,
-   "hate": 790,
-   "visitors": 1596412,
-   "recentVisitors": 20861,
-   "isNew": false,
-   "isRecent": false,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/YpdM23wK87duCT94kIKTJVL/bMxtC3wK87Fe5be4d15c9c1e2a8c641b44bc46fe87fuCT94lqUPJqJ/playMapThumbnailRegular/s240",
-   "sourceSection": "popular_custom",
-   "url": "https://web.zepeto.me/ko/detail/t91ET3wK87cuCdXfiSfEhcH",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "바다"
-   ],
-   "publishedAt": "2025-02-21T18:22:48+09:00",
-   "createdAt": "2023-11-08T20:32:35+09:00"
-  },
-  {
    "mapId": "com.iraem.world022@a20abfcfc90990d2fef224fa72a3de11",
    "mapCode": "com.iraem.world022",
    "mapName": "키보드: ASMR 점프월드!",
@@ -2523,13 +2892,20 @@
    "like": 92,
    "likePercent": 92,
    "hate": 145,
-   "visitors": 293663,
-   "recentVisitors": 6861,
+   "visitors": 293945,
+   "visitCount": 293945,
+   "recentVisitors": 6818,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100730/COVER_IMAGE/a32485a8310c4fa19cffc7470dfeb00d/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100730/SCREENSHOT/84bc9afab99647529df9c65c56570cd4/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100730/SCREENSHOT/079c1cefa5364c32a2f5bf651cfd3c9d/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100730/SCREENSHOT/a8994d2b636746abb71ca6a544b7146b/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.iraem.world022@a20abfcfc90990d2fef224fa72a3de11",
+   "playUrl": "zepeto://home/menu/world?new_world=com.iraem.world022",
    "tags": [
     "점프·오비"
    ],
@@ -2549,14 +2925,21 @@
    "description": "3개의 공간, 3종류의 괴물! 절대 물을 밟지 마세요🚫 축축한 미지의 공간, '첨벙'하는 소리가 들리는 순간💧 끔찍한 괴물의 추격이 시작됩니다. 물웅덩이를 뛰어넘어 끝까지 도망치세요!🏃‍♂️💨",
    "like": 91,
    "likePercent": 91,
-   "hate": 44,
-   "visitors": 73803,
-   "recentVisitors": 73692,
+   "hate": 45,
+   "visitors": 79627,
+   "visitCount": 79627,
+   "recentVisitors": 79107,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102419/COVER_IMAGE/64c9fb337a104d7eb4de1d3eae03aa31/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102419/SCREENSHOT/0c7245a450ff492697c412d976bf9302/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102419/SCREENSHOT/97f6e25e8fca4eeb88863177e53cfb86/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102419/SCREENSHOT/92808818cf9b4a87a75b8bffdd7bc4af/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.zzang.dontSplash@aa4689679631b78dabdcac8fe6fa0b06",
+   "playUrl": "zepeto://home/menu/world?new_world=com.zzang.dontSplash",
    "tags": [
     "감성·포토"
    ],
@@ -2574,13 +2957,20 @@
    "like": 91,
    "likePercent": 91,
    "hate": 31,
-   "visitors": 34997,
-   "recentVisitors": 3728,
+   "visitors": 35170,
+   "visitCount": 35170,
+   "recentVisitors": 3720,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101851/COVER_IMAGE/39479998b76b45cfaa3dcf2981d64422/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101851/SCREENSHOT/a122ada9a2a04088bb6499d7141aa20b/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101851/SCREENSHOT/0c7b264192604d9196762264cd982f61/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101851/SCREENSHOT/2ea137b6596846649c2226a278fe99d0/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.catvibe.hideandseek2@1be3a95681cf43dbb1a0db53afd63dd5",
+   "playUrl": "zepeto://home/menu/world?new_world=com.catvibe.hideandseek2",
    "tags": [
     "감성·포토"
    ],
@@ -2604,12 +2994,19 @@
    "likePercent": 91,
    "hate": 41,
    "visitors": 31083,
+   "visitCount": 31083,
    "recentVisitors": 13,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-96963/COVER_IMAGE/3f8dd9734a9f4d70816c5453ccef9866/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-96963/SCREENSHOT/756c79686fef4651bdd5db837b8fc705/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-96963/SCREENSHOT/3f4e8a93a4ce4a19aa54d932efe3f195/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-96963/SCREENSHOT/bea4f25a61d2434491bc43b197b72c06/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.360starworks.treasureIsland@ca286eb43a9c9f2e00c375cda13f897e",
+   "playUrl": "zepeto://home/menu/world?new_world=com.360starworks.treasureIsland",
    "tags": [
     "감성·포토"
    ],
@@ -2631,13 +3028,20 @@
    "like": 90,
    "likePercent": 90,
    "hate": 224,
-   "visitors": 336754,
-   "recentVisitors": 12248,
+   "visitors": 337386,
+   "visitCount": 337386,
+   "recentVisitors": 12364,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100463/COVER_IMAGE/f11834dd226145018a09705ed3a95b66/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100463/SCREENSHOT/5fdd9a9de3164b02802e9a00bc92a4cb/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100463/SCREENSHOT/1168dd6427a94f0fa6699ba80a9af462/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100463/SCREENSHOT/2d2e29d216ca4921be4e6fb8d78c8a99/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.company.thebackroomanomaly@cf0a1cb3eee8382e713ee546afb16ecf",
+   "playUrl": "zepeto://home/menu/world?new_world=com.company.thebackroomanomaly",
    "tags": [
     "공포·미스터리"
    ],
@@ -2658,13 +3062,20 @@
    "like": 90,
    "likePercent": 90,
    "hate": 8,
-   "visitors": 9838,
-   "recentVisitors": 3416,
+   "visitors": 9986,
+   "visitCount": 9986,
+   "recentVisitors": 3436,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102107/COVER_IMAGE/d5e78d609c5d4c2fa2021a8afeeff7bf/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102107/SCREENSHOT/bddcb06ea85248e09fa083e9163e8aed/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102107/SCREENSHOT/7f005171faf442d597563298d8a6abd7/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102107/SCREENSHOT/191805b31a8d4958bed69d0ae923862d/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.posewall@23cd615f2ea73a08d55279c3746b6515",
+   "playUrl": "zepeto://home/menu/world?new_world=com.uniplaystudio.posewall",
    "tags": [
     "감성·포토"
    ],
@@ -2673,48 +3084,29 @@
    "createdAt": "2026-11-18T11:07:56+09:00"
   },
   {
-   "mapId": "1uIXT3Wk88TVbmnLK26RrAE",
-   "mapCode": "24602759",
-   "mapName": "SUPER FAN CAFE​",
-   "creatorName": "AKiO",
-   "summary": "드로잉, 방, 카페, 공연",
-   "description": "fun world",
-   "like": 88,
-   "likePercent": 88,
-   "hate": 3,
-   "visitors": 784,
-   "recentVisitors": 782,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1YpbX3Wk87LVc9aBoN6RrAE/1uHUz3Wk89MVc9aBow6RtK6/playMapThumbnailRegular/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/1uIXT3Wk88TVbmnLK26RrAE",
-   "tags": [
-    "감성·포토"
-   ],
-   "keywords": [
-    "카페"
-   ],
-   "publishedAt": "2026-12-04T19:29:26+09:00",
-   "createdAt": "2026-12-04T19:29:26+09:00"
-  },
-  {
    "mapId": "com.GrannyGems.BasketballPark@16879eccfeaaebed04823c660574ae4c",
    "mapCode": "com.GrannyGems.BasketballPark",
    "mapName": "Basketball Park",
    "creatorName": "Granny Gems",
    "summary": "Brooklyn courts. Big-city energy.",
    "description": "Welcome to Basketball Park, a Brooklyn-inspired neighborhood built around the love of basketball. Explore outdoor courts surrounded by brick buildings, city lights, and courtside seating. Check out the scoreboard, visit the Basketball Park shop, and take in the streetball atmosphere with an original upbeat hip-hop soundtrack. Bring your friends, find your favorite courtside spot, and make the park your hangout. Follow Granny Gems on YouTube for world updates and gameplay.",
-   "like": 88,
-   "likePercent": 88,
+   "like": 89,
+   "likePercent": 89,
    "hate": 1,
-   "visitors": 315,
-   "recentVisitors": 315,
+   "visitors": 320,
+   "visitCount": 320,
+   "recentVisitors": 320,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102477/COVER_IMAGE/afd9580d792e4881a352b6db703f3b55/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102477/SCREENSHOT/6a42d1c7f7cc408e92df042ccf43dd8c/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102477/SCREENSHOT/658b6e65d2a54979aa1fbf29543d36d1/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102477/SCREENSHOT/7013a4f1ca64474bbcf211cde636f98f/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.BasketballPark@16879eccfeaaebed04823c660574ae4c",
+   "playUrl": "zepeto://home/menu/world?new_world=com.GrannyGems.BasketballPark",
    "tags": [
     "일상·롤플레이"
    ],
@@ -2732,19 +3124,56 @@
    "like": 88,
    "likePercent": 88,
    "hate": 222,
-   "visitors": 316299,
-   "recentVisitors": 110,
+   "visitors": 316319,
+   "visitCount": 316319,
+   "recentVisitors": 126,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-92563/COVER_IMAGE/b2ba0bb9a5c744bfbb2f0d7a8438f4ae/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-92563/SCREENSHOT/0e0a155e57be400a9ed3fd6d4dfea315/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-92563/SCREENSHOT/d837abb6ff834269b39804aa4949ab32/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-92563/SCREENSHOT/e7c93b659cbe413cb3fb387c27816ca4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.company.toonjumper@6d2964233be8acf1df365df60b3eba70",
+   "playUrl": "zepeto://home/menu/world?new_world=com.company.toonjumper",
    "tags": [
     "점프·오비"
    ],
    "keywords": [],
    "publishedAt": "2026-12-06T22:32:51+09:00",
    "createdAt": "2025-05-07T18:16:52+09:00"
+  },
+  {
+   "mapId": "com.GrannyGems.SupermarketRush@6239c2abbdbfbbc7635c25072f58a376",
+   "mapCode": "com.GrannyGems.SupermarketRush",
+   "mapName": "Supermarket Rush",
+   "creatorName": "Granny Gems",
+   "summary": "Scan, stock and grow your market!",
+   "description": "Run a busy supermarket with friends! Serve shoppers across eight checkout lanes, scan their baskets, unload delivery trucks and keep the shelves stocked. Earn crew XP, unlock new departments and grow your market through 10 levels. Watch out for the sneaky bandit! Need a helping hand? Visit Market Helpers for Auto Receive, Auto Order, Auto Restock and Supermarket Autopilot. Buy with ZEMs or complete rewarded ads, then open Inventory and tap Use for 60 seconds of help for everyone in your room. Orders spend your store's shared coins. Created by Granny Gems. Make every shift count!",
+   "like": 87,
+   "likePercent": 87,
+   "hate": 3,
+   "visitors": 1817,
+   "visitCount": 1817,
+   "recentVisitors": 1815,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102508/COVER_IMAGE/c32cae3ccfe0408a9d8716ae8eb85992/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102508/SCREENSHOT/7b05e810a8b24792b7ca78d9e3d18d7e/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102508/SCREENSHOT/2fb4a1b7e8b549878b26ffcc1280ff9b/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.SupermarketRush@6239c2abbdbfbbc7635c25072f58a376",
+   "playUrl": "zepeto://home/menu/world?new_world=com.GrannyGems.SupermarketRush",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-02T16:45:25+09:00",
+   "createdAt": "2026-12-02T16:45:25+09:00"
   },
   {
    "mapId": "com.rolledegg.christmascafe@e8040f10299dc745ae223f14804696f3",
@@ -2756,13 +3185,20 @@
    "like": 87,
    "likePercent": 87,
    "hate": 3,
-   "visitors": 1243,
-   "recentVisitors": 1243,
+   "visitors": 1289,
+   "visitCount": 1289,
+   "recentVisitors": 1286,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102045/COVER_IMAGE/8fed50cb4738442e94a406dbe9138504/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102045/SCREENSHOT/d09832df97b448c789fe5efbf5d63b30/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102045/SCREENSHOT/0081e053581241e28d181c0dd106862a/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102045/SCREENSHOT/91e0f36c5dd14d1387cab14308f0076f/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.rolledegg.christmascafe@e8040f10299dc745ae223f14804696f3",
+   "playUrl": "zepeto://home/menu/world?new_world=com.rolledegg.christmascafe",
    "tags": [
     "감성·포토"
    ],
@@ -2785,13 +3221,20 @@
    "like": 87,
    "likePercent": 87,
    "hate": 35,
-   "visitors": 21978,
-   "recentVisitors": 139,
+   "visitors": 21983,
+   "visitCount": 21983,
+   "recentVisitors": 136,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100562/COVER_IMAGE/880b4197cf7e4683b83b56fe1fab97ff/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100562/SCREENSHOT/b7fa7f2214fa422d9b2a210da914ef6e/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100562/SCREENSHOT/06b5e5c0c22745759972c750ba6ecff4/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100562/SCREENSHOT/f95a4ec762bf40c280ff6040336013a5/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.company.exitinfinity@fd6089cf6eedfc10679aef3fabe18749",
+   "playUrl": "zepeto://home/menu/world?new_world=com.company.exitinfinity",
    "tags": [
     "공포·미스터리"
    ],
@@ -2811,13 +3254,19 @@
    "like": 87,
    "likePercent": 87,
    "hate": 6,
-   "visitors": 4725,
-   "recentVisitors": 91,
+   "visitors": 4728,
+   "visitCount": 4728,
+   "recentVisitors": 92,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rmwi3Wk87LVc7wqqE6Rp3T/RbzUA3Wk89CVc7wqqm6Rp2R/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp1u3Wk876Vc7wrV66RvV1/1lh7r3Wk89NVc7wrVe1nqTl/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rmwh3Wk875Vc7ws926RvW3/6RmwC3Wk89CVc7ws9b6Rp5X/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1pzpP3Wk88KVbZo1Qb6Rxdp",
+   "playUrl": "zepeto://home/menu/world?custom=D1285937",
    "tags": [
     "일상·롤플레이"
    ],
@@ -2826,30 +3275,6 @@
    ],
    "publishedAt": "2026-12-04T20:10:32+09:00",
    "createdAt": "2025-11-22T17:02:27+09:00"
-  },
-  {
-   "mapId": "com.GrannyGems.SupermarketRush@6239c2abbdbfbbc7635c25072f58a376",
-   "mapCode": "com.GrannyGems.SupermarketRush",
-   "mapName": "Supermarket Rush",
-   "creatorName": "Granny Gems",
-   "summary": "Scan, stock and grow your market!",
-   "description": "Run a busy supermarket with friends! Serve shoppers across eight checkout lanes, scan their baskets, unload delivery trucks and keep the shelves stocked. Earn crew XP, unlock new departments and grow your market through 10 levels. Watch out for the sneaky bandit! Need a helping hand? Visit Market Helpers for Auto Receive, Auto Order, Auto Restock and Supermarket Autopilot. Buy with ZEMs or complete rewarded ads, then open Inventory and tap Use for 60 seconds of help for everyone in your room. Orders spend your store's shared coins. Created by Granny Gems. Make every shift count!",
-   "like": 86,
-   "likePercent": 86,
-   "hate": 3,
-   "visitors": 1763,
-   "recentVisitors": 1763,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102508/COVER_IMAGE/c32cae3ccfe0408a9d8716ae8eb85992/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.SupermarketRush@6239c2abbdbfbbc7635c25072f58a376",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [],
-   "publishedAt": "2026-12-02T16:45:25+09:00",
-   "createdAt": "2026-12-02T16:45:25+09:00"
   },
   {
    "mapId": "com.oz.unity8@d434b4166e08800266c9d4089cc0914e",
@@ -2861,13 +3286,20 @@
    "like": 86,
    "likePercent": 86,
    "hate": 1,
-   "visitors": 414,
-   "recentVisitors": 221,
+   "visitors": 418,
+   "visitCount": 418,
+   "recentVisitors": 195,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101856/COVER_IMAGE/f8468b4927b84f41b428b110b7e6977c/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101856/SCREENSHOT/214ff59b5e6f4db4b0cfaa7cd7b89da5/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101856/SCREENSHOT/2ad6d827a44b4f718f55a74a741073d9/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101856/SCREENSHOT/eff5cdc9e95344c0a8c6e878783c9a52/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.oz.unity8@d434b4166e08800266c9d4089cc0914e",
+   "playUrl": "zepeto://home/menu/world?new_world=com.oz.unity8",
    "tags": [
     "감성·포토"
    ],
@@ -2876,6 +3308,40 @@
    ],
    "publishedAt": "2026-12-02T13:44:54+09:00",
    "createdAt": "2026-11-25T16:32:10+09:00"
+  },
+  {
+   "mapId": "1uIXT3Wk88TVbmnLK26RrAE",
+   "mapCode": "24602759",
+   "mapName": "SUPER FAN CAFE​",
+   "creatorName": "AKiO",
+   "summary": "드로잉, 방, 카페, 공연",
+   "description": "fun world",
+   "like": 85,
+   "likePercent": 85,
+   "hate": 4,
+   "visitors": 844,
+   "visitCount": 844,
+   "recentVisitors": 838,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1YpbX3Wk87LVc9aBoN6RrAE/1uHUz3Wk89MVc9aBow6RtK6/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jXF13Wk878Vc9aCUJ6Rp1u/6RxcI3Wk89MVc9aCUsSe57C/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1uGTA3Wk87IVc9aD9Q1sAE9/6RtK63Wk89NVc9aD9y6S1sO/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jbP93Wk87IVc9aDobQYlhZ/1hQUz3Wk89MVc9aDpE1jYI7/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jaMB3Wk878Vc9aETS6RtJa/1Yp4U3Wk89BVc9aEU31jXmC/screenshot_4/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1uIXT3Wk88TVbmnLK26RrAE",
+   "playUrl": "zepeto://home/menu/world?custom=24602759",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "카페"
+   ],
+   "publishedAt": "2026-12-04T19:29:26+09:00",
+   "createdAt": "2026-12-04T19:29:26+09:00"
   },
   {
    "mapId": "com.bloom.com@e64fc96e99a122716c085292d7014ef2",
@@ -2887,19 +3353,55 @@
    "like": 85,
    "likePercent": 85,
    "hate": 2,
-   "visitors": 226,
-   "recentVisitors": 226,
+   "visitors": 237,
+   "visitCount": 237,
+   "recentVisitors": 237,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-100787/COVER_IMAGE/ca7e9fe12dce46daad358234653252bc/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100787/SCREENSHOT/a8835c76125b47158f98bfa7466a2c39/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100787/SCREENSHOT/baf2415aa82144bba076b09e3fc456d1/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-100787/SCREENSHOT/d88ed0dd01fb473c891cf12f268a35c9/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.bloom.com@e64fc96e99a122716c085292d7014ef2",
+   "playUrl": "zepeto://home/menu/world?new_world=com.bloom.com",
    "tags": [
     "감성·포토"
    ],
    "keywords": [],
    "publishedAt": "2026-12-01T17:12:43+09:00",
    "createdAt": "2026-12-01T17:12:43+09:00"
+  },
+  {
+   "mapId": "1lkEN3Wk875Vc4jKli6Rmu7",
+   "mapCode": "43F8D3B0",
+   "mapName": "MY HOME | MODERN HOUSE",
+   "creatorName": "N G",
+   "summary": "공연, 집, 사랑, 콘테스트",
+   "description": "MODERN HOUSE - MY HOME - MINIMALIST THANKS FOR VISIT! ENJOY YOUR DAY.",
+   "like": 83,
+   "likePercent": 83,
+   "hate": 8,
+   "visitors": 8406,
+   "visitCount": 8406,
+   "recentVisitors": 6179,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rzl73Wk87LVc4jxKi6Rzk5/6Rmvg3Wk89CVc4jxLL6Rp0s/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1q0LK3Wk870Vc4jxz7Rbrkr/6RxcI3Wk89BVc4jxzpTA025/screenshot_1/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/1lkEN3Wk875Vc4jKli6Rmu7",
+   "playUrl": "zepeto://home/menu/world?custom=43F8D3B0",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-02T19:09:30+09:00",
+   "createdAt": "2026-11-26T16:47:12+09:00"
   },
   {
    "mapId": "com.rolledegg.cutinhalf@23bf7aac26a2a447985bf0dd9c32152b",
@@ -2911,13 +3413,20 @@
    "like": 83,
    "likePercent": 83,
    "hate": 1,
-   "visitors": 393,
-   "recentVisitors": 393,
+   "visitors": 400,
+   "visitCount": 400,
+   "recentVisitors": 400,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102007/COVER_IMAGE/7a37f020de31499b8a2e378b70ea4207/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102007/SCREENSHOT/3be4d2235dac4413b67919b95448038a/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102007/SCREENSHOT/3d01528d23374fa7a7edd834686cf038/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102007/SCREENSHOT/f9cdbcbf615a4ab7a5e9957aedd48390/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.rolledegg.cutinhalf@23bf7aac26a2a447985bf0dd9c32152b",
+   "playUrl": "zepeto://home/menu/world?new_world=com.rolledegg.cutinhalf",
    "tags": [
     "일상·롤플레이"
    ],
@@ -2929,56 +3438,6 @@
    "createdAt": "2026-12-01T18:00:28+09:00"
   },
   {
-   "mapId": "com.GrannyGems.RomanticRiver@a69db1df98e964c9354a01493642cbe0",
-   "mapCode": "com.GrannyGems.RomanticRiver",
-   "mapName": "Romantic River",
-   "creatorName": "Granny Gems",
-   "summary": "Beautiful boats. Romantic escapes.",
-   "description": "Welcome to Romantic River, a scenic escape by Granny Gems. Select your boat and enjoy the experience. Glide along the river, step ashore in eight distinctive coves, and find your favorite place to unwind. From lush gardens and elegant waterside lounges to snowy retreats and starlit scenery, every stop offers a new setting for your next memory. Take a refreshing swim, explore beneath the surface, and watch for fish and wildlife along the way. Relax, take beautiful photos, and enjoy a little romance at your own pace. Your river escape is waiting.",
-   "like": 83,
-   "likePercent": 83,
-   "hate": 3,
-   "visitors": 295,
-   "recentVisitors": 286,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102364/COVER_IMAGE/ae473ce0163f4ef4aa4ce7a57d7f6c75/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/com.GrannyGems.RomanticRiver@a69db1df98e964c9354a01493642cbe0",
-   "tags": [
-    "공포·미스터리"
-   ],
-   "keywords": [
-    "탈출"
-   ],
-   "publishedAt": "2026-11-30T12:14:18+09:00",
-   "createdAt": "2026-11-30T12:14:18+09:00"
-  },
-  {
-   "mapId": "1lkEN3Wk875Vc4jKli6Rmu7",
-   "mapCode": "43F8D3B0",
-   "mapName": "MY HOME | MODERN HOUSE",
-   "creatorName": "N G",
-   "summary": "공연, 집, 사랑, 콘테스트",
-   "description": "MODERN HOUSE - MY HOME - MINIMALIST THANKS FOR VISIT! ENJOY YOUR DAY.",
-   "like": 82,
-   "likePercent": 82,
-   "hate": 8,
-   "visitors": 8179,
-   "recentVisitors": 6031,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rzl73Wk87LVc4jxKi6Rzk5/6Rmvg3Wk89CVc4jxLL6Rp0s/playMapThumbnailRegular/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/1lkEN3Wk875Vc4jKli6Rmu7",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [],
-   "publishedAt": "2026-12-02T19:09:30+09:00",
-   "createdAt": "2026-11-26T16:47:12+09:00"
-  },
-  {
    "mapId": "com.loom.willowmeremanor@7864401adc3bbffe65ea75950f7a3b06",
    "mapCode": "com.loom.willowmeremanor",
    "mapName": "Willowmere Manor",
@@ -2988,43 +3447,26 @@
    "like": 76,
    "likePercent": 76,
    "hate": 8,
-   "visitors": 1839,
-   "recentVisitors": 728,
+   "visitors": 1851,
+   "visitCount": 1851,
+   "recentVisitors": 688,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102455/COVER_IMAGE/d6e93320940a4dc2ba4f615f654289cf/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102455/SCREENSHOT/4ccd68c7a22441f683ff111ad72a127a/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102455/SCREENSHOT/64861840f6974a85931429586326c6fa/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102455/SCREENSHOT/bc188c8642344ef4b468704e60726b10/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.loom.willowmeremanor@7864401adc3bbffe65ea75950f7a3b06",
+   "playUrl": "zepeto://home/menu/world?new_world=com.loom.willowmeremanor",
    "tags": [
     "일상·롤플레이"
    ],
    "keywords": [],
    "publishedAt": "2026-12-04T18:37:07+09:00",
    "createdAt": "2026-11-28T15:51:32+09:00"
-  },
-  {
-   "mapId": "com.hapia.zrunner@dcffc9f441bb53c1cf909486ba6a04d2",
-   "mapCode": "com.hapia.zrunner",
-   "mapName": "Z-RUNNER",
-   "creatorName": "Coco",
-   "summary": "Win the week. Own the billboard!",
-   "description": "Z-RUNNER | Become This Week’s Champion! Finish #1 on this week’s leaderboard and your avatar will appear on the main lobby billboard for the entire following week! Show off your style to visiting runners and you might gain a few new followers. Your avatar runs automatically across snowy city rooftops. Jump over gaps, slide under barriers, and leap from the edge of a jump pad to earn a GREAT rating. Watch your energy! Running drains it, and hitting obstacles costs you extra. Your run ends if you fall or run out of energy. Collect coins to upgrade your energy and defense, beat your personal best, and climb the weekly leaderboard. Collect costume pieces from random rewards to unlock new outfits, then hit the rooftops in your favorite look. After your run, tap Run Post on the results screen to share today’s run on your ZEPETO Feed!",
-   "like": 75,
-   "likePercent": 75,
-   "hate": 4,
-   "visitors": 506,
-   "recentVisitors": 505,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102363/COVER_IMAGE/bc20e82871ff4b429f38ebb684f7e59e/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/com.hapia.zrunner@dcffc9f441bb53c1cf909486ba6a04d2",
-   "tags": [
-    "점프·오비"
-   ],
-   "keywords": [],
-   "publishedAt": "2026-12-04T12:21:43+09:00",
-   "createdAt": "2026-12-04T12:21:43+09:00"
   },
   {
    "mapId": "com.plugai.world@746649acdf8a528331271f2cd7066345",
@@ -3037,12 +3479,19 @@
    "likePercent": 73,
    "hate": 3,
    "visitors": 265,
+   "visitCount": 265,
    "recentVisitors": 14,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-101628/COVER_IMAGE/712380e55c854cef89f4dc1d16c2d795/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101628/SCREENSHOT/fd5532043f664867a3d6a203bf8b9750/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101628/SCREENSHOT/5450b3e53d5e4f7f8edff53a3f471ae8/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-101628/SCREENSHOT/3c13a919f66341a9af37f888dab0aaf3/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/com.plugai.world@746649acdf8a528331271f2cd7066345",
+   "playUrl": "zepeto://home/menu/world?new_world=com.plugai.world",
    "tags": [
     "일상·롤플레이"
    ],
@@ -3051,30 +3500,36 @@
    "createdAt": "2026-09-23T12:36:57+09:00"
   },
   {
-   "mapId": "com.minattoni.omoklounge@12e2250b625da0d2af519fc7ab4b277a",
-   "mapCode": "com.minattoni.omoklounge",
-   "mapName": "Omok Lounge",
-   "creatorName": "minattoni",
-   "summary": "Five in a row in a sunset hanok",
-   "description": "Omok Lounge is a quiet hanok room at sunset where you play omok, the five-in-a-row board game. Sit down at one of three tables to play another visitor, or watch a game in progress. Play the cat master on the veranda at three levels, and solve a new problem every day at the scholar's desk. Games follow renju rules: the server checks every move, the 30-second clock and the points that are forbidden for Black. Theme sets change your stones, your board, the sound of each move and the way a win is shown, for everyone at your table. Some props and images in this world were made with generative AI tools.",
-   "like": 71,
-   "likePercent": 71,
-   "hate": 2,
-   "visitors": 248,
-   "recentVisitors": 248,
+   "mapId": "com.hapia.zrunner@dcffc9f441bb53c1cf909486ba6a04d2",
+   "mapCode": "com.hapia.zrunner",
+   "mapName": "Z-RUNNER",
+   "creatorName": "Coco",
+   "summary": "Win the week. Own the billboard!",
+   "description": "Z-RUNNER | Become This Week’s Champion! Finish #1 on this week’s leaderboard and your avatar will appear on the main lobby billboard for the entire following week! Show off your style to visiting runners and you might gain a few new followers. Your avatar runs automatically across snowy city rooftops. Jump over gaps, slide under barriers, and leap from the edge of a jump pad to earn a GREAT rating. Watch your energy! Running drains it, and hitting obstacles costs you extra. Your run ends if you fall or run out of energy. Collect coins to upgrade your energy and defense, beat your personal best, and climb the weekly leaderboard. Collect costume pieces from random rewards to unlock new outfits, then hit the rooftops in your favorite look. After your run, tap Run Post on the results screen to share today’s run on your ZEPETO Feed!",
+   "like": 72,
+   "likePercent": 72,
+   "hate": 5,
+   "visitors": 531,
+   "visitCount": 531,
+   "recentVisitors": 526,
    "isNew": false,
    "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102544/COVER_IMAGE/a22f90c43ca146cc8c31a3990f74b075/s240",
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102363/COVER_IMAGE/bc20e82871ff4b429f38ebb684f7e59e/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102363/SCREENSHOT/3e4af9590a3d4848b93c24c34a5ec9be/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102363/SCREENSHOT/73809b5f5abd498aaa6f1324ac1869fb/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102363/SCREENSHOT/e64a601d4aac47f48b0e7acfddaa8dbb/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102363/SCREENSHOT/aa39b7619347417b873a477982711d6b/w642"
+   ],
    "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/com.minattoni.omoklounge@12e2250b625da0d2af519fc7ab4b277a",
+   "url": "https://web.zepeto.me/ko/detail/com.hapia.zrunner@dcffc9f441bb53c1cf909486ba6a04d2",
+   "playUrl": "zepeto://home/menu/world?new_world=com.hapia.zrunner",
    "tags": [
-    "감성·포토"
+    "점프·오비"
    ],
-   "keywords": [
-    "한옥"
-   ],
-   "publishedAt": "2026-12-04T20:33:36+09:00",
-   "createdAt": "2026-12-04T20:33:36+09:00"
+   "keywords": [],
+   "publishedAt": "2026-12-04T12:21:43+09:00",
+   "createdAt": "2026-12-04T12:21:43+09:00"
   },
   {
    "mapId": "hello.com.aram@dbf85e5279a5be1ac4d6997c10c3642a",
@@ -3086,13 +3541,18 @@
    "like": 71,
    "likePercent": 71,
    "hate": 2,
-   "visitors": 248,
-   "recentVisitors": 248,
+   "visitors": 262,
+   "visitCount": 262,
+   "recentVisitors": 262,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102511/COVER_IMAGE/19258b713e1245d484d61da669de7eb0/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102511/SCREENSHOT/c0c5ac08679c47f48362f09369f2b818/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/hello.com.aram@dbf85e5279a5be1ac4d6997c10c3642a",
+   "playUrl": "zepeto://home/menu/world?new_world=hello.com.aram",
    "tags": [
     "감성·포토"
    ],
@@ -3101,6 +3561,70 @@
    ],
    "publishedAt": "2026-12-04T13:38:02+09:00",
    "createdAt": "2026-12-04T13:38:02+09:00"
+  },
+  {
+   "mapId": "com.minattoni.omoklounge@12e2250b625da0d2af519fc7ab4b277a",
+   "mapCode": "com.minattoni.omoklounge",
+   "mapName": "Omok Lounge",
+   "creatorName": "minattoni",
+   "summary": "Five in a row in a sunset hanok",
+   "description": "Omok Lounge is a quiet hanok room at sunset where you play omok, the five-in-a-row board game. Sit down at one of three tables to play another visitor, or watch a game in progress. Play the cat master on the veranda at three levels, and solve a new problem every day at the scholar's desk. Games follow renju rules: the server checks every move, the 30-second clock and the points that are forbidden for Black. Theme sets change your stones, your board, the sound of each move and the way a win is shown, for everyone at your table. Some props and images in this world were made with generative AI tools.",
+   "like": 71,
+   "likePercent": 71,
+   "hate": 2,
+   "visitors": 262,
+   "visitCount": 262,
+   "recentVisitors": 260,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102544/COVER_IMAGE/a22f90c43ca146cc8c31a3990f74b075/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102544/SCREENSHOT/d489faf0fbe74b8b846b543c0aeb083f/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102544/SCREENSHOT/dfecfc0d707a42cdb0d44f405e080913/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102544/SCREENSHOT/c54156c8736540b6aa4d74a871174c0f/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.minattoni.omoklounge@12e2250b625da0d2af519fc7ab4b277a",
+   "playUrl": "zepeto://home/menu/world?new_world=com.minattoni.omoklounge",
+   "tags": [
+    "감성·포토"
+   ],
+   "keywords": [
+    "한옥"
+   ],
+   "publishedAt": "2026-12-04T20:33:36+09:00",
+   "createdAt": "2026-12-04T20:33:36+09:00"
+  },
+  {
+   "mapId": "com.uniplaystudio.jellyme@139eb324757393e021f6dbef0d776a81",
+   "mapCode": "com.uniplaystudio.jellyme",
+   "mapName": "Jelly Me",
+   "creatorName": "UniPlayStudio",
+   "summary": "내 얼굴이 젤리 블록으로! 이어서 팡팡 터뜨려요",
+   "description": "Jelly Me는 블록 하나하나가 내 아바타 얼굴인 60초 퍼즐이에요. 다섯 가지 표정의 말랑한 젤리가 돼요. • 같은 얼굴을 손가락으로 이어 그은 뒤 떼면 터져요. 길게 이을수록 점수가 커져요! • 게이지를 채우면 피버! 블록이 모두 금색이 돼요. • 아이템을 써 보세요: +5초, 폭탄, 같은 얼굴. • 혼자 하거나, 최대 4명이 함께 멀티로! 모두의 점수로 방 목표를 채우고, 피버 게이지도 함께 채우고, 감정표현으로 응원해요. • 아무도 없을 땐 주간 보드 유저의 고스트와 대결해요. • 젤리를 모아 레벨을 올리고, 오늘의 과제를 끝내고, 주간 보드에 올라 보세요. • 꾸미기로 팝·체인·피버 효과를 바꿔요. • 내 젤리 카드를 피드에 올려 자랑해요!",
+   "like": 71,
+   "likePercent": 71,
+   "hate": 2,
+   "visitors": 182,
+   "visitCount": 182,
+   "recentVisitors": 181,
+   "isNew": false,
+   "isRecent": true,
+   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102129/COVER_IMAGE/1bdf7b2bdca34e11b49a0fcd65a47bf1/s240",
+   "screenshots": [
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102129/SCREENSHOT/14a9e87975644c63a0b2ed0b8c7e52ce/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102129/SCREENSHOT/f2958e5baea848dc8ca4b78695298f3b/w642",
+    "https://cf-cdn-studio-zcc.zepeto.me/world-102129/SCREENSHOT/03c28b3bc5ef41ee8fc7c9e0bc2fedb4/w642"
+   ],
+   "sourceSection": "recently_published",
+   "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.jellyme@139eb324757393e021f6dbef0d776a81",
+   "playUrl": "zepeto://home/menu/world?new_world=com.uniplaystudio.jellyme",
+   "tags": [
+    "일상·롤플레이"
+   ],
+   "keywords": [],
+   "publishedAt": "2026-12-04T18:13:56+09:00",
+   "createdAt": "2026-12-04T18:13:56+09:00"
   },
   {
    "mapId": "6Rmvf3Wk883VZUfxRV6RvW3",
@@ -3112,13 +3636,19 @@
    "like": 71,
    "likePercent": 71,
    "hate": 2,
-   "visitors": 127,
-   "recentVisitors": 127,
+   "visitors": 130,
+   "visitCount": 130,
+   "recentVisitors": 130,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1liAZ3Wk87FVbtUi2G1YsCG/1hQUT3Wk89BVbtUi2m6Rp0r/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RvRN3Wk87FVbtUifY1wQrP/1liAK3Wk89NVbtUig96S1sP/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrAE3Wk878VbtUjHe1jXlp/1jZKT3Wk89BVbtUjIB1jXlZ/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6Rmvf3Wk883VZUfxRV6RvW3",
+   "playUrl": "zepeto://home/menu/world?custom=40449B9D",
    "tags": [
     "점프·오비"
    ],
@@ -3137,12 +3667,20 @@
    "likePercent": 71,
    "hate": 2,
    "visitors": 123,
+   "visitCount": 123,
    "recentVisitors": 13,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rxbm3Wk87IVc5WIyf1hSZH/1s9hM3Wk89NVc5WIzE6S1sO/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrDr3Wk878Vc5WJcV1hPyw/1uGyx3Wk89CVc5WJd61Ypb2/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1wRMh3Wk875Vc5WKE81uIX5/6Rzld3Wk89NVc5WKEe1sADH/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jXmC3Wk876Vc5WKqr1pxkL/1pzpf3Wk89CVc5WKrS1jYoQ/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp2R3Wk878Vc5WLT21yX5m/6RrAD3Wk89NVc5WLTa1uJZg/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6RrBm3Wk878Vc4lvv31Yrfb",
+   "playUrl": "zepeto://home/menu/world?custom=7A5445C1",
    "tags": [
     "일상·롤플레이"
    ],
@@ -3160,13 +3698,21 @@
    "like": 70,
    "likePercent": 70,
    "hate": 26,
-   "visitors": 1090,
-   "recentVisitors": 5,
+   "visitors": 1091,
+   "visitCount": 1091,
+   "recentVisitors": 6,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hOQQ3Wk87LVc9ee1Y6S1tR/6RrDr3Wk89MVc9ee261hPyo/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1tx3Wk87IVc9eeg06Rxai/6RtKb3Wk89BVc9eegZ6RxdK/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrBm3Wk87LVc9efJr1uJ38/1YsCH3Wk89MVc9efKQ6RzjY/screenshot_2/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1ljia3Wk87LVc9efwb6RtJZ/6RtK63Wk89BVc9efx51Yq7q/screenshot_3/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1pxEo3Wk876Vc9egZU6Rzk4/1lkF03Wk89MVc9ega1S7X3i/screenshot_4/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1Ypau3Wk875Vc9dGjQ6S1w1",
+   "playUrl": "zepeto://home/menu/world?custom=3A16C4DE",
    "tags": [
     "감성·포토"
    ],
@@ -3179,46 +3725,28 @@
    "createdAt": "2024-07-24T03:21:53+09:00"
   },
   {
-   "mapId": "com.uniplaystudio.jellyme@139eb324757393e021f6dbef0d776a81",
-   "mapCode": "com.uniplaystudio.jellyme",
-   "mapName": "Jelly Me",
-   "creatorName": "UniPlayStudio",
-   "summary": "내 얼굴이 젤리 블록으로! 이어서 팡팡 터뜨려요",
-   "description": "Jelly Me는 블록 하나하나가 내 아바타 얼굴인 60초 퍼즐이에요. 다섯 가지 표정의 말랑한 젤리가 돼요. • 같은 얼굴을 손가락으로 이어 그은 뒤 떼면 터져요. 길게 이을수록 점수가 커져요! • 게이지를 채우면 피버! 블록이 모두 금색이 돼요. • 아이템을 써 보세요: +5초, 폭탄, 같은 얼굴. • 혼자 하거나, 최대 4명이 함께 멀티로! 모두의 점수로 방 목표를 채우고, 피버 게이지도 함께 채우고, 감정표현으로 응원해요. • 아무도 없을 땐 주간 보드 유저의 고스트와 대결해요. • 젤리를 모아 레벨을 올리고, 오늘의 과제를 끝내고, 주간 보드에 올라 보세요. • 꾸미기로 팝·체인·피버 효과를 바꿔요. • 내 젤리 카드를 피드에 올려 자랑해요!",
-   "like": 67,
-   "likePercent": 67,
-   "hate": 2,
-   "visitors": 173,
-   "recentVisitors": 173,
-   "isNew": false,
-   "isRecent": true,
-   "mapThumbnail": "https://cf-cdn-studio-zcc.zepeto.me/world-102129/COVER_IMAGE/1bdf7b2bdca34e11b49a0fcd65a47bf1/s240",
-   "sourceSection": "recently_published",
-   "url": "https://web.zepeto.me/ko/detail/com.uniplaystudio.jellyme@139eb324757393e021f6dbef0d776a81",
-   "tags": [
-    "일상·롤플레이"
-   ],
-   "keywords": [],
-   "publishedAt": "2026-12-04T18:13:56+09:00",
-   "createdAt": "2026-12-04T18:13:56+09:00"
-  },
-  {
    "mapId": "6RxcH3Wk87IVZUfsSv1s89T",
    "mapCode": "041D2E2B",
    "mapName": "성내초 잘만든것같은도시맵​",
    "creatorName": "오유교육",
    "summary": "놀이, 모임",
    "description": "재미있게 즐겨주세요",
-   "like": 57,
-   "likePercent": 57,
+   "like": 63,
+   "likePercent": 63,
    "hate": 3,
-   "visitors": 327,
-   "recentVisitors": 327,
+   "visitors": 329,
+   "visitCount": 329,
+   "recentVisitors": 328,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RtJ33Wk87IVbtVGEa1q1NY/1jXFu3Wk89MVbtVGF41noOR/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp3z3Wk87IVbtVGtI6RrCJ/1s9hz3Wk89BVbtVGtn6Rr9h/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1yWZM3Wk87IVbtVHW26RxdJ/1ns213Wk89MVbtVHWX1hOvi/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6RxcH3Wk87IVZUfsSv1s89T",
+   "playUrl": "zepeto://home/menu/world?custom=041D2E2B",
    "tags": [
     "일상·롤플레이"
    ],
@@ -3236,13 +3764,19 @@
    "like": 50,
    "likePercent": 50,
    "hate": 2,
-   "visitors": 161,
-   "recentVisitors": 161,
+   "visitors": 162,
+   "visitCount": 162,
+   "recentVisitors": 162,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S1v03Wk87IVbtV1Vd1hPxo/6Rmvg3Wk89NVbtV1WC6RvV0/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jXFP3Wk87IVbtV29T6RzjY/1s9hT3Wk89BVbtV29y1jasj/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1nrVT3Wk87IVbtV2lu1nrWE/1nqzB3Wk89MVbtV2mP6Rms2/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1nrVL3Wk87IVZUfqeC6Rxaj",
+   "playUrl": "zepeto://home/menu/world?custom=B1A63CA7",
    "tags": [
     "감성·포토"
    ],
@@ -3260,13 +3794,19 @@
    "like": 50,
    "likePercent": 50,
    "hate": 2,
-   "visitors": 81,
-   "recentVisitors": 81,
+   "visitors": 83,
+   "visitCount": 83,
+   "recentVisitors": 83,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1li9h3Wk878VbtQe9k1q0LS/6RrCI3Wk89NVbtQeAG1Yr93/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1jZK53Wk876VbtQeoP6Rp1O/1Yqd03Wk89CVbtQeow1uEuO/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rmu73Wk878VbtQfRQ1lfZa/6Rp0s3Wk89BVbtQfRt6RtJZ/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6RtLe3Wk883VZOOdrQ1YpbA",
+   "playUrl": "zepeto://home/menu/world?custom=FF850899",
    "tags": [
     "감성·포토"
    ],
@@ -3285,12 +3825,18 @@
    "likePercent": 50,
    "hate": 2,
    "visitors": 21,
+   "visitCount": 21,
    "recentVisitors": 21,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrAD3Wk876VbtR3Gw1li9R/1uHUs3Wk89MVbtR3HS1nsYC/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1uJZJ3Wk87FVbtR3uj1s76V/6RtKc3Wk89BVbtR3vG1hS2c/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp0s3Wk878VbtR4YJ1s6aq/1nouz3Wk89NVbtR4Yr1wOmT/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1YtDz3Wk884VZOOfOZ6RrEN",
+   "playUrl": "zepeto://home/menu/world?custom=8B1EAA78",
    "tags": [
     "감성·포토"
    ],
@@ -3308,13 +3854,19 @@
    "like": 33,
    "likePercent": 33,
    "hate": 2,
-   "visitors": 124,
-   "recentVisitors": 124,
+   "visitors": 125,
+   "visitCount": 125,
+   "recentVisitors": 125,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hS3U3Wk876VbtQNua1Ypb2/1uGSX3Wk89MVbtQNv51uGyK/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rxaj3Wk87IVbtQOYsQYtfx/1lgc33Wk89CVbtQOZQ6Rmtb/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1uJ3d3Wk87FVbtQPBG6Rp0r/6RxeM3Wk89CVbtQPBiTfnQu/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6RmsY3Wk87OVZ6qQQiTfnFX",
+   "playUrl": "zepeto://home/menu/world?custom=CF183C94",
    "tags": [
     "일상·롤플레이"
    ],
@@ -3333,12 +3885,18 @@
    "likePercent": 33,
    "hate": 2,
    "visitors": 18,
+   "visitCount": 18,
    "recentVisitors": 18,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1uJZQ3Wk87IVbtQrQa1s8fe/6Rxcn3Wk89NVbtQrR7PWQha/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rmu63Wk87IVbtQs546Rmt4/1q0MD3Wk89MVbtQs5a1nt4E/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rzj33Wk87IVbtQshR6Rp3z/1hPxw3Wk89NVbtQshy6Rxbm/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1uIXq3Wk87ZVZOpTr81hS2U",
+   "playUrl": "zepeto://home/menu/world?custom=7E884A4A",
    "tags": [
     "감성·포토"
    ],
@@ -3359,12 +3917,18 @@
    "likePercent": 0,
    "hate": 1,
    "visitors": 71,
-   "recentVisitors": 70,
+   "visitCount": 71,
+   "recentVisitors": 71,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6S40i3Wk876VbtPvbP1q1Nv/1wQKr3Wk89MVbtPvbs6Rmvf/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RvUU3Wk876VbtPwGy1wPIG/1wRsj3Wk89CVbtPwHS6Rxes/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1q1Nv3Wk87FVbtPwtf1pyGW/1hPyB3Wk89BVbtPwuC1npwp/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/6S1su3Wk87sVZ6qNaL1wRsc",
+   "playUrl": "zepeto://home/menu/world?custom=E4B465DF",
    "tags": [
     "점프·오비"
    ],
@@ -3383,12 +3947,18 @@
    "likePercent": 0,
    "hate": 1,
    "visitors": 26,
+   "visitCount": 26,
    "recentVisitors": 26,
    "isNew": false,
    "isRecent": true,
    "mapThumbnail": "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/1hOwD3Wk87IVbtQAiM6RrBm/6S1uz3Wk89BVbtQAis6RtND/playMapThumbnailRegular/s240",
+   "screenshots": [
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6RrEN3Wk87FVbtQBLq1lg4t/6RmwB3Wk89CVbtQBML1pynZ/screenshot_1/w642",
+    "https://asset-zepetoful.zepeto.io/1fs1JrKkD4Iv/6Rp513Wk878VbtQBy81q1ta/6RtKb3Wk89MVbtQBym6Rmtb/screenshot_2/w642"
+   ],
    "sourceSection": "recently_published",
    "url": "https://web.zepeto.me/ko/detail/1nrVT3Wk87OVZ6qNWr6RvTR",
+   "playUrl": "zepeto://home/menu/world?custom=18231C2C",
    "tags": [
     "감성·포토"
    ],
