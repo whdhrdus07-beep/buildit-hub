@@ -188,6 +188,12 @@
   .like.empty{color:var(--mint); font-weight:600}
   .kws{display:flex; flex-wrap:wrap; gap:4px}
   .kw{padding:2px 7px; font-size:10.5px; color:#cfd6e6; background:rgba(255,255,255,.055); border:1px solid var(--line); border-radius:6px}
+  .catrow{display:flex; align-items:center; gap:5px; margin-top:1px}
+  .catrow .clbl{flex:none; font-size:10.5px; font-weight:700; color:var(--muted); letter-spacing:.02em}
+  .catrow select{flex:1; min-width:0; padding:5px 26px 5px 8px; font-size:11.5px; border-radius:8px; background-color:var(--bg-soft)}
+  .catrow select.changed{border-color:rgba(164,234,210,.45); color:var(--mint)}
+  .catrow .revert{flex:none; display:grid; place-items:center; width:26px; height:26px; padding:0; font-size:12px; color:var(--mint); background:rgba(164,234,210,.1); border:1px solid rgba(164,234,210,.32); border-radius:7px; cursor:pointer; transition:.15s ease}
+  .catrow .revert:hover{background:rgba(164,234,210,.2)}
   .wactions{display:flex; gap:6px; margin-top:auto; padding-top:3px}
   .wactions .view{
     flex:1; display:inline-flex; align-items:center; justify-content:center; gap:5px; padding:8px 9px;
@@ -370,7 +376,7 @@
     <section class="panel" id="panel-worlds" role="tabpanel" aria-labelledby="tab-worlds">
       <div class="section-head">
         <h2>오늘의 감성 월드</h2>
-        <p>제페토 인기·신규 크리에이터 월드에서 빌드잇 레퍼런스를 골라 저장해 두세요.</p>
+        <p>제페토 인기·신규 크리에이터 월드에서 빌드잇 레퍼런스를 골라 저장해 두세요. 태그는 월드당 한 곳에만 붙고, ★로 저장한 월드는 ★ 저장됨에만 모여요.</p>
         <span class="pill spacer" id="worldCount">—</span>
       </div>
 
@@ -382,6 +388,7 @@
           <button class="chip" data-filter="공포·미스터리" aria-pressed="false">공포·미스터리<span class="n" data-count="공포·미스터리"></span></button>
           <button class="chip" data-filter="일상·롤플레이" aria-pressed="false">일상·롤플레이<span class="n" data-count="일상·롤플레이"></span></button>
           <button class="chip" data-filter="점프·오비" aria-pressed="false">점프·오비<span class="n" data-count="점프·오비"></span></button>
+          <button class="chip" data-filter="__none__" aria-pressed="false" title="카드에서 태그를 뺀 월드">미분류<span class="n" data-count="__none__"></span></button>
         </div>
         <div class="searchrow">
           <div class="searchwrap">
@@ -572,9 +579,13 @@
     ideas: 'builditHub.ideas.v1',
     notes: 'builditHub.notes.v1',
     hidden: 'builditHub.hiddenWorlds.v1',
+    overrides: 'builditHub.categoryOverrides.v1',
     tab:  'builditHub.tab.v1',
   };
   const PAGE_SIZE = 24;
+  /* 월드 카테고리는 4개 중 하나만. '__none__' 은 '태그 빼기(미분류)'. */
+  const CAT_LABELS = ['감성·포토','공포·미스터리','일상·롤플레이','점프·오비'];
+  const NONE_CAT = '__none__';
   const STATUSES = ['아이디어','구상중','제작중','완성'];
   const STATUS_CLASS = {'아이디어':'col-idea','구상중':'col-draft','제작중':'col-making','완성':'col-done'};
   const PRIO_CLASS = {'급함':'urgent','보통':'normal','나중':'later'};
@@ -650,6 +661,7 @@
     rendered: 0,
     hidden: new Set((() => { const h = read(K.hidden, []); return Array.isArray(h) ? h.filter(x => typeof x === 'string') : []; })()),
     saved: new Set(Array.isArray(read(K.saved, [])) ? read(K.saved, []) : []),
+    overrides: (() => { const o = read(K.overrides, {}); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; })(),
     memos: (() => { const m = read(K.memos, {}); return m && typeof m === 'object' && !Array.isArray(m) ? m : {}; })(),
     ideas: read(K.ideas, []),
     notes: read(K.notes, []),
@@ -720,10 +732,27 @@
     }
   }
 
+  /* 카테고리: 복수 태그가 와도 첫 번째 1개만 인정하고, 사용자가 바꾼 값이 있으면 그 값을 쓴다. */
+  const baseCategory = (w) => (Array.isArray(w.tags) && w.tags.filter(Boolean)[0]) || NONE_CAT;
+  const hasOverride = (id) => Object.prototype.hasOwnProperty.call(state.overrides, id);
+  const categoryOf = (w) => (hasOverride(w.mapId) ? (state.overrides[w.mapId] || NONE_CAT) : baseCategory(w));
+  const catLabel = (c) => (!c || c === NONE_CAT) ? '미분류' : c;
+
+  function setCategory(id, value, w) {
+    if (!id) return;
+    const next = CAT_LABELS.includes(value) ? value : NONE_CAT;
+    if (w && next === baseCategory(w)) delete state.overrides[id];
+    else state.overrides[id] = next;
+    write(K.overrides, state.overrides);
+  }
+
   function matchesFilter(w, filter) {
+    const saved = state.saved.has(w.mapId);
+    if (filter === 'saved') return saved;
+    // ★ 저장한 월드는 전체·카테고리 목록에 다시 보이지 않는다.
+    if (saved) return false;
     if (filter === 'all') return true;
-    if (filter === 'saved') return state.saved.has(w.mapId);
-    return Array.isArray(w.tags) && w.tags.includes(filter);
+    return categoryOf(w) === filter;
   }
   function matchesQuery(w, q) {
     if (!q) return true;
@@ -736,8 +765,7 @@
     const img = safeUrl(w.mapThumbnail);
     const isNew = Boolean(w.isNew || w.isRecent);
     const like = Number(w.like) || 0;
-    const tags = Array.isArray(w.tags) ? w.tags : [];
-    const cat = tags[0] || '기타';
+    const cat = categoryOf(w);
     const kws = (Array.isArray(w.keywords) ? w.keywords : []).slice(0,3);
     const saved = state.saved.has(w.mapId);
     const hidden = state.hidden.has(w.mapId);
@@ -750,7 +778,7 @@
           <span class="fallback" ${img ? 'hidden' : ''} aria-hidden="true">🌌</span>
         </a>
         <div class="badges">
-          <span class="badge cat">${esc(cat)}</span>
+          <span class="badge cat">${esc(catLabel(cat))}</span>
           ${isNew ? '<span class="badge new">NEW</span>' : ''}
         </div>
         <button class="savebtn" type="button" data-save="${esc(w.mapId)}" aria-pressed="${saved}" aria-label="${esc(w.mapName)} 저장" title="저장">★</button>
@@ -768,6 +796,14 @@
             ${w.recentVisitors ? `<span class="sep">·</span><span>최근 ${fmtNum(w.recentVisitors)}</span>` : ''}
           </div>
           ${kws.length ? `<div class="kws">${kws.map(k => `<span class="kw">${esc(k)}</span>`).join('')}</div>` : ''}
+          <div class="catrow">
+            <span class="clbl" aria-hidden="true">태그</span>
+            <select data-cat="${esc(w.mapId)}" class="${hasOverride(w.mapId) ? 'changed' : ''}" aria-label="${esc(w.mapName)} 태그 바꾸기" title="잘못 들어간 태그를 다른 태그로 옮기거나 빼기">
+              ${CAT_LABELS.map(c => `<option value="${esc(c)}" ${c === cat ? 'selected' : ''}>${esc(c)}</option>`).join('')}
+              <option value="${NONE_CAT}" ${cat === NONE_CAT ? 'selected' : ''}>태그 빼기 · 미분류</option>
+            </select>
+            ${hasOverride(w.mapId) ? `<button class="revert" type="button" data-catreset="${esc(w.mapId)}" title="원래 태그로 되돌리기" aria-label="${esc(w.mapName)} 원래 태그로 되돌리기">↺</button>` : ''}
+          </div>
           <div class="wactions">
             <a class="view" href="${esc(url)}" target="_blank" rel="noopener noreferrer">제페토에서 보기 ↗</a>
             <button class="memo ${memo ? 'has' : ''}" type="button" data-memo="${esc(w.mapId)}" aria-expanded="false" title="레퍼런스 메모">✎ 메모</button>
@@ -824,18 +860,16 @@
     if (state.error) return;
     const list = currentList();
 
-    // 칩 카운트 (숨긴 월드는 빼고 센다)
+    // 칩 카운트 (숨긴 월드는 빼고, ★ 저장한 월드는 ★ 저장됨에만 센다)
     const visible = state.worlds.filter(w => !state.hidden.has(w.mapId));
-    $$('[data-count]').forEach(el => {
-      const f = el.dataset.count;
-      el.textContent = f === 'saved'
-        ? String(visible.filter(w => state.saved.has(w.mapId)).length)
-        : f === 'all' ? String(visible.length)
-        : String(visible.filter(w => (w.tags||[]).includes(f)).length);
-    });
+    const savedList = visible.filter(w => state.saved.has(w.mapId));
+    const rest = visible.filter(w => !state.saved.has(w.mapId));
+    const counts = { all: rest.length, saved: savedList.length, [NONE_CAT]: rest.filter(w => categoryOf(w) === NONE_CAT).length };
+    CAT_LABELS.forEach(c => { counts[c] = rest.filter(w => categoryOf(w) === c).length; });
+    $$('[data-count]').forEach(el => { el.textContent = String(counts[el.dataset.count] ?? 0); });
     $('#shownCount').textContent = state.showHidden
       ? `${list.length}개 숨김`
-      : `${list.length} / ${visible.length}`;
+      : `${list.length} / ${counts[state.filter] ?? rest.length}`;
 
     const slice = list.slice(0, state.limit);
     grid.innerHTML = slice.map(cardHTML).join('');
@@ -856,28 +890,37 @@
         emptyEl.innerHTML = '<span class="big">🙈</span>숨긴 월드가 없어요. 카드의 숨김을 누르면 여기로 모여요.';
       } else if (state.filter === 'saved') {
         emptyEl.innerHTML = '<span class="big">☆</span>저장한 월드가 아직 없어요. 카드 오른쪽 위 ★를 눌러 모아 보세요.';
+      } else if (state.filter === NONE_CAT) {
+        emptyEl.innerHTML = '<span class="big">🏷️</span>태그에서 뺀 월드가 없어요. 카드의 태그 상자에서 ‘태그 빼기 · 미분류’를 고르면 여기 모여요.';
       } else {
         emptyEl.innerHTML = '<span class="big">🌫️</span>조건에 맞는 월드가 없어요. 필터나 검색어를 바꿔 보세요.';
       }
     }
   }
 
-  // 저장 · 숨김 · 메모 (이벤트 위임)
+  // 저장 · 숨김 · 태그 · 메모 (이벤트 위임)
   grid.addEventListener('click', (ev) => {
     const hideBtn = ev.target.closest('[data-hide]');
     if (hideBtn) { hideWorld(hideBtn.dataset.hide); return; }
     const restoreBtn = ev.target.closest('[data-restore]');
     if (restoreBtn) { restoreWorld(restoreBtn.dataset.restore); return; }
+    const catReset = ev.target.closest('[data-catreset]');
+    if (catReset) {
+      delete state.overrides[catReset.dataset.catreset];
+      write(K.overrides, state.overrides);
+      renderWorlds();
+      toast('원래 태그로 되돌렸어요');
+      return;
+    }
     const saveBtn = ev.target.closest('[data-save]');
     if (saveBtn) {
       const id = saveBtn.dataset.save;
-      if (state.saved.has(id)) { state.saved.delete(id); saveBtn.setAttribute('aria-pressed','false'); toast('저장을 풀었어요'); }
-      else { state.saved.add(id); saveBtn.setAttribute('aria-pressed','true'); toast('★ 저장했어요'); }
+      const wasSaved = state.saved.has(id);
+      if (wasSaved) state.saved.delete(id); else state.saved.add(id);
       write(K.saved, [...state.saved]);
-      if (state.filter === 'saved') renderWorlds();
-      else $$('[data-count]').forEach(el => {
-        if (el.dataset.count === 'saved') el.textContent = String(state.saved.size);
-      });
+      // 저장한 월드는 지금 보던 목록에서 사라지고 ★ 저장됨으로 모이고, 해제하면 제자리로 돌아온다.
+      renderWorlds();
+      toast(wasSaved ? '저장을 풀었어요 · 원래 태그로 돌아왔어요' : '★ 저장했어요 · ★ 저장됨에서 볼 수 있어요');
       return;
     }
     const memoBtn = ev.target.closest('[data-memo]');
@@ -891,6 +934,19 @@
   });
 
   let memoDebounce = null;
+  /* 태그 바꾸기 · 미분류로 빼기 */
+  grid.addEventListener('change', (ev) => {
+    const sel = ev.target.closest('[data-cat]');
+    if (!sel) return;
+    const id = sel.dataset.cat;
+    const w = state.worlds.find(x => x.mapId === id);
+    const value = CAT_LABELS.includes(sel.value) ? sel.value : NONE_CAT;
+    setCategory(id, value, w);
+    renderWorlds();
+    toast(value === NONE_CAT
+      ? '태그에서 뺐어요 · 미분류에서 볼 수 있어요'
+      : `‘${value}’ 태그로 옮겼어요`);
+  });
   grid.addEventListener('input', (ev) => {
     const ta = ev.target.closest('[data-memobox] textarea');
     if (!ta) return;
@@ -1240,6 +1296,7 @@
       exportedAt: new Date().toISOString(),
       saved: [...state.saved],
       hiddenWorlds: [...state.hidden],
+      categoryOverrides: state.overrides,
       memos: state.memos,
       ideas: state.ideas,
       notes: state.notes,
@@ -1272,10 +1329,16 @@
       const memos = data.memos && typeof data.memos === 'object' ? data.memos : null;
       const saved = Array.isArray(data.saved) ? data.saved.filter(s => typeof s === 'string') : null;
       const hiddenWorlds = Array.isArray(data.hiddenWorlds) ? data.hiddenWorlds.filter(s => typeof s === 'string') : null;
-      if (!ideas && !notes && !memos && !saved && !hiddenWorlds) throw new Error('담긴 내용이 없어요');
-      if (!confirm('지금 이 브라우저의 저장·메모·아이디어·수정 메모·숨김 목록을 백업 파일 내용으로 바꿀까요?')) return;
+      const overrides = data.categoryOverrides && typeof data.categoryOverrides === 'object' && !Array.isArray(data.categoryOverrides)
+        ? Object.fromEntries(Object.entries(data.categoryOverrides)
+            .filter(([k, v]) => typeof k === 'string' && k)
+            .map(([k, v]) => [k, CAT_LABELS.includes(v) ? v : NONE_CAT]))
+        : null;
+      if (!ideas && !notes && !memos && !saved && !hiddenWorlds && !overrides) throw new Error('담긴 내용이 없어요');
+      if (!confirm('지금 이 브라우저의 저장·태그 변경·메모·아이디어·수정 메모·숨김 목록을 백업 파일 내용으로 바꿀까요?')) return;
       if (saved) { state.saved = new Set(saved); write(K.saved, [...state.saved]); }
       if (hiddenWorlds) { state.hidden = new Set(hiddenWorlds); write(K.hidden, [...state.hidden]); }
+      if (overrides) { state.overrides = overrides; write(K.overrides, state.overrides); }
       if (memos) { state.memos = memos; write(K.memos, state.memos); }
       if (ideas) { state.ideas = ideas; write(K.ideas, state.ideas); }
       if (notes) { state.notes = notes; write(K.notes, state.notes); }
