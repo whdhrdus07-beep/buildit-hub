@@ -49,6 +49,12 @@
     border-bottom:1px solid var(--line-soft);
   }
   .topbar{display:flex; align-items:center; gap:12px; min-height:var(--header-h); padding:10px 0}
+  .famrow{display:flex; flex-wrap:wrap; align-items:center; gap:5px; padding-top:9px; font:600 11.5px var(--body)}
+  .famrow .ft{font-size:10px; letter-spacing:.08em; color:#69738c; margin-right:2px}
+  .famrow a{display:inline-flex; align-items:center; gap:4px; height:24px; padding:0 9px; border-radius:999px; border:1px solid var(--line-soft); background:rgba(255,255,255,.03); color:var(--ink-soft); text-decoration:none}
+  .famrow a:hover{border-color:var(--lilac); color:#fff}
+  .famrow a.on{color:#0d0f14; font-weight:750; border-color:transparent; background:linear-gradient(160deg,var(--lilac),#8f7bff)}
+  @media(max-width:560px){ .famrow .ft{display:none} .famrow a{height:22px; padding:0 8px; font-size:11px} }
   .brand{display:flex; align-items:center; gap:11px; min-width:0; margin-right:auto}
   .logo{
     flex:none; display:grid; place-items:center; width:38px; height:38px; border-radius:12px;
@@ -355,6 +361,12 @@
 <body>
 
 <header class="top">
+  <div class="wrap famrow" role="navigation" aria-label="패밀리 사이트">
+    <span class="ft">패밀리</span>
+    <a href="https://whdhrdus07-beep.github.io/free-hub/">🎁 무료 허브</a>
+    <a class="on" href="./" aria-current="page">🗺️ 빌드잇 허브</a>
+    <a href="https://whdhrdus07-beep.github.io/cut-atelier/">🎬 컷 아틀리에</a>
+  </div>
   <div class="wrap topbar">
     <div class="brand">
       <div class="logo" aria-hidden="true">🧩</div>
@@ -536,6 +548,7 @@
         <span class="ft">패밀리 사이트</span>
         <span class="here" aria-current="page">빌드잇 허브</span>
         <a href="https://whdhrdus07-beep.github.io/free-hub/">무료 정보 허브</a>
+        <a href="https://whdhrdus07-beep.github.io/cut-atelier/">컷 아틀리에</a>
         <a href="https://whdhrdus07-beep.github.io/kkoma-promptkit/">꼬마 프롬프트 제조기</a>
         <a href="https://hwani-portfolio.vercel.app">포트폴리오</a>
       </nav>
