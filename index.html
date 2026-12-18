@@ -373,7 +373,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 #hwaniOwnerToast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){#hwaniOwnerToast{transition:none}}
 #hwaniOwnerBadge{
-  position:fixed;right:16px;bottom:108px;z-index:9990;box-sizing:border-box;
+  position:fixed;right:16px;bottom:60px;z-index:9990;box-sizing:border-box;
   display:inline-flex;align-items:center;gap:5px;margin:0;
   padding:5px 11px;border-radius:999px;-webkit-appearance:none;appearance:none;
   border:1px solid rgba(231,215,95,.55);background:rgba(19,24,33,.92);color:#f4ecb8;
@@ -393,7 +393,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 }
 #hwaniOwnerBadge:hover::after,#hwaniOwnerBadge:focus-visible::after{opacity:1;transform:translateY(0)}
 @media (max-width:420px){
-  #hwaniOwnerBadge{right:12px;bottom:100px;padding:4px 10px;font-size:11px}
+  #hwaniOwnerBadge{right:12px;bottom:56px;padding:4px 10px;font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){#hwaniOwnerBadge,#hwaniOwnerBadge::after{transition:none}}
 </style>
@@ -423,8 +423,9 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       </div>
     </div>
     <div class="backup">
-      <button class="btn" id="exportBtn" title="저장·메모·아이디어·수정 메모를 JSON 파일로 내보내기"><span class="icon">⤓</span><span class="label">백업 내보내기</span></button>
-      <button class="btn" id="importBtn" title="내보낸 JSON 백업 파일 가져오기"><span class="icon">⤒</span><span class="label">가져오기</span></button>
+      <button class="btn" id="atelierSyncBtn" type="button" title="구글 시트 1클릭 동기화 · JSON 파일 백업/불러오기"><span class="icon" aria-hidden="true">🔄</span><span class="label">동기화</span></button>
+      <button id="exportBtn" type="button" style="display:none" aria-hidden="true" tabindex="-1"></button>
+      <button id="importBtn" type="button" style="display:none" aria-hidden="true" tabindex="-1"></button>
       <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>
   </div>
@@ -1790,8 +1791,6 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 </script>
 <!-- ATELIER_SYNC_WIDGET -->
 <style>
-#atelierSyncBtn{position:fixed;right:16px;bottom:16px;z-index:9990;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(19,24,33,.92);color:#eef2f7;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.32);backdrop-filter:blur(8px);font-family:inherit}
-#atelierSyncBtn:hover{transform:translateY(-1px);border-color:#ff9d2e}
 #atelierSyncModal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.58);padding:16px}
 #atelierSyncModal.open{display:flex}
 .as-card{width:100%;max-width:380px;background:#151a23;color:#eef2f7;border:1px solid #2b3547;border-radius:16px;padding:18px;box-shadow:0 18px 48px rgba(0,0,0,.5);font-family:inherit}
@@ -1807,7 +1806,6 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 .as-btn.down{background:#232c3b;color:#eef2f7;border:1px solid #334157}
 .as-status{margin-top:10px;font-size:12px;color:#9aa7ba;min-height:18px;line-height:1.45}
 </style>
-<button id="atelierSyncBtn" type="button" title="구글 시트 1클릭 동기화">🔄 동기화</button>
 <div id="atelierSyncModal" role="dialog" aria-modal="true" aria-label="아틀리에 동기화">
   <div class="as-card">
     <div class="as-head">
@@ -1877,6 +1875,22 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   <div id="asMasterStatus" class="as-status"></div>
 </div>
 <!-- /ATELIER_MASTER_SYNC -->
+<style>
+.as-json{border-top:1px solid #2b3547;margin-top:16px;padding-top:14px}
+.as-json-h{font-size:13px;font-weight:800;color:#eef2f7;margin:0 0 6px}
+.as-json-h span{font-size:11px;font-weight:600;color:#7f8da3}
+.as-json-row{display:flex;gap:8px}
+.as-json-row .as-btn{flex:1 1 0;width:auto;min-width:0;margin-top:0;padding:10px 8px;background:#232c3b;color:#eef2f7;border:1px solid #334157;white-space:nowrap}
+.as-json-row .as-btn:hover{border-color:#ff9d2e}
+</style>
+<div class="as-json">
+  <div class="as-json-h">📄 JSON 파일 백업 · 불러오기 <span>(로컬 보관)</span></div>
+  <p class="as-desc" style="margin-bottom:9px">인터넷 없이 이 기기에 JSON 파일로 저장해 두거나, 내보낸 파일을 다시 불러와 되돌려요.</p>
+  <div class="as-json-row">
+    <button class="as-btn" id="asJsonExport" type="button" title="저장·메모·아이디어·수정 메모를 JSON 파일로 내보내기">⤓ 파일로 백업</button>
+    <button class="as-btn" id="asJsonImport" type="button" title="내보낸 JSON 백업 파일 가져오기">⤒ 파일 불러오기</button>
+  </div>
+</div>
   </div>
 </div>
 <script>
@@ -2414,6 +2428,13 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   });
 
   if(btn) btn.addEventListener("click", function(){ setTimeout(mRefreshInfo, 0); });
+  /* ── JSON 파일 백업·불러오기: 모달을 닫고 기존 내보내기/가져오기 핸들러를 그대로 실행해요 ── */
+  var asJsonExp = document.getElementById("asJsonExport");
+  var asJsonImp = document.getElementById("asJsonImport");
+  var asRealExp = document.getElementById("exportBtn") || document.getElementById("btnExport");
+  var asRealImp = document.getElementById("importBtn") || document.getElementById("btnImport");
+  if(asJsonExp && asRealExp) asJsonExp.addEventListener("click", function(){ modal.classList.remove("open"); asRealExp.click(); });
+  if(asJsonImp && asRealImp) asJsonImp.addEventListener("click", function(){ modal.classList.remove("open"); asRealImp.click(); });
   /* ── MASTER_SYNC_END ── */
 })();
 </script>
@@ -2813,7 +2834,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 
   function css(){
     return ""
-    + "#hwaniFeedbackBtn{position:fixed;right:16px;bottom:64px;z-index:9990;display:inline-flex;align-items:center;gap:6px;"
+    + "#hwaniFeedbackBtn{position:fixed;right:16px;bottom:16px;z-index:9990;display:inline-flex;align-items:center;gap:6px;"
     + "padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(19,24,33,.92);color:#eef2f7;"
     + "font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.32);backdrop-filter:blur(8px);"
     + "font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR',sans-serif}"
@@ -2845,7 +2866,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     + ".hwfb-status{min-height:18px;margin-top:10px;font-size:12px;line-height:1.45;color:#9aa7ba}"
     + ".hwfb-status.ok{color:#8ee6a8}"
     + ".hwfb-status.bad{color:#ff8b8b}"
-    + "@media (max-width:420px){#hwaniFeedbackBtn{right:12px;bottom:60px;padding:8px 12px;font-size:12px}}";
+    + "@media (max-width:420px){#hwaniFeedbackBtn{right:12px;bottom:16px;padding:8px 12px;font-size:12px}}";
   }
 
   function build(){
