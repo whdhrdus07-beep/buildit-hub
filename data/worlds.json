@@ -40,7 +40,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-18T22:02:01+09:00",
-   "createdAt": "2026-12-18T19:24:54+09:00"
+   "createdAt": "2026-12-18T19:24:54+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.suwmeta02.jumpworld@ec676a81d5e752a7cec5c04a709e61b3",
@@ -76,7 +78,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-18T12:19:04+09:00",
-   "createdAt": "2026-12-08T19:08:38+09:00"
+   "createdAt": "2026-12-08T19:08:38+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.hexa.Iran.persepolis@c5dfc8ba48d6f9fed45df35966d8b235",
@@ -103,11 +107,13 @@
    "url": "https://web.zepeto.me/ko/detail/com.hexa.Iran.persepolis@c5dfc8ba48d6f9fed45df35966d8b235",
    "playUrl": "zepeto://home/menu/world?new_world=com.hexa.Iran.persepolis",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [],
    "publishedAt": "2026-12-18T16:03:27+09:00",
-   "createdAt": "2026-12-18T12:18:58+09:00"
+   "createdAt": "2026-12-18T12:18:58+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.noon0f15.TheLostMysticStarlightGarden@0345a5bfd7d5cf9c674826843f46ac8c",
@@ -142,7 +148,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-18T13:11:08+09:00",
-   "createdAt": "2026-12-18T13:11:08+09:00"
+   "createdAt": "2026-12-18T13:11:08+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.iraem.world041@cb31bcb361def5e48bc84b92e7e69b68",
@@ -176,7 +184,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-17T10:01:27+09:00",
-   "createdAt": "2026-12-17T10:01:27+09:00"
+   "createdAt": "2026-12-17T10:01:27+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "yhSHD3wK879tJl6YBeiksYF",
@@ -211,7 +221,9 @@
     "꽃"
    ],
    "publishedAt": "2023-07-10T16:09:13+09:00",
-   "createdAt": "2023-07-08T00:46:15+09:00"
+   "createdAt": "2023-07-08T00:46:15+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1Yp573Wk87IVczb1vS6Rmwi",
@@ -245,7 +257,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-15T16:24:27+09:00",
-   "createdAt": "2023-01-17T23:43:02+09:00"
+   "createdAt": "2023-01-17T23:43:02+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "WYoWq3wK87XsD6N3IYDRzTb",
@@ -277,7 +291,9 @@
    ],
    "keywords": [],
    "publishedAt": "2021-07-30T07:52:07+09:00",
-   "createdAt": "2021-06-13T05:00:41+09:00"
+   "createdAt": "2021-06-13T05:00:41+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.ren.chiikawatomo@69a320abf9fc9acbe2961d31b7c1460a",
@@ -310,7 +326,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-18T15:50:13+09:00",
-   "createdAt": "2026-12-01T12:52:38+09:00"
+   "createdAt": "2026-12-01T12:52:38+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.uniplaystudio.hoppingtour2@9e83818ea18784b292279cd37e063d19",
@@ -344,7 +362,9 @@
     "바다"
    ],
    "publishedAt": "2026-12-17T23:07:20+09:00",
-   "createdAt": "2026-12-11T17:19:17+09:00"
+   "createdAt": "2026-12-11T17:19:17+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "3GuDq3wK87qsGOYvUiy7p9z",
@@ -379,7 +399,9 @@
     "꽃"
    ],
    "publishedAt": "2021-09-01T15:34:34+09:00",
-   "createdAt": "2021-08-11T21:03:03+09:00"
+   "createdAt": "2021-08-11T21:03:03+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "jxt1g3wK87PsCH7dpbGeXmq",
@@ -411,7 +433,9 @@
    ],
    "keywords": [],
    "publishedAt": "2021-07-15T23:16:51+09:00",
-   "createdAt": "2021-07-02T23:10:56+09:00"
+   "createdAt": "2021-07-02T23:10:56+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "8IqU43wK87cueNnjXx65rRU",
@@ -447,7 +471,9 @@
     "밤"
    ],
    "publishedAt": "2024-06-20T19:35:41+09:00",
-   "createdAt": "2024-01-04T18:23:00+09:00"
+   "createdAt": "2024-01-04T18:23:00+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "PWg0i3Wk87fVdOcm70S7uSm",
@@ -478,7 +504,9 @@
     "카페"
    ],
    "publishedAt": "2026-12-18T19:36:32+09:00",
-   "createdAt": "2026-12-09T19:32:53+09:00"
+   "createdAt": "2026-12-09T19:32:53+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "nilPN3wK87XtvDhI3IIutBj",
@@ -510,7 +538,9 @@
    ],
    "keywords": [],
    "publishedAt": "2023-02-14T14:30:55+09:00",
-   "createdAt": "2022-11-26T17:31:14+09:00"
+   "createdAt": "2022-11-26T17:31:14+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.codeler.starz@6e2527c6ed3994cc69af882161ac0178",
@@ -543,7 +573,9 @@
     "아이돌"
    ],
    "publishedAt": "2026-12-17T19:21:34+09:00",
-   "createdAt": "2026-11-27T15:48:25+09:00"
+   "createdAt": "2026-11-27T15:48:25+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "f1DBb3wK876tR3pJD0S0UQb",
@@ -575,7 +607,9 @@
    ],
    "keywords": [],
    "publishedAt": "2023-10-06T16:08:22+09:00",
-   "createdAt": "2023-09-27T19:58:54+09:00"
+   "createdAt": "2023-09-27T19:58:54+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1qLkA3wK87cvjHfWd5z1Xv3",
@@ -607,7 +641,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-05-19T16:08:26+09:00",
-   "createdAt": "2025-03-21T21:17:41+09:00"
+   "createdAt": "2025-03-21T21:17:41+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "Px81K3wK87cuFQnPrk2OkmR",
@@ -642,7 +678,9 @@
     "밤"
    ],
    "publishedAt": "2025-03-25T21:05:31+09:00",
-   "createdAt": "2023-02-10T21:42:37+09:00"
+   "createdAt": "2023-02-10T21:42:37+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "cWpzm3wK87durNL8OjPMa79",
@@ -678,7 +716,9 @@
     "아이돌"
    ],
    "publishedAt": "2024-10-24T16:44:24+09:00",
-   "createdAt": "2024-10-21T11:32:09+09:00"
+   "createdAt": "2024-10-21T11:32:09+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "eqCI03wK87dukxpY0uvnGsT",
@@ -712,7 +752,9 @@
     "포토존"
    ],
    "publishedAt": "2024-08-13T17:18:34+09:00",
-   "createdAt": "2024-05-06T03:05:21+09:00"
+   "createdAt": "2024-05-06T03:05:21+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "Fk9Kx3wK8aVtZKG0kQkI9EP",
@@ -745,7 +787,9 @@
     "크리스마스"
    ],
    "publishedAt": "2024-01-02T21:20:48+09:00",
-   "createdAt": "2023-03-26T17:28:24+09:00"
+   "createdAt": "2023-03-26T17:28:24+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "VdOd43wK87XtqmjmJPmVymx",
@@ -776,7 +820,9 @@
     "포토존"
    ],
    "publishedAt": "2022-12-20T18:14:48+09:00",
-   "createdAt": "2022-11-23T16:38:34+09:00"
+   "createdAt": "2022-11-23T16:38:34+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.uniplaystudio.skatingforest@5b46aa3492ddb9baaef2ca1137384d18",
@@ -810,7 +856,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-17T23:07:31+09:00",
-   "createdAt": "2026-12-08T11:51:48+09:00"
+   "createdAt": "2026-12-08T11:51:48+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "hxAkD3wK88AsOW94nk8FLRg",
@@ -842,7 +890,9 @@
    ],
    "keywords": [],
    "publishedAt": "2021-11-21T16:19:46+09:00",
-   "createdAt": "2021-10-05T06:19:44+09:00"
+   "createdAt": "2021-10-05T06:19:44+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "F32fP3wK887sVsJfaGzdJ3y",
@@ -877,7 +927,9 @@
     "학교"
    ],
    "publishedAt": "2022-01-30T14:38:23+09:00",
-   "createdAt": "2021-07-02T23:22:25+09:00"
+   "createdAt": "2021-07-02T23:22:25+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "8316a3wK87msVQybvdtOldN",
@@ -909,7 +961,9 @@
    ],
    "keywords": [],
    "publishedAt": "2022-02-04T11:50:45+09:00",
-   "createdAt": "2021-05-06T20:40:29+09:00"
+   "createdAt": "2021-05-06T20:40:29+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "XuuEY3wK87XuRQQZWhAK0RZ",
@@ -944,7 +998,9 @@
     "카페"
    ],
    "publishedAt": "2025-08-05T12:07:24+09:00",
-   "createdAt": "2023-04-20T16:31:47+09:00"
+   "createdAt": "2023-04-20T16:31:47+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "3UkyI3wK87IsxJ0IrDpEkc4",
@@ -979,7 +1035,9 @@
     "바다"
    ],
    "publishedAt": "2021-05-26T00:09:07+09:00",
-   "createdAt": "2021-05-08T06:01:52+09:00"
+   "createdAt": "2021-05-08T06:01:52+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "Qrsc83wK870vcx16H825w5e",
@@ -1013,7 +1071,9 @@
     "학교"
    ],
    "publishedAt": "2026-03-04T16:44:03+09:00",
-   "createdAt": "2022-08-21T19:09:42+09:00"
+   "createdAt": "2022-08-21T19:09:42+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "Ja1i43wK87cufrt1qNKeO90",
@@ -1044,7 +1104,9 @@
    ],
    "keywords": [],
    "publishedAt": "2024-06-21T19:40:21+09:00",
-   "createdAt": "2024-06-12T10:15:37+09:00"
+   "createdAt": "2024-06-12T10:15:37+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "IRcgH3wK87HtYf0P6AEi3Gl",
@@ -1078,7 +1140,9 @@
     "포토존"
    ],
    "publishedAt": "2024-08-09T18:19:32+09:00",
-   "createdAt": "2022-03-21T23:15:23+09:00"
+   "createdAt": "2022-03-21T23:15:23+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "bsRCp3wK87Xv2fZUPyRXN09",
@@ -1114,7 +1178,9 @@
     "크리스마스"
    ],
    "publishedAt": "2025-11-18T17:43:39+09:00",
-   "createdAt": "2022-12-07T22:43:50+09:00"
+   "createdAt": "2022-12-07T22:43:50+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "IBbKA3wK87Su8MC7bpfpPEJ",
@@ -1146,7 +1212,9 @@
    ],
    "keywords": [],
    "publishedAt": "2024-04-03T20:31:33+09:00",
-   "createdAt": "2024-02-08T21:48:01+09:00"
+   "createdAt": "2024-02-08T21:48:01+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "jAvHP3wK88NsYQpUBqLM8L1",
@@ -1180,7 +1248,9 @@
     "바다"
    ],
    "publishedAt": "2022-03-14T22:42:29+09:00",
-   "createdAt": "2022-03-02T00:38:31+09:00"
+   "createdAt": "2022-03-02T00:38:31+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "4HM3Q3wK87duEQPRgibBpZH",
@@ -1212,7 +1282,9 @@
    ],
    "keywords": [],
    "publishedAt": "2025-03-14T01:35:02+09:00",
-   "createdAt": "2022-07-29T19:50:36+09:00"
+   "createdAt": "2022-07-29T19:50:36+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.hage.hageworld@a159f7e6e43c002d38c6e84c946c2eed",
@@ -1247,7 +1319,9 @@
     "파티"
    ],
    "publishedAt": "2026-12-17T12:04:20+09:00",
-   "createdAt": "2026-10-05T18:57:54+09:00"
+   "createdAt": "2026-10-05T18:57:54+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "6Rxbm3Wk88dVOgoW8h1hQTy",
@@ -1283,7 +1357,9 @@
     "꽃"
    ],
    "publishedAt": "2026-07-10T18:09:33+09:00",
-   "createdAt": "2023-08-08T20:41:01+09:00"
+   "createdAt": "2023-08-08T20:41:01+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "RbURR3Wk87LVd0VNj16Rp1O",
@@ -1315,7 +1391,9 @@
     "파티"
    ],
    "publishedAt": "2026-12-15T17:41:42+09:00",
-   "createdAt": "2023-10-31T18:35:01+09:00"
+   "createdAt": "2023-10-31T18:35:01+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1pzpP3Wk876VdInRzk1sADe",
@@ -1349,7 +1427,9 @@
     "포토존"
    ],
    "publishedAt": "2026-12-17T21:38:20+09:00",
-   "createdAt": "2025-05-15T13:16:49+09:00"
+   "createdAt": "2025-05-15T13:16:49+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6RvW23Wk875VcccZ4H6Rms3",
@@ -1382,7 +1462,9 @@
     "파티"
    ],
    "publishedAt": "2026-12-09T19:00:16+09:00",
-   "createdAt": "2023-05-26T10:52:42+09:00"
+   "createdAt": "2023-05-26T10:52:42+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "5mb7x3wK876tUJt1kxl3pCB",
@@ -1413,7 +1495,9 @@
    ],
    "keywords": [],
    "publishedAt": "2023-11-08T17:50:51+09:00",
-   "createdAt": "2023-08-23T21:23:46+09:00"
+   "createdAt": "2023-08-23T21:23:46+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "hrrHq3wK889tBnfnnm6rKfH",
@@ -1447,7 +1531,9 @@
     "포토존"
    ],
    "publishedAt": "2023-04-17T16:12:24+09:00",
-   "createdAt": "2021-05-23T13:16:56+09:00"
+   "createdAt": "2021-05-23T13:16:56+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.japan.illumination@b367360b022ce7f31cdc8a037d3fb95a",
@@ -1482,7 +1568,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-15T11:56:26+09:00",
-   "createdAt": "2026-12-07T16:28:30+09:00"
+   "createdAt": "2026-12-07T16:28:30+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "bW6NU3wK87cubXkXMuhhS5Y",
@@ -1517,7 +1605,9 @@
     "아이돌"
    ],
    "publishedAt": "2024-07-31T20:38:05+09:00",
-   "createdAt": "2022-03-14T23:05:39+09:00"
+   "createdAt": "2022-03-14T23:05:39+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "LEV5r3wK88ssLTXZvdvuu3U",
@@ -1552,7 +1642,9 @@
     "바다"
    ],
    "publishedAt": "2021-10-19T14:56:25+09:00",
-   "createdAt": "2021-04-28T04:18:07+09:00"
+   "createdAt": "2021-04-28T04:18:07+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "X0nty3wK879tEv894B5urWk",
@@ -1586,7 +1678,9 @@
     "드림코어"
    ],
    "publishedAt": "2024-01-12T04:52:10+09:00",
-   "createdAt": "2023-05-17T17:29:10+09:00"
+   "createdAt": "2023-05-17T17:29:10+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "J4b6h3wK87rtrzS3V9zGX5e",
@@ -1615,7 +1709,9 @@
    ],
    "keywords": [],
    "publishedAt": "2023-01-05T16:08:35+09:00",
-   "createdAt": "2022-12-31T16:41:14+09:00"
+   "createdAt": "2022-12-31T16:41:14+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "KBoHx3wK873t0wa8GYieMOX",
@@ -1643,14 +1739,16 @@
    "url": "https://web.zepeto.me/ko/detail/KBoHx3wK873t0wa8GYieMOX",
    "playUrl": "zepeto://home/menu/world?custom=C07149A7",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [
     "한옥",
     "꽃"
    ],
    "publishedAt": "2022-03-23T20:16:53+09:00",
-   "createdAt": "2022-03-19T18:27:57+09:00"
+   "createdAt": "2022-03-19T18:27:57+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "ofYNg3wK87Xt3s0OdpuKfWD",
@@ -1678,11 +1776,13 @@
    "url": "https://web.zepeto.me/ko/detail/ofYNg3wK87Xt3s0OdpuKfWD",
    "playUrl": "zepeto://home/menu/world?custom=A708D393",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [],
    "publishedAt": "2022-04-21T17:56:33+09:00",
-   "createdAt": "2022-04-12T22:10:55+09:00"
+   "createdAt": "2022-04-12T22:10:55+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "ecFNF3wK892tbUtnjTyYxxt",
@@ -1716,7 +1816,9 @@
     "포토존"
    ],
    "publishedAt": "2022-07-19T15:11:49+09:00",
-   "createdAt": "2022-01-07T23:13:04+09:00"
+   "createdAt": "2022-01-07T23:13:04+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "AOrU63wK88dt58EqjJlNwru",
@@ -1750,7 +1852,9 @@
     "학교"
    ],
    "publishedAt": "2022-05-26T06:49:11+09:00",
-   "createdAt": "2022-01-08T03:44:33+09:00"
+   "createdAt": "2022-01-08T03:44:33+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6Rms23Wk884VQcfgeR1lji5",
@@ -1784,7 +1888,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-07-30T19:12:19+09:00",
-   "createdAt": "2022-12-05T03:57:38+09:00"
+   "createdAt": "2022-12-05T03:57:38+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1q1ty3Wk88KVbbzaRk1pxEY",
@@ -1818,7 +1924,9 @@
     "포토존"
    ],
    "publishedAt": "2026-12-15T17:55:09+09:00",
-   "createdAt": "2026-11-02T15:47:38+09:00"
+   "createdAt": "2026-11-02T15:47:38+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.berry.japan@c06fb43ce1aaa1095776f8584908b228",
@@ -1851,7 +1959,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-16T18:19:12+09:00",
-   "createdAt": "2026-10-27T13:50:15+09:00"
+   "createdAt": "2026-10-27T13:50:15+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "NSN1E3Wk878Vd0kqHp1s7cQ",
@@ -1883,7 +1993,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-17T20:22:49+09:00",
-   "createdAt": "2024-02-14T10:20:07+09:00"
+   "createdAt": "2024-02-14T10:20:07+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "PjFYT3wK88vt4iLj9H6z39V",
@@ -1917,7 +2029,9 @@
     "학교"
    ],
    "publishedAt": "2022-05-02T10:50:27+09:00",
-   "createdAt": "2020-09-15T13:33:44+09:00"
+   "createdAt": "2020-09-15T13:33:44+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "7zCtM3wK88AsXcL8wetIpz0",
@@ -1949,7 +2063,9 @@
    ],
    "keywords": [],
    "publishedAt": "2022-02-17T17:58:28+09:00",
-   "createdAt": "2022-01-27T03:02:37+09:00"
+   "createdAt": "2022-01-27T03:02:37+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "VAdEG3wK874sIjZKgHUCs3p",
@@ -1983,7 +2099,9 @@
     "바다"
    ],
    "publishedAt": "2021-11-16T22:29:13+09:00",
-   "createdAt": "2021-08-10T00:27:33+09:00"
+   "createdAt": "2021-08-10T00:27:33+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "3H86w3wK87Ru37qVu1cBslR",
@@ -2015,7 +2133,9 @@
    ],
    "keywords": [],
    "publishedAt": "2024-02-22T19:14:10+09:00",
-   "createdAt": "2022-01-28T01:38:17+09:00"
+   "createdAt": "2022-01-28T01:38:17+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "ClbI73wK88dt4px7w2Yfs8Z",
@@ -2049,7 +2169,9 @@
     "학교"
    ],
    "publishedAt": "2022-05-09T18:00:04+09:00",
-   "createdAt": "2022-04-30T01:11:00+09:00"
+   "createdAt": "2022-04-30T01:11:00+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "vYT1V3wK879tNh8ByYVfvxw",
@@ -2083,7 +2205,9 @@
     "포토존"
    ],
    "publishedAt": "2023-09-16T15:05:22+09:00",
-   "createdAt": "2023-08-18T18:23:09+09:00"
+   "createdAt": "2023-08-18T18:23:09+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "X96ht3wK88dt4Mj94rDHuPH",
@@ -2117,7 +2241,9 @@
     "포토존"
    ],
    "publishedAt": "2022-05-12T22:13:28+09:00",
-   "createdAt": "2022-05-03T22:39:50+09:00"
+   "createdAt": "2022-05-03T22:39:50+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.iraem.world019@4c8393fbb116471846d00cfe277ae72f",
@@ -2148,7 +2274,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-18T16:02:02+09:00",
-   "createdAt": "2026-05-01T16:00:22+09:00"
+   "createdAt": "2026-05-01T16:00:22+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "EZpk93wK899tmvvjSICz7YQ",
@@ -2182,7 +2310,9 @@
     "바다"
    ],
    "publishedAt": "2022-11-09T15:18:16+09:00",
-   "createdAt": "2022-04-10T02:21:37+09:00"
+   "createdAt": "2022-04-10T02:21:37+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "LllBS3wK87NthpDuJBHYzUY",
@@ -2216,7 +2346,9 @@
     "포토존"
    ],
    "publishedAt": "2022-09-16T19:13:45+09:00",
-   "createdAt": "2022-09-07T22:16:48+09:00"
+   "createdAt": "2022-09-07T22:16:48+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "xdYDj3wK87duzFChqHgFcff",
@@ -2251,7 +2383,9 @@
     "밤"
    ],
    "publishedAt": "2025-01-15T19:45:50+09:00",
-   "createdAt": "2023-03-17T20:33:23+09:00"
+   "createdAt": "2023-03-17T20:33:23+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "aDOaB3wK89ht3eC9vWuJunM",
@@ -2283,7 +2417,9 @@
    ],
    "keywords": [],
    "publishedAt": "2022-04-19T14:08:56+09:00",
-   "createdAt": "2022-01-23T23:09:26+09:00"
+   "createdAt": "2022-01-23T23:09:26+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.uviskat.NorthpoleBlvd@7682571db744ba97a498278c894ed12f",
@@ -2317,7 +2453,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-18T16:08:29+09:00",
-   "createdAt": "2026-12-16T16:29:02+09:00"
+   "createdAt": "2026-12-16T16:29:02+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.hexa.greenland@c52463031ac2797659e6b4f2b654a5cc",
@@ -2350,7 +2488,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-14T16:04:38+09:00",
-   "createdAt": "2026-12-14T16:04:38+09:00"
+   "createdAt": "2026-12-14T16:04:38+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.ronny.trainwinter@0c315ead9f7446d765b5212cf2dd559a",
@@ -2383,7 +2523,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-14T12:41:39+09:00",
-   "createdAt": "2026-12-14T12:41:39+09:00"
+   "createdAt": "2026-12-14T12:41:39+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.zen.huntrix@a4b73cb8f65dc44e8aa7f9c33c3d73ee",
@@ -2413,7 +2555,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-16T13:48:39+09:00",
-   "createdAt": "2025-07-18T14:51:27+09:00"
+   "createdAt": "2025-07-18T14:51:27+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "6Rxbm3Wk870VdJYYtU1wPo3",
@@ -2445,7 +2589,9 @@
     "바다"
    ],
    "publishedAt": "2026-12-17T20:37:56+09:00",
-   "createdAt": "2024-05-12T03:55:18+09:00"
+   "createdAt": "2024-05-12T03:55:18+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1nrVj3Wk870VdIfNoE6S41D",
@@ -2476,7 +2622,9 @@
     "포토존"
    ],
    "publishedAt": "2026-12-17T20:15:27+09:00",
-   "createdAt": "2025-07-05T18:23:39+09:00"
+   "createdAt": "2025-07-05T18:23:39+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6QpJa3Wk87LVd1CtDP6Rzni",
@@ -2507,7 +2655,9 @@
     "파티"
    ],
    "publishedAt": "2026-12-15T16:41:03+09:00",
-   "createdAt": "2023-08-15T22:31:33+09:00"
+   "createdAt": "2023-08-15T22:31:33+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1lg4t3Wk878VdInJv06S1sO",
@@ -2541,7 +2691,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-17T20:07:54+09:00",
-   "createdAt": "2025-12-15T18:47:04+09:00"
+   "createdAt": "2025-12-15T18:47:04+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6RxbF3Wk87IVcwDizY6S1tx",
@@ -2570,7 +2722,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T17:36:59+09:00",
-   "createdAt": "2024-09-02T19:54:56+09:00"
+   "createdAt": "2024-09-02T19:54:56+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "3WN3R3wK879tSnUkuOrmn89",
@@ -2603,7 +2757,9 @@
     "밤"
    ],
    "publishedAt": "2023-10-23T16:37:19+09:00",
-   "createdAt": "2023-10-11T22:34:38+09:00"
+   "createdAt": "2023-10-11T22:34:38+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.potato.sabotage@39c14872a862b9ae9e4d386a0f1bd8a1",
@@ -2636,7 +2792,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-18T16:20:14+09:00",
-   "createdAt": "2026-11-03T16:11:16+09:00"
+   "createdAt": "2026-11-03T16:11:16+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "mITlK3wK87ttCPaneqAFLkb",
@@ -2671,7 +2829,9 @@
     "파티"
    ],
    "publishedAt": "2026-08-03T16:12:08+09:00",
-   "createdAt": "2021-02-03T19:51:25+09:00"
+   "createdAt": "2021-02-03T19:51:25+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "5rwqZ3wK87gtw6dSt2c6tL5",
@@ -2705,7 +2865,9 @@
     "포토존"
    ],
    "publishedAt": "2023-02-21T16:00:29+09:00",
-   "createdAt": "2022-02-13T03:16:38+09:00"
+   "createdAt": "2022-02-13T03:16:38+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "VREDR3wK89IsTrvh7SO6Kk1",
@@ -2739,7 +2901,9 @@
     "꽃"
    ],
    "publishedAt": "2022-01-05T08:46:09+09:00",
-   "createdAt": "2021-11-23T04:41:36+09:00"
+   "createdAt": "2021-11-23T04:41:36+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "RXEPP3wK879tS6G5z8O9X3Q",
@@ -2773,7 +2937,9 @@
     "오비"
    ],
    "publishedAt": "2023-10-12T06:28:21+09:00",
-   "createdAt": "2023-07-29T10:26:37+09:00"
+   "createdAt": "2023-07-29T10:26:37+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "jl7Nl3wK87KtWwqCZcQKP31",
@@ -2807,7 +2973,9 @@
     "밤"
    ],
    "publishedAt": "2023-11-27T13:06:54+09:00",
-   "createdAt": "2023-10-18T16:49:44+09:00"
+   "createdAt": "2023-10-18T16:49:44+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "jwKpO3wK87KtYXbwwz6DZug",
@@ -2839,7 +3007,9 @@
     "꽃"
    ],
    "publishedAt": "2023-12-23T12:51:21+09:00",
-   "createdAt": "2023-06-29T20:23:16+09:00"
+   "createdAt": "2023-06-29T20:23:16+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1q1uT3Wk876VdNogum1nrVT",
@@ -2871,7 +3041,9 @@
     "탈출"
    ],
    "publishedAt": "2026-12-18T21:01:30+09:00",
-   "createdAt": "2025-09-30T17:42:45+09:00"
+   "createdAt": "2025-09-30T17:42:45+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "I5oJi3wK87utsksR7kfR0a2",
@@ -2905,7 +3077,9 @@
     "한옥"
    ],
    "publishedAt": "2023-04-24T20:51:38+09:00",
-   "createdAt": "2023-01-04T20:40:03+09:00"
+   "createdAt": "2023-01-04T20:40:03+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "F0GIM3wK889tBtJxkdcfyA1",
@@ -2939,7 +3113,9 @@
     "오비"
    ],
    "publishedAt": "2023-04-17T17:57:36+09:00",
-   "createdAt": "2022-08-10T00:11:04+09:00"
+   "createdAt": "2022-08-10T00:11:04+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "fqX0E3wK876tTyef5LSvv62",
@@ -2973,7 +3149,9 @@
     "오비"
    ],
    "publishedAt": "2023-10-29T01:01:59+09:00",
-   "createdAt": "2023-09-20T20:16:17+09:00"
+   "createdAt": "2023-09-20T20:16:17+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "Wk1yX3wK87Su7zwNTB5i5mc",
@@ -3006,7 +3184,9 @@
     "밤"
    ],
    "publishedAt": "2024-03-24T12:34:38+09:00",
-   "createdAt": "2024-03-20T23:29:38+09:00"
+   "createdAt": "2024-03-20T23:29:38+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6j4Z53wK88xt9Sb2SJVOYLk",
@@ -3038,7 +3218,9 @@
    ],
    "keywords": [],
    "publishedAt": "2022-07-18T13:32:22+09:00",
-   "createdAt": "2022-06-26T23:09:42+09:00"
+   "createdAt": "2022-06-26T23:09:42+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6Rmv83Wk88dVXR296t1YsC1",
@@ -3070,7 +3252,9 @@
     "바다"
    ],
    "publishedAt": "2026-10-14T18:47:40+09:00",
-   "createdAt": "2024-03-30T18:16:40+09:00"
+   "createdAt": "2024-03-30T18:16:40+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "VZ6YN3wK873t38WdkcQCkfS",
@@ -3104,7 +3288,9 @@
     "포토존"
    ],
    "publishedAt": "2022-05-17T10:25:49+09:00",
-   "createdAt": "2022-04-16T14:35:12+09:00"
+   "createdAt": "2022-04-16T14:35:12+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.berry.huntrixxmas@25b0893fa3d3e09736dd657a270c7c4d",
@@ -3137,7 +3323,9 @@
     "아이돌"
    ],
    "publishedAt": "2026-12-16T17:08:39+09:00",
-   "createdAt": "2026-12-16T17:08:39+09:00"
+   "createdAt": "2026-12-16T17:08:39+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.davanlabs.world1@611a984a08e2064c487fdf42bfcb5ebc",
@@ -3170,7 +3358,9 @@
     "탈출"
    ],
    "publishedAt": "2026-12-17T18:55:16+09:00",
-   "createdAt": "2026-11-25T16:40:12+09:00"
+   "createdAt": "2026-11-25T16:40:12+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.iraem.world022@a20abfcfc90990d2fef224fa72a3de11",
@@ -3204,7 +3394,9 @@
     "오비"
    ],
    "publishedAt": "2026-12-18T23:02:09+09:00",
-   "createdAt": "2026-07-21T12:22:10+09:00"
+   "createdAt": "2026-07-21T12:22:10+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.catvibe.hideandseek2@2558e4cc50df9930ac80abe33cb37ef0",
@@ -3240,7 +3432,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-16T13:46:45+09:00",
-   "createdAt": "2026-11-05T16:10:42+09:00"
+   "createdAt": "2026-11-05T16:10:42+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "1nrWE3Wk878VdGXkf71pzJk",
@@ -3272,7 +3466,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T19:31:51+09:00",
-   "createdAt": "2026-08-12T16:08:33+09:00"
+   "createdAt": "2026-08-12T16:08:33+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1nqzn3Wk870Vcp9bF61lfZL",
@@ -3308,7 +3504,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-15T17:48:04+09:00",
-   "createdAt": "2026-12-15T17:48:04+09:00"
+   "createdAt": "2026-12-15T17:48:04+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.zen.lanacafe@8baf81d04c7111dd80a8646b6432ed23",
@@ -3342,7 +3540,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-18T19:11:37+09:00",
-   "createdAt": "2026-12-16T18:38:43+09:00"
+   "createdAt": "2026-12-16T18:38:43+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.zeo.christmastownday@1db184dab0f4d0e0cc11e82ec8c1efbc",
@@ -3375,7 +3575,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-18T12:19:01+09:00",
-   "createdAt": "2026-12-14T19:58:11+09:00"
+   "createdAt": "2026-12-14T19:58:11+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.domainname.SPACEARTMUSEUM@aba7b46a46661ea9eedb28f2bb6bf9dc",
@@ -3402,11 +3604,13 @@
    "url": "https://web.zepeto.me/ko/detail/com.domainname.SPACEARTMUSEUM@aba7b46a46661ea9eedb28f2bb6bf9dc",
    "playUrl": "zepeto://home/menu/world?new_world=com.domainname.SPACEARTMUSEUM",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T13:40:55+09:00",
-   "createdAt": "2026-12-15T13:40:55+09:00"
+   "createdAt": "2026-12-15T13:40:55+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.metaverse18.testWorld@30fc3342b0df24e4e799c5873016696d",
@@ -3438,7 +3642,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-16T17:48:15+09:00",
-   "createdAt": "2026-12-16T17:48:15+09:00"
+   "createdAt": "2026-12-16T17:48:15+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.zzang.dontSplash@8ba68f778e070fe496f611ecad2e11de",
@@ -3469,7 +3675,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-18T19:11:18+09:00",
-   "createdAt": "2026-11-30T19:31:58+09:00"
+   "createdAt": "2026-11-30T19:31:58+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.catvibe.adoptone@bb2a0765604156910450fd74b321540e",
@@ -3500,7 +3708,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T12:22:11+09:00",
-   "createdAt": "2026-12-04T13:23:47+09:00"
+   "createdAt": "2026-12-04T13:23:47+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.uniplaystudio.posewall@bc6044093ce6ca877f603cca7381e036",
@@ -3531,7 +3741,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T17:10:04+09:00",
-   "createdAt": "2026-11-18T11:07:56+09:00"
+   "createdAt": "2026-11-18T11:07:56+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.klea.santaclaus.village@923c9ca2bef0bb40e6f2c2738756d13b",
@@ -3564,7 +3776,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-14T12:41:24+09:00",
-   "createdAt": "2025-12-15T16:48:32+09:00"
+   "createdAt": "2025-12-15T16:48:32+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.loom.ISS.school.com@d2dfa5ad074eb242e81e3fba146d66e9",
@@ -3598,7 +3812,9 @@
     "탈출"
    ],
    "publishedAt": "2026-12-17T17:18:39+09:00",
-   "createdAt": "2026-12-17T17:18:39+09:00"
+   "createdAt": "2026-12-17T17:18:39+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.360starworks.treasureIsland@1fa80e92fc0c712c72f534a0be48e28f",
@@ -3625,7 +3841,7 @@
    "url": "https://web.zepeto.me/ko/detail/com.360starworks.treasureIsland@1fa80e92fc0c712c72f534a0be48e28f",
    "playUrl": "zepeto://home/menu/world?new_world=com.360starworks.treasureIsland",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [
     "포토존",
@@ -3633,7 +3849,9 @@
     "바다"
    ],
    "publishedAt": "2026-12-15T15:42:01+09:00",
-   "createdAt": "2025-11-25T16:29:09+09:00"
+   "createdAt": "2025-11-25T16:29:09+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "6Rp4V3Wk87IVdGJMM86Rxcn",
@@ -3666,7 +3884,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-17T23:45:50+09:00",
-   "createdAt": "2024-11-28T11:02:27+09:00"
+   "createdAt": "2024-11-28T11:02:27+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.catvibe.moonlightparty@a5d5bee581cc2152bfb67c4fe731f08f",
@@ -3701,7 +3921,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-18T22:25:46+09:00",
-   "createdAt": "2026-10-27T12:03:24+09:00"
+   "createdAt": "2026-10-27T12:03:24+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.company.thehaunt@692aa3a6bdf433a6ddb69d61bebac9ae",
@@ -3736,7 +3958,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-17T19:01:35+09:00",
-   "createdAt": "2025-11-07T18:24:56+09:00"
+   "createdAt": "2025-11-07T18:24:56+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.zen.santaworkshop@fe107567cbc9d3f8f5dcb3f6860a0ede",
@@ -3769,7 +3993,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-16T13:48:23+09:00",
-   "createdAt": "2026-12-03T18:27:41+09:00"
+   "createdAt": "2026-12-03T18:27:41+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.company.MouseEscapeHorror@22b9523bbfd473de41ac847b75db4fa4",
@@ -3802,7 +4028,9 @@
     "탈출"
    ],
    "publishedAt": "2026-12-16T22:31:12+09:00",
-   "createdAt": "2025-04-03T18:13:44+09:00"
+   "createdAt": "2025-04-03T18:13:44+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.hexa.pariswinter@57958476f5b8976f37e6632852b7a024",
@@ -3836,7 +4064,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-15T15:19:33+09:00",
-   "createdAt": "2026-12-15T15:19:33+09:00"
+   "createdAt": "2026-12-15T15:19:33+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "6RvTx3Wk87LVcasvRj6Rmuc",
@@ -3868,7 +4098,9 @@
     "꽃"
    ],
    "publishedAt": "2026-12-15T18:21:08+09:00",
-   "createdAt": "2026-12-15T18:21:08+09:00"
+   "createdAt": "2026-12-15T18:21:08+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.company.witchcurse@e0b1f27cd697b5648146f8a7ac8636fa",
@@ -3902,7 +4134,9 @@
     "탈출"
    ],
    "publishedAt": "2026-12-18T19:02:04+09:00",
-   "createdAt": "2025-10-21T14:04:24+09:00"
+   "createdAt": "2025-10-21T14:04:24+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "1q0rN3Wk870VciTB6t6S1vV",
@@ -3935,7 +4169,9 @@
     "바다"
    ],
    "publishedAt": "2026-12-15T17:34:28+09:00",
-   "createdAt": "2026-12-15T17:34:28+09:00"
+   "createdAt": "2026-12-15T17:34:28+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "WLLRX3wK87cunIHm2URBduz",
@@ -3968,7 +4204,9 @@
     "밤"
    ],
    "publishedAt": "2026-12-17T20:33:18+09:00",
-   "createdAt": "2026-12-17T20:33:18+09:00"
+   "createdAt": "2026-12-17T20:33:18+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.yung.mouseyxmas@a3d0f5b34753f629e4565e1c5d24bb04",
@@ -3999,7 +4237,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-16T13:49:29+09:00",
-   "createdAt": "2026-12-03T18:00:17+09:00"
+   "createdAt": "2026-12-03T18:00:17+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "6JBfb3Wk878Vcv7lUr1hOPv",
@@ -4031,7 +4271,9 @@
     "파티"
    ],
    "publishedAt": "2026-12-15T17:29:23+09:00",
-   "createdAt": "2025-11-22T17:02:27+09:00"
+   "createdAt": "2025-11-22T17:02:27+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.yung.mousepumpkin@16f87036f183c325c1b4a9d473073fe1",
@@ -4061,7 +4303,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-16T13:49:34+09:00",
-   "createdAt": "2026-11-03T16:09:20+09:00"
+   "createdAt": "2026-11-03T16:09:20+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "gbLIj3wK87cv9cmNuHxYDmS",
@@ -4095,7 +4339,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-18T21:53:11+09:00",
-   "createdAt": "2025-09-28T11:47:18+09:00"
+   "createdAt": "2025-09-28T11:47:18+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.oz.unity7@0d17c432e473f2cddbf7d90da608f3ab",
@@ -4128,7 +4374,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-14T12:41:57+09:00",
-   "createdAt": "2026-08-05T11:43:56+09:00"
+   "createdAt": "2026-08-05T11:43:56+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.jinkyu.doodleSchoolSurvival@b4eb215f305ec29e1a437b9680299445",
@@ -4161,7 +4409,9 @@
     "학교"
    ],
    "publishedAt": "2026-12-18T18:42:33+09:00",
-   "createdAt": "2026-12-18T12:28:57+09:00"
+   "createdAt": "2026-12-18T12:28:57+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.bghz.chess@342466dbb14411ef5a6a635fb6f62a13",
@@ -4193,7 +4443,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-14T16:21:23+09:00",
-   "createdAt": "2026-07-17T11:45:18+09:00"
+   "createdAt": "2026-07-17T11:45:18+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.youseodang.world@18bf50e2e475383ce1ed923456feb4d4",
@@ -4220,13 +4472,15 @@
    "url": "https://web.zepeto.me/ko/detail/com.youseodang.world@18bf50e2e475383ce1ed923456feb4d4",
    "playUrl": "zepeto://home/menu/world?new_world=com.youseodang.world",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [
     "한옥"
    ],
    "publishedAt": "2026-12-14T17:11:56+09:00",
-   "createdAt": "2026-10-29T11:29:52+09:00"
+   "createdAt": "2026-10-29T11:29:52+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.360starworks.treasureIslandsubworld@3e874a93b9c15b4d338ed328e964fbe3",
@@ -4253,11 +4507,13 @@
    "url": "https://web.zepeto.me/ko/detail/com.360starworks.treasureIslandsubworld@3e874a93b9c15b4d338ed328e964fbe3",
    "playUrl": "zepeto://home/menu/world?new_world=com.360starworks.treasureIslandsubworld",
    "tags": [
-    "일상·롤플레이"
+    "관광"
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T15:52:31+09:00",
-   "createdAt": "2026-12-07T18:06:09+09:00"
+   "createdAt": "2026-12-07T18:06:09+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "6S1v03Wk87IVdIVkG56RtND",
@@ -4286,7 +4542,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T20:18:03+09:00",
-   "createdAt": "2026-12-17T20:18:03+09:00"
+   "createdAt": "2026-12-17T20:18:03+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "T9kOC3Wk87KVa31lgqSdpNf",
@@ -4319,7 +4577,9 @@
     "탈출"
    ],
    "publishedAt": "2026-12-17T20:51:05+09:00",
-   "createdAt": "2026-12-17T20:51:05+09:00"
+   "createdAt": "2026-12-17T20:51:05+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "meta.dangjin.go.kr.metabus@9ffb2f790695dadbf0e9827cc7d1443d",
@@ -4346,13 +4606,15 @@
    "url": "https://web.zepeto.me/ko/detail/meta.dangjin.go.kr.metabus@9ffb2f790695dadbf0e9827cc7d1443d",
    "playUrl": "zepeto://home/menu/world?new_world=meta.dangjin.go.kr.metabus",
    "tags": [
-    "일상·롤플레이"
+    "관광"
    ],
    "keywords": [
     "학교"
    ],
    "publishedAt": "2026-12-18T16:31:43+09:00",
-   "createdAt": "2026-10-16T17:20:43+09:00"
+   "createdAt": "2026-10-16T17:20:43+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.oz.unity8@ff5a230bff1b1ff3cdf33bbfe0de58bd",
@@ -4385,7 +4647,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-15T13:07:51+09:00",
-   "createdAt": "2026-11-25T16:32:10+09:00"
+   "createdAt": "2026-11-25T16:32:10+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "1lkE73Wk87LVdGnMKU1lhde",
@@ -4417,7 +4681,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T19:48:59+09:00",
-   "createdAt": "2026-12-17T19:48:59+09:00"
+   "createdAt": "2026-12-17T19:48:59+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1s9hz3Wk878VdHHMTo6Rmud",
@@ -4449,7 +4715,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T19:54:11+09:00",
-   "createdAt": "2026-10-27T19:18:13+09:00"
+   "createdAt": "2026-10-27T19:18:13+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.GameefyStudios.Metazep@7458e28fca3aa99985353e318b55ff01",
@@ -4480,7 +4748,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-14T22:19:28+09:00",
-   "createdAt": "2026-12-14T22:19:28+09:00"
+   "createdAt": "2026-12-14T22:19:28+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.elegance.srihouse@ffdb3c368cba117c0dc2f62478024bcd",
@@ -4509,7 +4779,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T16:07:46+09:00",
-   "createdAt": "2026-12-15T16:07:46+09:00"
+   "createdAt": "2026-12-15T16:07:46+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "com.minattoni.coffeechat@ab66937d89425ac8d186be6d41e7d634",
@@ -4542,7 +4814,9 @@
     "카페"
    ],
    "publishedAt": "2026-12-18T18:00:38+09:00",
-   "createdAt": "2026-12-18T18:00:38+09:00"
+   "createdAt": "2026-12-18T18:00:38+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "1nt4r3Wk870VdGI2bo1ligF",
@@ -4574,7 +4848,9 @@
     "한옥"
    ],
    "publishedAt": "2026-12-17T21:12:37+09:00",
-   "createdAt": "2026-12-17T21:12:37+09:00"
+   "createdAt": "2026-12-17T21:12:37+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.bghz.chessworld@7f612c623306b099133b2c1da8eb03c6",
@@ -4603,7 +4879,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-18T18:04:19+09:00",
-   "createdAt": "2026-12-18T18:04:19+09:00"
+   "createdAt": "2026-12-18T18:04:19+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "1wPI03Wk87LVd2u0cW1hSZI",
@@ -4634,7 +4912,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T16:58:08+09:00",
-   "createdAt": "2026-12-15T16:58:08+09:00"
+   "createdAt": "2026-12-15T16:58:08+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6Rznh3Wk875Vd2cCrK6RmsY",
@@ -4666,7 +4946,9 @@
     "바다"
    ],
    "publishedAt": "2026-12-15T16:53:00+09:00",
-   "createdAt": "2026-12-15T16:53:00+09:00"
+   "createdAt": "2026-12-15T16:53:00+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1ligF3Wk876Vd09rfm6Rp2Q",
@@ -4697,7 +4979,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T16:27:12+09:00",
-   "createdAt": "2026-12-15T16:27:12+09:00"
+   "createdAt": "2026-12-15T16:27:12+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6RrAE3Wk87KVaG9Gq11jYHc",
@@ -4725,14 +5009,16 @@
    "url": "https://web.zepeto.me/ko/detail/6RrAE3Wk87KVaG9Gq11jYHc",
    "playUrl": "zepeto://home/menu/world?custom=0AE02CA7",
    "tags": [
-    "감성·포토"
+    "관광"
    ],
    "keywords": [
     "한옥",
     "꽃"
    ],
    "publishedAt": "2026-12-15T16:24:29+09:00",
-   "createdAt": "2026-12-15T16:24:29+09:00"
+   "createdAt": "2026-12-15T16:24:29+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "com.comet.rcqa1@3e91985016ba735a6a9d2aa88a9cdf87",
@@ -4765,7 +5051,9 @@
     "크리스마스"
    ],
    "publishedAt": "2026-12-16T14:55:30+09:00",
-   "createdAt": "2026-12-14T12:24:06+09:00"
+   "createdAt": "2026-12-14T12:24:06+09:00",
+   "buildType": "유니티",
+   "zepetoMapType": "new_world"
   },
   {
    "mapId": "1jXF93Wk87IVczWu8MSdxEU",
@@ -4796,7 +5084,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T18:10:50+09:00",
-   "createdAt": "2026-12-15T18:10:50+09:00"
+   "createdAt": "2026-12-15T18:10:50+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1s88i3Wk87IVdIjHgO6RrCo",
@@ -4825,7 +5115,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T19:55:25+09:00",
-   "createdAt": "2026-12-17T19:55:25+09:00"
+   "createdAt": "2026-12-17T19:55:25+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6RrBm3Wk878VchrqLw6Rxaj",
@@ -4854,7 +5146,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T09:39:46+09:00",
-   "createdAt": "2026-12-17T09:39:46+09:00"
+   "createdAt": "2026-12-17T09:39:46+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6RvRN3Wk87LVd4mN1m1jYoI",
@@ -4883,7 +5177,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-17T09:39:38+09:00",
-   "createdAt": "2026-12-17T09:39:38+09:00"
+   "createdAt": "2026-12-17T09:39:38+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "1s7cI3Wk870Vd67cBB6Rxdq",
@@ -4915,7 +5211,9 @@
    ],
    "keywords": [],
    "publishedAt": "2026-12-15T17:22:40+09:00",
-   "createdAt": "2026-12-15T17:22:40+09:00"
+   "createdAt": "2026-12-15T17:22:40+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   },
   {
    "mapId": "6Rp1u3Wk875Vd67L1R1nt47",
@@ -4948,7 +5246,9 @@
     "할로윈"
    ],
    "publishedAt": "2026-12-15T17:31:05+09:00",
-   "createdAt": "2026-10-16T17:55:01+09:00"
+   "createdAt": "2026-10-16T17:55:01+09:00",
+   "buildType": "빌드잇",
+   "zepetoMapType": "custom"
   }
  ]
 }

@@ -128,7 +128,7 @@
   .toast.show{opacity:1; transform:translate(-50%,0)}
 
   /* ── 월드 탭 ────────────────────────── */
-  .toolbar{position:sticky; top:calc(var(--header-h) + 53px); z-index:20; padding:10px 0 9px; background:linear-gradient(180deg, rgba(11,13,18,.96) 70%, rgba(11,13,18,.72)); border-bottom:1px solid var(--line-soft); margin-bottom:16px}
+  .toolbar{position:sticky; top:calc(var(--header-h) + 53px); z-index:20; padding:10px 0 6px; background:linear-gradient(180deg, rgba(11,13,18,.96) 70%, rgba(11,13,18,.72)); border-bottom:1px solid var(--line-soft); margin-bottom:16px}
   .chips{display:flex; gap:6px; overflow-x:auto; padding:2px 0 9px; scrollbar-width:none}
   .chips::-webkit-scrollbar{display:none}
   .chip{
@@ -139,6 +139,17 @@
   .chip[aria-pressed="true"]{color:#141020; background:var(--lilac); border-color:transparent}
   .chip[aria-pressed="true"][data-filter="saved"]{background:var(--yellow)}
   .chip .n{margin-left:5px; font-weight:500; opacity:.72}
+  /* 제작 도구 필터 · 카드 배지 (유니티 / 빌드잇) */
+  .buildbar{display:flex; align-items:center; gap:8px; margin:0 0 8px}
+  .buildbar .bflbl{flex:none; font-size:11px; font-weight:700; color:var(--muted); letter-spacing:.02em}
+  .buildbar .chips{padding:0; gap:5px}
+  .bchip{padding:5px 10px; font-size:11.5px}
+  .bchip[aria-pressed="true"][data-buildfilter="빌드잇"]{background:var(--peach)}
+  .bchip[aria-pressed="true"][data-buildfilter="유니티"]{background:var(--sky)}
+  .badge.build{color:#0f1420}
+  .badge.build.buildit{background:linear-gradient(135deg,var(--peach),#ffe0d2)}
+  .badge.build.unity{background:linear-gradient(135deg,var(--sky),#d7eeff)}
+  .badge.build.unknown{color:#cfd6e6; background:rgba(20,24,36,.82); border:1px solid rgba(255,255,255,.16)}
   .searchrow{display:flex; gap:8px; align-items:center}
   .searchrow .searchwrap{position:relative; flex:1}
   .searchwrap .mag{position:absolute; left:12px; top:50%; transform:translateY(-50%); color:var(--muted); font-size:13px; pointer-events:none}
@@ -240,7 +251,8 @@
   .notice .btn{margin-left:auto}
 
   /* ── 아이디어 보드 ──────────────────── */
-  .ideas-layout{display:grid; gap:16px; grid-template-columns:1fr; align-items:start}
+  .ideas-layout{display:grid; gap:16px; grid-template-columns:minmax(0,1fr); align-items:start}
+  .ideas-side,.ideas-main{min-width:0}
   @media(min-width:960px){ .ideas-layout{grid-template-columns:340px minmax(0,1fr); gap:18px} }
   .composer{padding:14px}
   .composer .row{display:grid; gap:10px; grid-template-columns:1fr}
@@ -449,7 +461,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     <section class="panel" id="panel-worlds" role="tabpanel" aria-labelledby="tab-worlds">
       <div class="section-head">
         <h2>오늘의 감성 월드</h2>
-        <p>제페토 인기·신규 크리에이터 월드에서 빌드잇 레퍼런스를 골라 저장해 두세요. 카드를 누르면 제페토 앱에서 바로 플레이되고, 마우스를 올리면 스크린샷이 1초마다 넘어가요. 태그는 월드당 한 곳에만 붙고, ★로 저장한 월드는 ★ 저장됨에만 모여요.</p>
+        <p>제페토 인기·신규 크리에이터 월드에서 빌드잇 레퍼런스를 골라 저장해 두세요. 카드를 누르면 제페토 앱에서 바로 플레이되고, 마우스를 올리면 스크린샷이 1초마다 넘어가요. 태그는 월드당 한 곳에만 붙고, ★로 저장한 월드는 ★ 저장됨에만 모여요. 카드 배지와 제작 도구 필터로 유니티·빌드잇 월드를 구분해 볼 수 있어요.</p>
         <span class="pill spacer" id="worldCount">—</span>
       </div>
 
@@ -461,7 +473,16 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
           <button class="chip" data-filter="공포·미스터리" aria-pressed="false">공포·미스터리<span class="n" data-count="공포·미스터리"></span></button>
           <button class="chip" data-filter="일상·롤플레이" aria-pressed="false">일상·롤플레이<span class="n" data-count="일상·롤플레이"></span></button>
           <button class="chip" data-filter="점프·오비" aria-pressed="false">점프·오비<span class="n" data-count="점프·오비"></span></button>
+          <button class="chip" data-filter="관광" aria-pressed="false">🗺️ 관광<span class="n" data-count="관광"></span></button>
           <button class="chip" data-filter="__none__" aria-pressed="false" title="카드에서 태그를 뺀 월드">미분류<span class="n" data-count="__none__"></span></button>
+        </div>
+        <div class="buildbar" role="group" aria-label="제작 도구 필터">
+          <span class="bflbl">제작 도구</span>
+          <div class="chips" id="buildChips" role="group" aria-label="유니티·빌드잇 월드 거르기">
+            <button class="chip bchip" data-buildfilter="all" aria-pressed="true">전체<span class="n" data-bcount="all"></span></button>
+            <button class="chip bchip" data-buildfilter="빌드잇" aria-pressed="false">🧱 빌드잇 월드<span class="n" data-bcount="빌드잇"></span></button>
+            <button class="chip bchip" data-buildfilter="유니티" aria-pressed="false">🎮 유니티 월드<span class="n" data-bcount="유니티"></span></button>
+          </div>
         </div>
         <div class="searchrow">
           <div class="searchwrap">
@@ -659,11 +680,16 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     notes: 'builditHub.notes.v1',
     hidden: 'builditHub.hiddenWorlds.v1',
     overrides: 'builditHub.categoryOverrides.v1',
+    buildOverrides: 'builditHub.buildOverrides.v1',
     tab:  'builditHub.tab.v1',
   };
   const PAGE_SIZE = 24;
-  /* 월드 카테고리는 4개 중 하나만. '__none__' 은 '태그 빼기(미분류)'. */
-  const CAT_LABELS = ['감성·포토','공포·미스터리','일상·롤플레이','점프·오비'];
+  /* 월드 카테고리는 5개 중 하나만. '__none__' 은 '태그 빼기(미분류)'. */
+  const CAT_LABELS = ['감성·포토','공포·미스터리','일상·롤플레이','점프·오비','관광'];
+  /* 제작 도구: 빌드잇(PC 빌드잇 앱) / 유니티(ZEPETO Studio World SDK). 모르면 미확인. */
+  const BUILD_LABELS = ['빌드잇','유니티'];
+  const BUILD_UNKNOWN = '미확인';
+  const BUILD_CLASS = {'빌드잇':'buildit','유니티':'unity','미확인':'unknown'};
   const NONE_CAT = '__none__';
   const STATUSES = ['아이디어','구상중','제작중','완성'];
   const STATUS_CLASS = {'아이디어':'col-idea','구상중':'col-draft','제작중':'col-making','완성':'col-done'};
@@ -1016,6 +1042,8 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     hidden: new Set((() => { const h = read(K.hidden, []); return Array.isArray(h) ? h.filter(x => typeof x === 'string') : []; })()),
     saved: new Set(Array.isArray(read(K.saved, [])) ? read(K.saved, []) : []),
     overrides: (() => { const o = read(K.overrides, {}); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; })(),
+    buildOverrides: (() => { const o = read(K.buildOverrides, {}); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; })(),
+    buildFilter: 'all',
     memos: (() => { const m = read(K.memos, {}); return m && typeof m === 'object' && !Array.isArray(m) ? m : {}; })(),
     ideas: read(K.ideas, []),
     notes: read(K.notes, []),
@@ -1100,6 +1128,25 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     write(K.overrides, state.overrides);
   }
 
+  /* 제작 도구(유니티/빌드잇): 데이터의 buildType 을 기본으로 하고, 카드에서 바꾼 값은 여기에 저장한다. */
+  const baseBuild = (w) => (BUILD_LABELS.includes(w.buildType) ? w.buildType : BUILD_UNKNOWN);
+  const hasBuildOverride = (id) => Object.prototype.hasOwnProperty.call(state.buildOverrides, id);
+  const buildOf = (w) => (hasBuildOverride(w.mapId) ? (state.buildOverrides[w.mapId] || BUILD_UNKNOWN) : baseBuild(w));
+  const buildBadgeText = (b) => b === '유니티' ? '🎮 유니티' : b === '빌드잇' ? '🧱 빌드잇' : '미확인';
+
+  function setBuildType(id, value, w) {
+    if (!id) return;
+    const next = BUILD_LABELS.includes(value) ? value : BUILD_UNKNOWN;
+    if (w && next === baseBuild(w)) delete state.buildOverrides[id];
+    else state.buildOverrides[id] = next;
+    write(K.buildOverrides, state.buildOverrides);
+  }
+
+  function matchesBuild(w, filter) {
+    if (!filter || filter === 'all') return true;
+    return buildOf(w) === filter;
+  }
+
   function matchesFilter(w, filter) {
     const saved = state.saved.has(w.mapId);
     if (filter === 'saved') return saved;
@@ -1120,6 +1167,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     const isNew = Boolean(w.isNew || w.isRecent);
     const like = Number(w.like) || 0;
     const cat = categoryOf(w);
+    const build = buildOf(w);
     const kws = (Array.isArray(w.keywords) ? w.keywords : []).slice(0,3);
     const saved = state.saved.has(w.mapId);
     const hidden = state.hidden.has(w.mapId);
@@ -1150,6 +1198,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         </a>
         <div class="badges">
           <span class="badge cat">${esc(catLabel(cat))}</span>
+          <span class="badge build ${BUILD_CLASS[build] || 'unknown'}" title="제작 도구: ${esc(build)}">${esc(buildBadgeText(build))}</span>
           ${isNew ? '<span class="badge new">NEW</span>' : ''}
         </div>
         <button class="savebtn" type="button" data-save="${esc(w.mapId)}" aria-pressed="${saved}" aria-label="${esc(w.mapName)} 저장" title="저장">★</button>
@@ -1175,6 +1224,14 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
             </select>
             ${hasOverride(w.mapId) ? `<button class="revert" type="button" data-catreset="${esc(w.mapId)}" title="원래 태그로 되돌리기" aria-label="${esc(w.mapName)} 원래 태그로 되돌리기">↺</button>` : ''}
           </div>
+          <div class="catrow buildrow">
+            <span class="clbl" aria-hidden="true">도구</span>
+            <select data-build="${esc(w.mapId)}" class="${hasBuildOverride(w.mapId) ? 'changed' : ''}" aria-label="${esc(w.mapName)} 제작 도구 바꾸기" title="유니티 월드와 빌드잇 월드를 직접 바꿔 둘 수 있어요">
+              ${BUILD_LABELS.map(b => `<option value="${esc(b)}" ${b === build ? 'selected' : ''}>${esc(b)}</option>`).join('')}
+              <option value="${BUILD_UNKNOWN}" ${build === BUILD_UNKNOWN ? 'selected' : ''}>미확인</option>
+            </select>
+            ${hasBuildOverride(w.mapId) ? `<button class="revert" type="button" data-buildreset="${esc(w.mapId)}" title="원래 제작 도구로 되돌리기" aria-label="${esc(w.mapName)} 원래 제작 도구로 되돌리기">↺</button>` : ''}
+          </div>
           <div class="wactions">
             <a class="view" href="${esc(openHref)}" ${openAttrs}>▶ 바로 플레이</a>
             ${url ? `<a class="mini" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="제페토 웹 상세 페이지">상세</a>` : ''}
@@ -1194,7 +1251,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     if (state.showHidden) {
       return state.worlds.filter(w => state.hidden.has(w.mapId) && matchesQuery(w, q));
     }
-    return state.worlds.filter(w => !state.hidden.has(w.mapId) && matchesFilter(w, state.filter) && matchesQuery(w, q));
+    return state.worlds.filter(w => !state.hidden.has(w.mapId) && matchesFilter(w, state.filter) && matchesQuery(w, q) && matchesBuild(w, state.buildFilter));
   }
 
   function syncHiddenUI() {
@@ -1298,6 +1355,14 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     const counts = { all: rest.length, saved: savedList.length, [NONE_CAT]: rest.filter(w => categoryOf(w) === NONE_CAT).length };
     CAT_LABELS.forEach(c => { counts[c] = rest.filter(w => categoryOf(w) === c).length; });
     $$('[data-count]').forEach(el => { el.textContent = String(counts[el.dataset.count] ?? 0); });
+    // 제작 도구 칩 카운트 — 지금 고른 테마·검색어 안에서 유니티/빌드잇 개수를 센다
+    const qNow = state.query.trim().toLowerCase();
+    const buildScope = state.showHidden
+      ? state.worlds.filter(w => state.hidden.has(w.mapId) && matchesQuery(w, qNow))
+      : state.worlds.filter(w => !state.hidden.has(w.mapId) && matchesFilter(w, state.filter) && matchesQuery(w, qNow));
+    const bcounts = { all: buildScope.length };
+    BUILD_LABELS.forEach(b => { bcounts[b] = buildScope.filter(w => buildOf(w) === b).length; });
+    $$('[data-bcount]').forEach(el => { el.textContent = String(bcounts[el.dataset.bcount] ?? 0); });
     $('#shownCount').textContent = state.showHidden
       ? `${list.length}개 숨김`
       : `${list.length} / ${counts[state.filter] ?? rest.length}`;
@@ -1324,6 +1389,10 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         emptyEl.innerHTML = '<span class="big">☆</span>저장한 월드가 아직 없어요. 카드 오른쪽 위 ★를 눌러 모아 보세요.';
       } else if (state.filter === NONE_CAT) {
         emptyEl.innerHTML = '<span class="big">🏷️</span>태그에서 뺀 월드가 없어요. 카드의 태그 상자에서 ‘태그 빼기 · 미분류’를 고르면 여기 모여요.';
+      } else if (state.buildFilter !== 'all') {
+        emptyEl.innerHTML = `<span class="big">${state.buildFilter === '유니티' ? '🎮' : '🧱'}</span>이 조건에 맞는 ${esc(state.buildFilter)} 월드가 없어요. ‘전체’로 바꾸거나 다른 테마를 골라 보세요.`;
+      } else if (state.filter === '관광') {
+        emptyEl.innerHTML = '<span class="big">🗺️</span>관광 테마 월드가 아직 없어요. 카드의 태그 상자에서 다른 태그를 ‘관광’으로 옮기면 여기 모여요.';
       } else {
         emptyEl.innerHTML = '<span class="big">🌫️</span>조건에 맞는 월드가 없어요. 필터나 검색어를 바꿔 보세요.';
       }
@@ -1342,6 +1411,14 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       write(K.overrides, state.overrides);
       renderWorlds();
       toast('원래 태그로 되돌렸어요');
+      return;
+    }
+    const buildReset = ev.target.closest('[data-buildreset]');
+    if (buildReset) {
+      delete state.buildOverrides[buildReset.dataset.buildreset];
+      write(K.buildOverrides, state.buildOverrides);
+      renderWorlds();
+      toast('원래 제작 도구로 되돌렸어요');
       return;
     }
     const saveBtn = ev.target.closest('[data-save]');
@@ -1366,18 +1443,31 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   });
 
   let memoDebounce = null;
-  /* 태그 바꾸기 · 미분류로 빼기 */
+  /* 태그 바꾸기 · 미분류로 빼기 · 제작 도구 바꾸기 */
   grid.addEventListener('change', (ev) => {
     const sel = ev.target.closest('[data-cat]');
-    if (!sel) return;
-    const id = sel.dataset.cat;
-    const w = state.worlds.find(x => x.mapId === id);
-    const value = CAT_LABELS.includes(sel.value) ? sel.value : NONE_CAT;
-    setCategory(id, value, w);
-    renderWorlds();
-    toast(value === NONE_CAT
-      ? '태그에서 뺐어요 · 미분류에서 볼 수 있어요'
-      : `‘${value}’ 태그로 옮겼어요`);
+    if (sel) {
+      const id = sel.dataset.cat;
+      const w = state.worlds.find(x => x.mapId === id);
+      const value = CAT_LABELS.includes(sel.value) ? sel.value : NONE_CAT;
+      setCategory(id, value, w);
+      renderWorlds();
+      toast(value === NONE_CAT
+        ? '태그에서 뺐어요 · 미분류에서 볼 수 있어요'
+        : `‘${value}’ 태그로 옮겼어요`);
+      return;
+    }
+    const bsel = ev.target.closest('[data-build]');
+    if (bsel) {
+      const id = bsel.dataset.build;
+      const w = state.worlds.find(x => x.mapId === id);
+      const value = BUILD_LABELS.includes(bsel.value) ? bsel.value : BUILD_UNKNOWN;
+      setBuildType(id, value, w);
+      renderWorlds();
+      toast(value === BUILD_UNKNOWN
+        ? '제작 도구를 미확인으로 바꿨어요'
+        : `‘${value}’ 월드로 바꿨어요`);
+    }
   });
   grid.addEventListener('input', (ev) => {
     const ta = ev.target.closest('[data-memobox] textarea');
@@ -1402,6 +1492,15 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     state.showHidden = false;
     state.limit = PAGE_SIZE;
     $$('#chips .chip').forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+    renderWorlds();
+  }));
+  /* 제작 도구(유니티/빌드잇) 필터 — 고른 테마 안에서 한 번 더 거른다 */
+  $$('#buildChips .chip').forEach(chip => chip.addEventListener('click', () => {
+    state.buildFilter = chip.dataset.buildfilter;
+    state.showHidden = false;
+    state.limit = PAGE_SIZE;
+    $$('#buildChips .chip').forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+    $$('#chips .chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.filter === state.filter)));
     renderWorlds();
   }));
   $('#search').addEventListener('input', (e) => {
@@ -1444,7 +1543,8 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   const ideaForm = $('#ideaForm');
 
   const TAG_GROUPS = [
-    { label:'장르', tags:['공포·미스터리','드림코어·리미널','감성·포토존','점프·오비','일상·롤플레이','탈출·퍼즐'] },
+    { label:'장르', tags:['공포·미스터리','드림코어·리미널','감성·포토존','점프·오비','일상·롤플레이','관광·여행','탈출·퍼즐'] },
+    { label:'제작 도구', tags:['유니티','빌드잇'] },
     { label:'분위기', tags:['파스텔·몽환','레트로·2000년대','네온·사이버','폐건물·어둠'] },
     { label:'기믹·요소', tags:['포토스팟','NPC·대사','컷신·연출','BGM·사운드','멀티·협동'] },
   ];
@@ -1730,6 +1830,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       saved: [...state.saved],
       hiddenWorlds: [...state.hidden],
       categoryOverrides: state.overrides,
+      buildOverrides: state.buildOverrides,
       memos: state.memos,
       ideas: state.ideas,
       notes: state.notes,
@@ -1767,11 +1868,17 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
             .filter(([k, v]) => typeof k === 'string' && k)
             .map(([k, v]) => [k, CAT_LABELS.includes(v) ? v : NONE_CAT]))
         : null;
-      if (!ideas && !notes && !memos && !saved && !hiddenWorlds && !overrides) throw new Error('담긴 내용이 없어요');
+      const buildOverrides = data.buildOverrides && typeof data.buildOverrides === 'object' && !Array.isArray(data.buildOverrides)
+        ? Object.fromEntries(Object.entries(data.buildOverrides)
+            .filter(([k, v]) => typeof k === 'string' && k)
+            .map(([k, v]) => [k, (BUILD_LABELS.includes(v) || v === BUILD_UNKNOWN) ? v : BUILD_UNKNOWN]))
+        : null;
+      if (!ideas && !notes && !memos && !saved && !hiddenWorlds && !overrides && !buildOverrides) throw new Error('담긴 내용이 없어요');
       if (!confirm('지금 이 브라우저의 저장·태그 변경·메모·아이디어·수정 메모·숨김 목록을 백업 파일 내용으로 바꿀까요?')) return;
       if (saved) { state.saved = new Set(saved); write(K.saved, [...state.saved]); }
       if (hiddenWorlds) { state.hidden = new Set(hiddenWorlds); write(K.hidden, [...state.hidden]); }
       if (overrides) { state.overrides = overrides; write(K.overrides, state.overrides); }
+      if (buildOverrides) { state.buildOverrides = buildOverrides; write(K.buildOverrides, state.buildOverrides); }
       if (memos) { state.memos = memos; write(K.memos, state.memos); }
       if (ideas) { state.ideas = ideas; write(K.ideas, state.ideas); }
       if (notes) { state.notes = notes; write(K.notes, state.notes); }

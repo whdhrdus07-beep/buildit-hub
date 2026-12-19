@@ -42,6 +42,7 @@ UA = (
 )
 
 # 감성/장르 자동 분류 규칙. 앞쪽 규칙이 우선순위가 높다(= 점수가 같으면 앞 규칙).
+# 관광은 감성·포토보다 앞에 둔다 — '한옥'처럼 두 테마에 걸리는 월드는 관광으로 가게.
 CATEGORIES = [
     (
         "공포·미스터리",
@@ -62,15 +63,28 @@ CATEGORIES = [
         ],
     ),
     (
+        "관광",
+        [
+            "관광", "관광지", "관광형", "명소", "랜드마크", "박물관", "미술관",
+            "한옥", "한옥마을", "전통마을", "민속촌", "문화재", "유적", "시티투어",
+            "여행", "투어", "트래킹", "탐험", "지역",
+            "제주", "서울", "부산", "경주", "전주", "강릉", "당진", "충남",
+            "목포", "안동", "울산", "여수", "속초",
+            "tour", "tourism", "tourist", "sightseeing", "travel", "trip", "destination",
+            "landmark", "museum", "hanok", "heritage", "traditional village", "folk village",
+            "korea", "korean", "seoul", "busan", "jeju",
+        ],
+    ),
+    (
         "감성·포토",
         [
             "photo", "aesthetic", "pastel", "dream", "dreamy", "dreamcore", "cozy",
             "cafe", "garden", "flower", "sunset", "sunrise", "night", "star", "starry",
             "sky", "cloud", "liminal", "mood", "quiet", "gallery", "studio", "view",
-            "ocean", "beach", "forest", "rain", "winter", "christmas", "hanok",
+            "ocean", "beach", "forest", "rain", "winter", "christmas",
             "포토", "감성", "파스텔", "드림", "아늑", "카페", "정원", "꽃", "노을",
             "밤", "별", "하늘", "구름", "리미널", "무드", "갤러리", "스튜디오",
-            "바다", "해변", "숲", "비", "겨울", "크리스마스", "한옥", "빈티지",
+            "바다", "해변", "숲", "비", "겨울", "크리스마스", "빈티지",
         ],
     ),
     (
@@ -90,6 +104,22 @@ CATEGORIES = [
 # 한 월드는 태그를 딱 하나만 갖는다(같은 맵이 여러 태그에 겹쳐 들어가지 않게).
 # 키워드가 하나도 안 걸리는 월드는 허브 성격에 맞춰 감성·포토로 둔다.
 FALLBACK = "감성·포토"
+
+# 제작 도구 구분 — 제페토 월드 API의 mapType 으로 판별한다.
+#   new_world : 월드 ID가 역도메인(com.xxx.yyy)이고 minVersion(예: 4.19.000)이 붙는다.
+#               ZEPETO Studio 월드 콘솔(World SDK·Unity)로 만든 유니티 월드.
+#   custom    : 8자리 월드 코드(예: 49522AAD)와 월드 코드 안내가 붙는다.
+#               PC '빌드잇' 앱에서 만든 빌드잇 월드.
+BUILD_TYPE_BY_MAP_TYPE = {
+    "new_world": "유니티",
+    "custom": "빌드잇",
+}
+BUILD_UNKNOWN = "미확인"
+
+
+def build_type_of(map_type: str | None) -> str:
+    """제페토 mapType -> 제작 도구(유니티/빌드잇/미확인)."""
+    return BUILD_TYPE_BY_MAP_TYPE.get(str(map_type or "").lower(), BUILD_UNKNOWN)
 
 # 카드 배지로 보여 줄 세부 키워드 (앞에서부터 최대 3개)
 KEYWORDS = [
@@ -250,6 +280,8 @@ def normalize(world: dict, section: str) -> dict:
         or "",
         "screenshots": screenshots_of(world),
         "sourceSection": section,
+        "zepetoMapType": map_type,
+        "buildType": build_type_of(map_type),
         "url": DETAIL.format(map_id=world.get("mapId")),
         # 카드 클릭 → 상세 페이지가 아니라 제페토 앱에서 그 월드를 바로 연다.
         "playUrl": PLAY.format(map_type=map_type, map_code=map_code) if map_code else "",
